@@ -1,12 +1,12 @@
 ---
 id: emprestimo-caixa
 status: publicado
-data: 2026-11-08
+data: 2026-11-29
 ordem: 2
 chapeu: Dinheiro da cidade
 manchete: Câmara barra empréstimo de até R$ 500 milhões com a Caixa
 linha_fina: O dinheiro iria para obras de infraestrutura e saneamento. Venceu, por 8 a 6, o parecer contrário ao projeto.
-projetos: pl-75-2026
+projetos: pl-75-2026, pl-95-2026
 votacao: pl-75-2026 2026-10-20 parecer
 foto_alt: Homem entrando em uma agência da Caixa Econômica Federal, com a fachada azul e o logotipo da Caixa
 foto_legenda: Agência da Caixa em Brasília (DF).
@@ -74,6 +74,10 @@ A votação final aconteceu no dia 20 de outubro de 2026. Os vereadores votaram 
 
 Com a aprovação do parecer contrário, o projeto foi rejeitado pela Câmara de Cubatão. Sem essa lei, a Prefeitura não tem autorização para contratar o empréstimo de até 500 milhões com a Caixa.
 
+Em novembro, o prefeito mandou à Câmara um novo pedido, o [PL 95/2026](#/projetos/pl-95-2026). Ele pede autorização para um empréstimo de até 450 milhões de reais com a Caixa, pela mesma linha FINISA e com garantia da União.
+
+O PL 95/2026 entrou na pauta da 33ª Sessão Extraordinária, em 27 de novembro, mas não foi votado. Ele recebeu uma emenda e voltou para as comissões da Câmara, segundo o resumo oficial da sessão.
+
 ## Palavras difíceis explicadas
 
 - Operação de crédito: empréstimo bancário contratado por um órgão público junto a uma instituição financeira.
@@ -84,3 +88,5 @@ Com a aprovação do parecer contrário, o projeto foi rejeitado pela Câmara de
 ## Documentos
 
 - [Notícia da Câmara sobre a votação](https://www.cubatao.sp.leg.br/camara-rejeita-projeto-que-autorizaria-o-poder-executivo-a-contratar-operacao-de-credito)
+- [Projeto de Lei 95/2026, o novo pedido](https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-95.2026)
+- [Resumo oficial da 33ª Sessão Extraordinária (27/11/2026)](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-33a-sessao-extraordinaria-27-11-2026/at_download/file)
