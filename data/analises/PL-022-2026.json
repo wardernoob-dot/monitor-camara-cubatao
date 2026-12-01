@@ -7,69 +7,66 @@
   "ementa": "INSTITUI O PROGRAMA MUNICIPAL DE VALORIZAÇÃO E EMPREGABILIDADE DA PESSOA NA MELHOR IDADE, VOLTADO À CAPACITAÇÃO, INTERMEDIAÇÃO E INCLUSÃO DE PESSOAS COM 50 ANOS OU MAIS NO MERCADO DE TRABALHO, E DÁ OUTRAS PROVIDÊNCIAS"
  },
  "documento": {
-  "fonte": "texto integral do projeto publicado no site da Camara",
+  "fonte": "texto da lei publicada no Diario Oficial e texto original do projeto",
   "url": "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2022.2026.pdf",
   "so_ementa": false
  },
  "analise": {
-  "resumo": "O projeto cria um programa para ajudar pessoas com 50 anos ou mais a conseguir emprego em Cubatão. Ele oferece cursos, ajuda com o currículo e vagas de trabalho para quem tem essa idade. O programa é de graça e quer combater o preconceito por causa da idade no trabalho. Com isso, o morador mais velho ganha mais chances de voltar ao mercado.",
+  "resumo": "A lei cria um programa para ajudar pessoas com 50 anos ou mais a conseguir emprego formal em Cubatão. O projeto oferece cursos, ajuda com currículos e vagas de trabalho exclusivas para essa faixa etária. A participação é totalmente gratuita e voluntária para os moradores.",
   "o_que_muda": [
-   "Cria o Programa Municipal de Valorização e Empregabilidade da Pessoa na Melhor Idade para pessoas com 50 anos ou mais.",
-   "Autoriza a Prefeitura a manter um cadastro de vagas de emprego para esse público, em papel ou na internet.",
-   "Garante ações como cursos, ajuda no currículo, seleção de candidatos e orientação sobre direitos trabalhistas.",
-   "Permite que a Prefeitura faça parcerias com empresas, escolas, sindicatos e órgãos públicos.",
-   "Define que a participação no programa é de graça e voluntária, sem virar funcionário da Prefeitura."
+   "Cria o Programa Municipal de Valorização e Empregabilidade da Pessoa na Melhor Idade.",
+   "Oferece capacitação profissional e atualização para pessoas com 50 anos ou mais.",
+   "Dá apoio na criação e atualização de currículos.",
+   "Faz a seleção prévia e encaminha os candidatos para vagas compatíveis.",
+   "Cria o Cadastro Municipal de Vagas de Emprego, que pode ser físico ou digital.",
+   "Permite parcerias com empresas privadas, escolas, sindicatos e órgãos públicos."
   ],
-  "quem_e_afetado": "As pessoas com 50 anos ou mais ganham o direito de participar do programa e buscar vagas. Empresas e entidades podem fazer parcerias com a prefeitura. Quem tem menos de 50 anos fica de fora do programa.",
-  "de_onde_sai_o_dinheiro": "O texto diz que os gastos vão sair do orçamento da Prefeitura que já existe, e que o dinheiro poderá ser aumentado se faltar.",
+  "quem_e_afetado": "Todas as pessoas com 50 anos ou mais que moram em Cubatão ganham o direito de participar do programa e buscar novas vagas. Empresas, escolas e órgãos públicos podem fazer parcerias para oferecer oportunidades. A lei avisa que participar não cria nenhum vínculo de emprego com a Prefeitura.",
+  "de_onde_sai_o_dinheiro": "O texto diz que o dinheiro sai do orçamento próprio da Prefeitura, que pode receber um reforço de verbas se for necessário.",
   "o_que_falta_definir": [
-   "Quais órgãos da Prefeitura vão cuidar do programa na prática.",
-   "Como será o cadastro das vagas e a inscrição das pessoas.",
-   "Quais empresas ou escolas vão fazer parceria.",
-   "Detalhes sobre as regras dos cursos e das vagas."
+   "Como funcionará o cadastro físico ou digital de vagas na prática.",
+   "Quais serão os cursos oferecidos na capacitação profissional.",
+   "Quais empresas e entidades vão assinar parceria com a Prefeitura."
   ],
   "palavras_dificeis": [
    {
-    "termo": "empregabilidade",
-    "explicacao": "Chance e facilidade que uma pessoa tem de conseguir e manter um emprego."
+    "termo": "mercado de trabalho formal",
+    "explicacao": "É o trabalho com carteira assinada e direitos garantidos por lei."
    },
    {
     "termo": "discriminação etária",
-    "explicacao": "Preconceito ou tratamento ruim contra alguém por causa da idade."
-   },
-   {
-    "termo": "terceiro setor",
-    "explicacao": "Conjunto de organizações sem fins lucrativos que ajudam a sociedade."
+    "explicacao": "É o preconceito contra as pessoas por causa da idade delas."
    },
    {
     "termo": "dotações orçamentárias",
-    "explicacao": "Dinheiro reservado no orçamento público para pagar gastos específicos."
+    "explicacao": "É o dinheiro reservado no cofre da Prefeitura para pagar os gastos."
    }
   ],
-  "justificativa_do_autor": "Segundo o autor, o projeto quer aproveitar a experiência das pessoas na melhor idade que querem trabalhar em Cubatão. O autor diz que muitos trabalhadores experientes acham portas fechadas só por causa da idade. A proposta cria uma política pública contínua para combater essa discriminação e garantir o direito ao trabalho e à dignidade.",
+  "justificativa_do_autor": "Segundo o autor, a lei quer valorizar a experiência de quem tem 50 anos ou mais e quer continuar trabalhando. Segundo o autor, muitas pessoas experientes encontram barreiras apenas pela idade e sofrem com a discriminação. Segundo o autor, a medida é justa e ajuda a garantir o bem-estar e a dignidade dos moradores da cidade.",
   "natureza": "politica_publica",
-  "limitacoes": "O documento não mostra quanto o programa vai custar ao todo nem quais empresas vão participar.",
+  "limitacoes": "",
   "pontos_de_atencao": [
    {
-    "ponto": "O projeto não define datas exatas para o programa começar a funcionar, pois deixa a regulamentação para o futuro.",
-    "trecho": "O Poder Executivo poderá regulamentar esta Lei no que couber."
-   }
-  ],
-  "pontos_descartados": [
-   {
-    "ponto": "O texto não traz punições para empresas que descriminam idosos.",
-    "trecho": "O texto não informa sobre multas ou penalidades para descumprimento.",
-    "motivo": "trecho nao encontrado no documento"
+    "ponto": "O dinheiro para pagar as ações sai do orçamento da Prefeitura, com chance de receber mais verbas se faltar.",
+    "trecho": "As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário."
    },
    {
-    "ponto": "O texto não diz quem vai fiscalizar o programa.",
-    "trecho": "O texto não informa quem fiscaliza a execução do programa.",
-    "motivo": "trecho nao encontrado no documento"
+    "ponto": "A lei entra em vigor logo no dia em que for publicada no Diário Oficial.",
+    "trecho": "Esta Lei entra em vigor na data de sua publicação."
+   },
+   {
+    "ponto": "O texto não define prazos específicos para o programa começar a funcionar na cidade.",
+    "trecho": ""
+   },
+   {
+    "ponto": "O texto não define multas ou punições para empresas que descumprirem as regras.",
+    "trecho": ""
    }
-  ]
+  ],
+  "pontos_descartados": []
  },
  "modelo": "Gemini (gemini-3.5-flash-lite)",
  "versao_prompt": "1e7596ac5d",
- "hash_documento": "7a7794dfbf63757a",
- "gerado_em": "2026-11-08T03:21:47Z"
+ "hash_documento": "129c4a321cc6cf8f",
+ "gerado_em": "2026-12-01T02:15:14Z"
 }

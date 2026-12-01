@@ -1,0 +1,65 @@
+{
+ "materia": {
+  "tipo": "PL",
+  "numero": "105",
+  "ano": "2026",
+  "autoria": null,
+  "ementa": "INSTITUI, NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE CUBATÃO, O DIA DO MÚSICO CATÓLICO E DÁ OUTRAS PROVIDÊNCIAS."
+ },
+ "documento": {
+  "fonte": "texto integral do projeto publicado no site da Camara",
+  "url": "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-105.2026",
+  "so_ementa": false
+ },
+ "analise": {
+  "resumo": "Este projeto cria o Dia do Músico Católico no calendário oficial de Cubatão. A data escolhida é 22 de novembro de cada ano. O objetivo é homenagear os músicos que tocam e cantam nas igrejas católicas da cidade. A lei entra em vigor no dia em que for publicada.",
+  "o_que_muda": [
+   "O Dia do Músico Católico passa a fazer parte do calendário oficial de Cubatão.",
+   "A data oficial de comemoração será todo dia 22 de novembro."
+  ],
+  "quem_e_afetado": "A medida afeta os músicos católicos de Cubatão, que recebem uma homenagem oficial do município. A população da cidade também é lembrada sobre a data comemorativa no calendário. Ninguém ganha novas obrigações ou punições.",
+  "de_onde_sai_o_dinheiro": "O texto não diz de onde sai o dinheiro.",
+  "o_que_falta_definir": [
+   "O texto não define se haverá eventos oficiais ou gastos pagos pela prefeitura no dia da comemoração."
+  ],
+  "palavras_dificeis": [
+   {
+    "termo": "música sacra",
+    "explicacao": "Música religiosa feita para ser cantada ou tocada em celebrações sagradas."
+   },
+   {
+    "termo": "canto litúrgico",
+    "explicacao": "Canto próprio para acompanhar os rituais e as cerimônias religiosas."
+   },
+   {
+    "termo": "laicidade do Estado",
+    "explicacao": "O princípio de que o governo não tem religião oficial e trata todas de forma igual."
+   }
+  ],
+  "justificativa_do_autor": "Segundo o autor, a proposta homenageia cantores, instrumentistas e regentes que se dedicam à música nas comunidades católicas da cidade. A escolha do dia 22 de novembro remete a Santa Cecília, que é a padroeira dos músicos. O autor também destaca que a preparação e os ensaios exigem tempo e dedicação, mantendo vivas as práticas musicais da fé cristã.",
+  "natureza": "homenagem_ou_data",
+  "limitacoes": "O documento não informa se haverá custos para a prefeitura com festas ou eventos na data comemorativa.",
+  "pontos_de_atencao": [
+   {
+    "ponto": "O projeto tem efeito simbólico e cria uma data comemorativa, sem citar custos ou verbas.",
+    "trecho": "INSTITUI, NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE CUBATÃO, O DIA DO MÚSICO CATÓLICO E DÁ OUTRAS PROVIDÊNCIAS."
+   }
+  ],
+  "pontos_descartados": [
+   {
+    "ponto": "O texto não traz regras de fiscalização.",
+    "trecho": "O texto não informa sobre órgãos de fiscalização.",
+    "motivo": "trecho nao encontrado no documento"
+   },
+   {
+    "ponto": "O texto não prevê penalidades ou multas.",
+    "trecho": "O texto não informa sobre multas ou penalidades.",
+    "motivo": "trecho nao encontrado no documento"
+   }
+  ]
+ },
+ "modelo": "Gemini (gemini-3.5-flash-lite)",
+ "versao_prompt": "1e7596ac5d",
+ "hash_documento": "47c66e81b275bdb3",
+ "gerado_em": "2026-12-01T02:16:46Z"
+}
