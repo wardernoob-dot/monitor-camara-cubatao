@@ -8,7 +8,7 @@ manchete: Barrado em outubro, aprovado em dezembro: empréstimo de R$ 450 milhõ
 linha_fina: Do pedido rejeitado para o aprovado, mudaram R$ 50 milhões e 17 dias. As perguntas sem resposta continuam as mesmas. A conta vai durar 20 anos, com o FPM da cidade como garantia.
 projetos: pl-95-2026, pl-75-2026
 foto_alt: Homem entrando em uma agência da Caixa Econômica Federal, com a fachada azul e o logotipo da Caixa
-foto_legenda: Agência da Caixa em Brasília (DF). Foto ilustrativa, não é de Cubatão.
+foto_legenda: Agência da Caixa em Brasília (DF).
 foto_credito: Marcelo Camargo/Agência Brasil
 foto_licenca: Reprodução autorizada com crédito (Agência Brasil)
 foto_link: https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/caixa_fgts_mcmgo_abr_13091923081.jpg
