@@ -6,6 +6,7 @@ chapeu: Crianças e adolescentes
 manchete: Conselho Tutelar vai ganhar sede própria na Vila Couto, e o preço só entrou no projeto porque a Câmara pediu
 linha_fina: A Prefeitura mandou o pedido para comprar o imóvel sem dizer quanto ia pagar. Com o ajuste, o teto é de R$ 550 mil, pagos pelo fundo da criança.
 projetos: pl-89-2026
+votacao: pl-89-2026 2026-12-01 2a_discussao
 foto_alt: Vista de Cubatão do alto da Serra do Mar, com a mata em primeiro plano, a cidade e o mangue ao fundo
 foto_legenda: Cubatão vista da Serra do Mar.
 foto_credito: Ulrich Peters
@@ -58,5 +59,7 @@ O projeto vai para o prefeito sancionar ou vetar. Com a lei, a Prefeitura pode f
 
 ## Documentos
 
+- [Resumo oficial da 41ª Sessão Ordinária (01/12/2026), com a 1ª discussão](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-41a-sessao-ordinaria-01-12-2026/at_download/file)
+- [Resumo oficial da 34ª Sessão Extraordinária (01/12/2026), com a 2ª discussão](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-34a-sessao-extraordinaria-01-12-2026/at_download/file)
 - [Pauta da 41ª Sessão Ordinária, com o projeto e o parecer (PDF, 169 páginas)](https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/41a%20%2030.11.2026.pdf)
 - [Transmissão da sessão de 1º/12 (Facebook da TV Câmara)](https://www.facebook.com/tvcamaracubatao/videos/1173484891794598)

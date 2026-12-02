@@ -7,6 +7,7 @@ chapeu: Dinheiro da cidade
 manchete: Barrado em outubro, aprovado em dezembro: empréstimo de R$ 450 milhões passa sem lista de obras, sem juros e sem valor das parcelas
 linha_fina: Do pedido rejeitado para o aprovado, mudaram R$ 50 milhões e 17 dias. As perguntas sem resposta continuam as mesmas. A conta vai durar 20 anos, com o FPM da cidade como garantia.
 projetos: pl-95-2026, pl-75-2026
+votacao: pl-95-2026 2026-12-01 2a_discussao
 foto_alt: Homem entrando em uma agência da Caixa Econômica Federal, com a fachada azul e o logotipo da Caixa
 foto_legenda: Agência da Caixa em Brasília (DF).
 foto_credito: Marcelo Camargo/Agência Brasil
@@ -146,6 +147,8 @@ Sem a emenda, a lei não cria nenhum relatório próprio do empréstimo para a C
 
 ## Documentos
 
+- [Resumo oficial da 41ª Sessão Ordinária (01/12/2026), com a 1ª discussão](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-41a-sessao-ordinaria-01-12-2026/at_download/file)
+- [Resumo oficial da 34ª Sessão Extraordinária (01/12/2026), com a 2ª discussão](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-34a-sessao-extraordinaria-01-12-2026/at_download/file)
 - [Pauta da 41ª Sessão Ordinária, com o projeto, os pareceres e a emenda (PDF, 169 páginas)](https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/41a%20%2030.11.2026.pdf)
 - [Transmissão da sessão de 1º/12, parte 1 (Facebook da TV Câmara)](https://www.facebook.com/tvcamaracubatao/videos/1173484891794598)
 - [Transmissão da sessão de 1º/12, parte 2, com a votação final (Facebook da TV Câmara)](https://www.facebook.com/tvcamaracubatao/videos/1970784157639834)

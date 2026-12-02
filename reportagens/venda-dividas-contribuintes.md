@@ -6,6 +6,7 @@ chapeu: Dinheiro da cidade
 manchete: Prefeitura vai poder vender a fundos de investimento as dívidas dos moradores. Quanto vai vender, por quanto e por quê, o projeto não diz
 linha_fina: A justificativa mandada aos vereadores não tem uma linha sobre por que vender. Nem o título do projeto chegou inteiro.
 projetos: pl-79-2026
+votacao: pl-79-2026 2026-12-01 2a_discussao
 foto_alt: Vista de Cubatão do alto da Serra do Mar, com a mata em primeiro plano, a cidade e o mangue ao fundo
 foto_legenda: Cubatão vista da Serra do Mar.
 foto_credito: Ulrich Peters
@@ -64,7 +65,7 @@ Algumas regras estão no texto:
 
 O projeto chegou em agosto, com pedido de urgência. Entrou na pauta em 20 de outubro e em 27 de novembro, e não foi votado. Em 27 de novembro, a leitura dele foi interrompida por uma briga dentro da Câmara.
 
-Em 1º de dezembro, passou em primeira e em segunda votação na mesma noite, com ajustes de redação. Agora vai para o prefeito sancionar ou vetar.
+Em 1º de dezembro, passou em primeira e em segunda votação na mesma noite. Na primeira, foi aprovado com emendas, segundo o resumo oficial da sessão. Agora vai para o prefeito sancionar ou vetar.
 
 ## Palavras difíceis explicadas
 
@@ -76,6 +77,8 @@ Em 1º de dezembro, passou em primeira e em segunda votação na mesma noite, co
 
 ## Documentos
 
+- [Resumo oficial da 41ª Sessão Ordinária (01/12/2026), com a 1ª discussão](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-41a-sessao-ordinaria-01-12-2026/at_download/file)
+- [Resumo oficial da 34ª Sessão Extraordinária (01/12/2026), com a 2ª discussão](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-34a-sessao-extraordinaria-01-12-2026/at_download/file)
 - [Pauta da 41ª Sessão Ordinária, com o projeto, a mensagem e os pareceres (PDF, 169 páginas)](https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/41a%20%2030.11.2026.pdf)
 - [Transmissão da sessão de 1º/12, parte 1 (Facebook da TV Câmara)](https://www.facebook.com/tvcamaracubatao/videos/1173484891794598)
 - [Transmissão da sessão de 1º/12, parte 2 (Facebook da TV Câmara)](https://www.facebook.com/tvcamaracubatao/videos/1970784157639834)
