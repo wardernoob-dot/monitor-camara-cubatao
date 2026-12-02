@@ -259,6 +259,11 @@
   "estado": "igual",
   "historico": []
  },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/34a%2001.12.2026.pdf": {
+  "conferido_em": "2026-12-02T21:40:12+00:00",
+  "estado": "igual",
+  "historico": []
+ },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/35a%20%2020.10.2026.pdf": {
   "conferido_em": "2026-11-27T00:41:07+00:00",
   "estado": "grande_demais",
@@ -756,6 +761,41 @@
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2041.2026.pdf": {
   "conferido_em": "2026-12-01T22:45:26+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2042.2026.pdf": {
+  "conferido_em": "2026-12-02T21:40:14+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2043.2026.pdf": {
+  "conferido_em": "2026-12-02T21:40:17+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2044.2026.pdf": {
+  "conferido_em": "2026-12-02T21:40:20+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2045.2026_.pdf": {
+  "conferido_em": "2026-12-02T21:40:22+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2046.2026.pdf": {
+  "conferido_em": "2026-12-02T21:40:24+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2047.2026.pdf": {
+  "conferido_em": "2026-12-02T21:40:26+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2048.2026.pdf": {
+  "conferido_em": "2026-12-02T21:40:28+00:00",
   "estado": "igual",
   "historico": []
  }

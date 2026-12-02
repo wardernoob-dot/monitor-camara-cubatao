@@ -636,7 +636,7 @@
    "nome": "Alessandro Donizete de Oliveira",
    "bancada_declarada": "REPUBLICANOS",
    "presenca": {
-    "sim": 70,
+    "sim": 72,
     "justificada": 2
    }
   },
@@ -644,7 +644,7 @@
    "nome": "Alexandre Mendes da Silva",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 67,
+    "sim": 69,
     "ausente": 3,
     "justificada": 2
    }
@@ -653,7 +653,7 @@
    "nome": "Allan Matias Barboza de Souza",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 63,
+    "sim": 65,
     "justificada": 6,
     "ausente": 2
    }
@@ -662,7 +662,7 @@
    "nome": "Anderson de Lana Andrade",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 44,
+    "sim": 46,
     "justificada": 4
    }
   },
@@ -670,7 +670,7 @@
    "nome": "Daniel Barbosa de Assis Silva",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 71,
+    "sim": 73,
     "ausente": 1
    }
   },
@@ -678,7 +678,7 @@
    "nome": "Edson Menezes Mota",
    "bancada_declarada": "UNIÃO BRASIL",
    "presenca": {
-    "sim": 64,
+    "sim": 66,
     "justificada": 8
    }
   },
@@ -694,7 +694,7 @@
    "bancada_declarada": null,
    "presenca": {
     "justificada": 1,
-    "sim": 70,
+    "sim": 72,
     "ausente": 1
    }
   },
@@ -709,7 +709,7 @@
    "nome": "Jair Ferreira Lucas",
    "bancada_declarada": "PSDB",
    "presenca": {
-    "sim": 71,
+    "sim": 73,
     "ausente": 1
    }
   },
@@ -717,7 +717,7 @@
    "nome": "Joemerson Alves de Souza",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 68,
+    "sim": 70,
     "justificada": 4
    }
   },
@@ -725,7 +725,7 @@
    "nome": "José Afonso",
    "bancada_declarada": "PSD",
    "presenca": {
-    "sim": 69,
+    "sim": 71,
     "justificada": 2
    }
   },
@@ -733,7 +733,7 @@
    "nome": "José Elan dos Santos Gomes",
    "bancada_declarada": "AGIR",
    "presenca": {
-    "sim": 69,
+    "sim": 71,
     "justificada": 2,
     "ausente": 1
    }
@@ -742,7 +742,7 @@
    "nome": "Márcio Silva Nascimento",
    "bancada_declarada": "PSB",
    "presenca": {
-    "sim": 69,
+    "sim": 71,
     "justificada": 2,
     "ausente": 1
    }
@@ -751,7 +751,7 @@
    "nome": "Marcos Roberto Silva",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 69,
+    "sim": 71,
     "justificada": 3
    }
   },
@@ -766,7 +766,7 @@
    "nome": "Ronaldo Araújo Queiroz",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 69,
+    "sim": 71,
     "justificada": 2,
     "ausente": 1
    }
@@ -776,7 +776,7 @@
    "bancada_declarada": "PSD",
    "presenca": {
     "justificada": 5,
-    "sim": 66,
+    "sim": 68,
     "ausente": 1
    }
   },

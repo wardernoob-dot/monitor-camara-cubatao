@@ -519,6 +519,16 @@
   "titulo": "PAUTA DA 34ª SESSÃO ORDINÁRIA",
   "url": "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/34a%20%2013.10.2026.pdf"
  },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/34a%2001.12.2026.pdf": {
+  "baixado_em": "2026-12-02T21:37:12+00:00",
+  "bytes": 92887,
+  "paginas": 1,
+  "precisa_ocr": false,
+  "secao": "pauta",
+  "sha256": "5620a8824f5a9598fd9b4df98b8bb923db99360a8f3d5025e958572ccbd959e4",
+  "titulo": "PAUTA DA 34ª SESSÃO EXTRAORDINÁRIA",
+  "url": "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/34a%2001.12.2026.pdf"
+ },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/35a%20%2020.10.2026.pdf": {
   "baixado_em": "2026-11-05T15:37:28+00:00",
   "bytes": 26774896,
@@ -2039,6 +2049,16 @@
   "titulo": "INSTITUI, NO CALENDÁRIO OFICIAL DO MUNICÍPIO DE CUBATÃO, O DIA DO MÚSICO CATÓLICO E DÁ OUTRAS PROVIDÊNCIAS.",
   "url": "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-105.2026"
  },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-106.2026": {
+  "baixado_em": "2026-12-02T21:37:23+00:00",
+  "bytes": 11418268,
+  "paginas": 18,
+  "precisa_ocr": true,
+  "secao": "projetos",
+  "sha256": "98de161dc03e6152953499f3d3b2874c290bd50e5b27eef597c074dcb3e66ba1",
+  "titulo": "INSTITUI A POLÍTICA MUNICIPAL DE SEGURANÇA E ADAPTAÇÃO CLIMÁTICA DE CUBATÃO - PMSAC E DÁ OUTRAS PROVIDÊNCIAS.",
+  "url": "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-106.2026"
+ },
  "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-27-2026-veto-integral": {
   "baixado_em": "2026-11-05T15:37:41+00:00",
   "bytes": 4386749,
@@ -2639,6 +2659,16 @@
   "titulo": "RESUMO DA 33ª SESSÃO EXTRAORDINÁRIA - 27/11/2026",
   "url": "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-33a-sessao-extraordinaria-27-11-2026/at_download/file"
  },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-34a-sessao-extraordinaria-01-12-2026/at_download/file": {
+  "baixado_em": "2026-12-02T21:36:57+00:00",
+  "bytes": 440762,
+  "paginas": 3,
+  "precisa_ocr": false,
+  "secao": "resumo",
+  "sha256": "b1027009abfaced04e66cca79e90f6671281c879422ee5e5dde939c275024698",
+  "titulo": "RESUMO DA 34ª SESSÃO EXTRAORDINÁRIA - 01/12/2026",
+  "url": "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-34a-sessao-extraordinaria-01-12-2026/at_download/file"
+ },
  "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-3a-sessao-extraordinaria-19-02-2026/at_download/file": {
   "baixado_em": "2026-11-05T15:30:47+00:00",
   "bytes": 497376,
@@ -3048,6 +3078,16 @@
   "sha256": "d271241fbeb96321361bb2c7fe28be6c02f95200f83c695a1f715752f468d6df",
   "titulo": "RESUMO DA 40ª SESSÃO ORDINÁRIA - 24/11/2026",
   "url": "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-40a-sessao-ordinaria-24-11-2026/at_download/file"
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-41a-sessao-ordinaria-01-12-2026/at_download/file": {
+  "baixado_em": "2026-12-02T21:36:55+00:00",
+  "bytes": 530503,
+  "paginas": 6,
+  "precisa_ocr": false,
+  "secao": "resumo",
+  "sha256": "69a4d3174672785365734d97b023bf20fc70847dd25201f2e6e603c040a3f03e",
+  "titulo": "RESUMO DA 41ª SESSÃO ORDINÁRIA - 01/12/2026",
+  "url": "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-41a-sessao-ordinaria-01-12-2026/at_download/file"
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-4a-sessao-ordinaria-24-02-2026/at_download/file": {
   "baixado_em": "2026-11-05T15:29:31+00:00",
