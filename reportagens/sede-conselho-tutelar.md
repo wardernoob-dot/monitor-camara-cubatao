@@ -1,6 +1,6 @@
 ---
 id: sede-conselho-tutelar
-status: rascunho
+status: publicado
 data: 2026-12-02
 chapeu: Crianças e adolescentes
 manchete: Conselho Tutelar vai ganhar sede própria na Vila Couto, e o preço só entrou no projeto porque a Câmara pediu
@@ -12,7 +12,7 @@ foto_credito: Ulrich Peters
 foto_licenca: CC BY-SA 2.0, via Wikimedia Commons
 foto_link: https://commons.wikimedia.org/wiki/File:Vista_parcial_de_Cubat%C3%A3o_SP_a_partir_da_Serra_do_Mar.jpg
 foto_ilustrativa: não
-aprovado_por:
+aprovado_por: equipe Voto a voto
 ---
 ## Em poucas palavras
 
