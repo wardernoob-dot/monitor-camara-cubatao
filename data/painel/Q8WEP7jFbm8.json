@@ -236,7 +236,7 @@
     "numero": "79",
     "ano": "2026",
     "turno": null,
-    "parecer": null,
+    "parecer": "Parecer em Separado - Contrário",
     "autor": "Vereador Rony Martins",
     "ref": null,
     "identificado": true,
@@ -252,7 +252,7 @@
      "numero": "79",
      "ano": "2026",
      "emenda": false,
-     "parecer": null,
+     "parecer": "Parecer em Separado - Contrário",
      "turno": null
     }
    }
@@ -432,7 +432,7 @@
     "numero": "95",
     "ano": "2026",
     "turno": null,
-    "parecer": null,
+    "parecer": "Parecer Complementar Favorável",
     "autor": null,
     "ref": null,
     "identificado": true,
@@ -448,7 +448,7 @@
      "numero": "95",
      "ano": "2026",
      "emenda": false,
-     "parecer": null,
+     "parecer": "Parecer Complementar Favorável",
      "turno": null
     }
    }
@@ -496,7 +496,7 @@
     "numero": "95",
     "ano": "2026",
     "turno": null,
-    "parecer": null,
+    "parecer": "Parecer em Separado - Contrário",
     "autor": "Vereador Rony Martins",
     "ref": null,
     "identificado": true,
@@ -512,7 +512,7 @@
      "numero": "95",
      "ano": "2026",
      "emenda": false,
-     "parecer": null,
+     "parecer": "Parecer em Separado - Contrário",
      "turno": null
     }
    }
