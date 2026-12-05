@@ -1,10 +1,10 @@
 ---
 id: cessao-servidores
 status: publicado
-data: 2026-11-21
+data: 2026-12-05
 chapeu: Dinheiro público
 manchete: Servidor de Cubatão emprestado a outro órgão terá salário e previdência pagos por quem o recebe
-linha_fina: Projeto da Prefeitura cria regras para ceder funcionários concursados a outros órgãos públicos. Foi aprovado pela Câmara com emendas e agora depende do prefeito.
+linha_fina: Projeto da Prefeitura cria regras para ceder funcionários concursados a outros órgãos públicos. Foi aprovado pela Câmara com emendas, e o prefeito vetou o texto inteiro em 1º de dezembro.
 projetos: pl-58-2026
 votacao: pl-58-2026 2026-11-10 2a_discussao
 foto_alt: Prédios de órgãos públicos ao longo de um gramado, sob céu azul
@@ -66,17 +66,19 @@ A cessão que não tem prazo definido terá até 180 dias para se adequar à lei
 
 O projeto foi aprovado com emendas apresentadas em conjunto pelos 15 vereadores, segundo a notícia da Câmara.
 
-O Voto a voto não encontrou o texto dessas emendas publicado no site da Câmara. Por isso, este texto descreve a versão original enviada pela Prefeitura, e algum ponto pode ter mudado.
+O Voto a voto não encontrou o texto dessas emendas publicado no site da Câmara. Por isso, este texto descreve a versão original enviada pela Prefeitura.
+
+O ofício do veto, de dezembro, mostra que vários pontos mudaram, como o limite de 12 meses e as regras do estágio probatório. As mudanças, segundo a Prefeitura, estão [neste outro texto](#/o-que-muda/veto-cessao-servidores).
 
 O projeto também não informa quantos servidores estão cedidos hoje, nem para quais órgãos.
 
 ## O que acontece agora
 
-O projeto já passou pelas duas votações e pela redação final na Câmara.
+O projeto passou pelas duas votações e pela redação final na Câmara em 10 de novembro.
 
-Agora vai para o prefeito, que pode sancionar (transformar em lei) ou vetar.
+Em 1º de dezembro, o prefeito vetou o projeto inteiro (Ofício 148/2026/SEJUR). Segundo o ofício, as emendas dos vereadores mudaram demais o texto original, e vetar só uma parte não traria a versão original de volta.
 
-Se virar lei, passa a valer no dia da publicação.
+Agora a Câmara vai votar o veto. Se mantiver, o projeto é arquivado. Se derrubar, o texto aprovado pelos vereadores segue para virar lei.
 
 ## Palavras difíceis explicadas
 
@@ -87,8 +89,10 @@ Se virar lei, passa a valer no dia da publicação.
 - Regime próprio de previdência: a previdência dos servidores públicos do município, separada do INSS.
 - Desvio de função: colocar o servidor para fazer um trabalho que não é o do cargo dele.
 - Emenda: mudança no texto do projeto proposta pelos vereadores.
+- Veto: quando o prefeito barra um projeto aprovado pela Câmara.
 
 ## Documentos
 
+- [Veto integral do prefeito (Ofício 148/2026/SEJUR)](https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/veto-total-ao-pl-58-of-148-2026-sejur)
 - [Projeto de Lei 58/2026, com a mensagem do prefeito](https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2058.2026.pdf)
 - [Notícia da Câmara sobre a votação de 10/11/2026](https://www.cubatao.sp.leg.br/camara-aprova-veto-parcial-ao-projeto-de-combate-e-prevencao-a-ludopatia)
