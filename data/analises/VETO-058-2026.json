@@ -1,0 +1,44 @@
+{
+ "tipo_analise": "veto",
+ "materia": {
+  "tipo": "VETO",
+  "numero": "58",
+  "ano": "2026",
+  "alcance": "integral"
+ },
+ "documento": {
+  "fonte": "texto do oficio publicado no site da Camara",
+  "url": "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/veto-total-ao-pl-58-of-148-2026-sejur",
+  "oficio": "Ofício nº 148/2026/SEJUR",
+  "data_oficio": "2026-12-01"
+ },
+ "analise": {
+  "resumo": "Segundo a Prefeitura, o Projeto de Lei nº 58/2026 foi totalmente vetado porque as alterações feitas pela Câmara criaram regras que prejudicam a gestão dos servidores e a autonomia da administração municipal.",
+  "o_que_foi_vetado": [
+   "Projeto de Lei nº 58/2026 inteiro"
+  ],
+  "fundamento": "interesse_publico",
+  "limitacoes": "Não é possível saber o texto final completo das emendas que os vereadores aprovaram nem os detalhes da mensagem explicativa original além do que o ofício menciona.",
+  "razoes": [
+   {
+    "razao": "A Procuradoria Geral do Município apontou que o projeto tem problemas de inconstitucionalidade.",
+    "trecho": "A Procuradoria Geral do Município manifestou-se pela inconstitucionalidade do referido projeto de Lei, razão pela qual, nos termos do artigo 56 da Lei Orgânica do Município, cabe o veto total."
+   },
+   {
+    "razao": "As mudanças feitas pelos vereadores tiraram regras importantes para proteger o interesse público e a gestão dos órgãos.",
+    "trecho": "as emendas parlamentares, consideradas em seu conjunto, modificaram substancialmente a disciplina originalmente proposta para o instituto da cessão, afastando importantes mecanismos destinados à proteção do interesse público municipal"
+   }
+  ],
+  "razoes_descartadas": [
+   {
+    "razao": "Os artigos 5º, 6º e 11 tiraram o poder do órgão que empresta o funcionário de decidir o fim da cessão com facilidade, dando esse poder de escolha ao órgão que recebe.",
+    "trecho": "Estabelece-se, assim, evidente assimetria de tratamento entre os órgãos cedente e cessionário: enquanto a este último é assegurada a possibilidade de encerrar a cessão mediante simples manifestação expressa de desinteresse, àquele... impõe-se a demonstração de motivo superveniente de interesse público",
+    "motivo": "trecho nao encontrado no oficio"
+   }
+  ]
+ },
+ "modelo": "Gemini (gemini-3.5-flash-lite)",
+ "versao_prompt": "bfd1e5f30b",
+ "hash_documento": "9cd4d413db5b3266",
+ "gerado_em": "2026-12-05T17:00:17Z"
+}
