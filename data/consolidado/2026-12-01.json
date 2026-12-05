@@ -43,7 +43,7 @@
    "resultado_oficial": "aprovado",
    "votacoes": [
     {
-     "etapa": "unica",
+     "etapa": "parecer",
      "painel": {
       "video": "https://www.youtube.com/watch?v=Q8WEP7jFbm8",
       "n": 4,
@@ -81,7 +81,7 @@
      },
      "resumo": null,
      "conferencia": {
-      "status": "so_painel",
+      "status": "resumo_nao_registra",
       "divergencias": []
      }
     },
@@ -546,7 +546,7 @@
      }
     },
     {
-     "etapa": "unica",
+     "etapa": "parecer",
      "painel": {
       "video": "https://www.youtube.com/watch?v=Q8WEP7jFbm8",
       "n": 7,
@@ -584,12 +584,12 @@
      },
      "resumo": null,
      "conferencia": {
-      "status": "so_painel",
+      "status": "resumo_nao_registra",
       "divergencias": []
      }
     },
     {
-     "etapa": "unica",
+     "etapa": "parecer",
      "painel": {
       "video": "https://www.youtube.com/watch?v=Q8WEP7jFbm8",
       "n": 8,
@@ -627,7 +627,7 @@
      },
      "resumo": null,
      "conferencia": {
-      "status": "so_painel",
+      "status": "resumo_nao_registra",
       "divergencias": []
      }
     },

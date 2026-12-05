@@ -186,8 +186,10 @@ def rotulo_etapa(x: dict) -> str:
     e = ETAPA.get(x["etapa"], x["etapa"])
     lido = ((x.get("painel") or {}).get("lido") or "")
     if x["etapa"] == "parecer" and (mm := re.search(
-            r"Parecer(?:\s+em\s+(?:separado|conjunto))?\s+(?:favor\S*|contr\S*)(?:\s+em\s+separado)?", lido, re.I)):
-        e = re.sub(r"\s+", " ", mm.group(0)).strip()
+            r"Parecer(?:\s+(?:em\s+(?:separado|conjunto)|complementar)\s*[-–:]?)?\s+(?:favor\S*|contr\S*)(?:\s+em\s+separado)?",
+            lido, re.I)):
+        # "Parecer em Separado - Contrário" -> "Parecer em separado contrário"
+        e = re.sub(r"\s+", " ", re.sub(r"\s*[-–:]\s*", " ", mm.group(0))).strip()
         e = e[:1].upper() + e[1:].lower()
     return e
 

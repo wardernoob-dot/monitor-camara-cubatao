@@ -56,6 +56,10 @@ def test_interpretar_cabecalhos_reais():
     assert interpretar("Parecer Favorável ao PL nº 53/2026")["tipo"] == "PL"
     assert interpretar("Relatório Final - CEI - Resolução nº 3.122")["numero"] == "3.122"
     assert interpretar("PL nº [?]/2026 - 2ª Discussão")["identificado"] is False
+    # 41a ordinaria (01/12/2026): sem reconhecer o parecer, a votacao virava "unica" e o PL aparecia como rejeitado
+    assert interpretar("Parecer em Separado - Contrário ao PL nº 95/2026 - Autor: Vereador Rony Martins")["parecer"]
+    assert interpretar("Parecer Complementar Favorável ao PL nº 95/2026")["parecer"]
+    assert interpretar("Parecer Complementar Favorável ao PL nº 95/2026")["numero"] == "95"
 
 
 def test_tira_de_cabecalhos():
