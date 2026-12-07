@@ -304,6 +304,11 @@
   "estado": "igual",
   "historico": []
  },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/42a%20%2008.12.2026.pdf": {
+  "conferido_em": "2026-12-07T22:01:50+00:00",
+  "estado": "igual",
+  "historico": []
+ },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/4a-24-02.2026": {
   "conferido_em": "2026-11-27T13:57:49+00:00",
   "estado": "igual",
@@ -1076,6 +1081,41 @@
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-76.2026": {
   "conferido_em": "2026-12-07T08:19:52+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-77.2026": {
+  "conferido_em": "2026-12-07T22:01:51+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-79.2026": {
+  "conferido_em": "2026-12-07T22:01:54+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-80.2026": {
+  "conferido_em": "2026-12-07T22:01:56+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-82.2026-1": {
+  "conferido_em": "2026-12-07T22:01:59+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-83.2026": {
+  "conferido_em": "2026-12-07T22:02:01+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-84.2026": {
+  "conferido_em": "2026-12-07T22:02:04+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-85.2026": {
+  "conferido_em": "2026-12-07T22:02:06+00:00",
   "estado": "igual",
   "historico": []
  }
