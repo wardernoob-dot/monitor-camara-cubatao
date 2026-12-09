@@ -1,7 +1,7 @@
 ---
 id: sede-conselho-tutelar
 status: publicado
-data: 2026-12-02
+data: 2026-12-08
 chapeu: Crianças e adolescentes
 manchete: Conselho Tutelar vai ganhar sede própria na Vila Couto, e o preço só entrou no projeto porque a Câmara pediu
 linha_fina: A Prefeitura mandou o pedido para comprar o imóvel sem dizer quanto ia pagar. Com o ajuste, o teto é de R$ 550 mil, pagos pelo fundo da criança.
@@ -49,16 +49,22 @@ Ou seja: o dinheiro é da criança e vai virar o endereço de quem protege a cri
 
 ## O que acontece agora
 
-O projeto vai para o prefeito sancionar ou vetar. Com a lei, a Prefeitura pode fazer a escritura de compra.
+O prefeito sancionou o projeto em 8 de dezembro de 2026. Ele virou a **Lei 4.492**, publicada no Diário Oficial no mesmo dia. A lei vale desde a publicação.
+
+O texto da lei mantém o que a Câmara aprovou: teto de 550 mil reais, imóvel só para a sede do Conselho Tutelar e pagamento pelo fundo da criança.
+
+Agora a Prefeitura pode fazer a escritura de compra.
 
 ## Palavras difíceis explicadas
 
 - **Conselho Tutelar:** órgão da cidade, com conselheiros eleitos pela população, que protege os direitos de crianças e adolescentes.
 - **Fundo Municipal dos Direitos da Criança e do Adolescente:** conta separada do orçamento, controlada por um conselho, que só paga ações para crianças e adolescentes.
+- **Sanção:** quando o prefeito assina e o projeto vira lei.
 - **Escritura:** documento de cartório que formaliza a compra de um imóvel.
 
 ## Documentos
 
+- [Lei 4.492, de 8 de dezembro de 2026 (Diário Oficial de Cubatão, edição 2147)](https://diariooficial.cubatao.sp.gov.br/imprimir.php?acao=materia&id=26621)
 - [Resumo oficial da 41ª Sessão Ordinária (01/12/2026), com a 1ª discussão](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-41a-sessao-ordinaria-01-12-2026/at_download/file)
 - [Resumo oficial da 34ª Sessão Extraordinária (01/12/2026), com a 2ª discussão](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-34a-sessao-extraordinaria-01-12-2026/at_download/file)
 - [Pauta da 41ª Sessão Ordinária, com o projeto e o parecer (PDF, 169 páginas)](https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/41a%20%2030.11.2026.pdf)
