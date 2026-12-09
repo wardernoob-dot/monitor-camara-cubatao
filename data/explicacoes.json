@@ -579,6 +579,11 @@
   "modelo": "gemini-3.1-flash-lite",
   "texto": "Perdoa dívidas de impostos sobre imóveis do Esporte Clube Cubatão."
  },
+ "plc-91-2026": {
+  "hash": "96b795af7408",
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "Cria folgas de compensação para os guardas civis municipais que trabalham 12 horas seguidas com 36 horas de descanso."
+ },
  "pr-1-2026": {
   "hash": "0abd23478540",
   "modelo": "gemini-3.1-flash-lite",
