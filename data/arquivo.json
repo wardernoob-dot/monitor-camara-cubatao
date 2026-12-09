@@ -623,6 +623,24 @@
   "sha256": "77ecf72a4795851b25e67d1bba2d5056a96c8606f19325a9cb3850839f5f633a",
   "wayback": "https://web.archive.org/web/20261209113038/https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2058.2026.pdf"
  },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2059.2026.pdf": {
+  "confere": true,
+  "quando": "2026-12-09T15:43:18+00:00",
+  "sha256": "11555ba2a0a881b55f10ce267d6f14a49885e09700c3045412fc91148f0de831",
+  "wayback": "https://web.archive.org/web/20261209154256/https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2059.2026.pdf"
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2060.2026.pdf": {
+  "confere": true,
+  "quando": "2026-12-09T15:43:57+00:00",
+  "sha256": "799681019920109ca2378b70d70a0116acfacec7245c89197bae0b32d6aa3a66",
+  "wayback": "https://web.archive.org/web/20261209154332/https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2060.2026.pdf"
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2061.2026_.pdf": {
+  "confere": true,
+  "quando": "2026-12-09T15:45:17+00:00",
+  "sha256": "ddea66bd3ec85b4221eb30d574891e5a524fb8aa6c1b4be5a9936c52c004574d",
+  "wayback": "https://web.archive.org/web/20261209154451/https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%2061.2026_.pdf"
+ },
  "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL%20No%2028.2026.pdf": {
   "confere": true,
   "quando": "2026-12-05T16:57:17+00:00",
@@ -694,6 +712,12 @@
   "quando": "2026-12-08T11:01:28+00:00",
   "sha256": "a3eadb8f45c5732421059d2ce1a08738ef4f61adc8109a5a94b109ee04691b13",
   "wayback": "https://web.archive.org/web/20261208110107/https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PR%2005.2026.pdf"
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PR%2006.2026.pdf": {
+  "confere": true,
+  "quando": "2026-12-09T15:46:20+00:00",
+  "sha256": "57f7af3e0e80c1883911aa0f74c2b2c6c7cdfaf353c179f7a92dac34ac2bd072",
+  "wayback": "https://web.archive.org/web/20261209154557/https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PR%2006.2026.pdf"
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/Projeto_de_Resolucao_n._01-2026.pdf": {
   "confere": true,
