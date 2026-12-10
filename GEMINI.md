@@ -14,18 +14,22 @@ Este arquivo vale só para o branch `artes-nano`. O resto do repositório (site,
 
 **De onde sai cada post.** Cada post corresponde a um texto da seção "O que muda" do site, em `reportagens/<id>.md`. **Antes de cada post, lê o texto inteiro do tema** e entende o que mudou, pra quem, quando e o que ainda tá em aberto. Exemplo: em `reportagens/estacionamento-rotativo.md`, a lei cria estacionamento pago na rua a partir de janeiro de 2027, a CMT decide quais ruas e o preço sai por decreto. Ou seja, o morador vai pagar e ainda não sabe onde nem quanto. Essa dúvida é o coração do post.
 
-**Os posts que já foram pro ar** estão em `insta/nano/referencias/posts-anteriores/`, com as imagens originais e o `LEIA-ME.md` explicando cada slide e trazendo a legenda completa. **Lê esse LEIA-ME inteiro.** Ali tá a ideia, a estrutura e o que deu errado. Não é pra copiar: a gente tá refazendo porque o dono do projeto não gostou do resultado artístico.
+**Os posts que já foram pro ar** estão em `insta/nano/referencias/posts-anteriores/`, com o `LEIA-ME.md` explicando cada um. Servem **só pra entender o assunto, o tom e o guará**. **O visual deles é exatamente o que o dono do projeto não aguenta mais**: o cabeçalho com o logo e a etiqueta vermelha, o título preto em cima, a faixa azul embaixo com os chips, o botão "Arrasta e vê", a grade de bolinhas com foto, o fundo pêssego com a serra apagada e o guará recortado como figurinha. **Não reaproveita nenhum desses elementos de layout.** Se o teu slide parecer com um deles, tá errado.
 
 ## Teu papel
 
-Tu faz **o post inteiro do Instagram**, não só a ilustração. É um carrossel com todos os slides prontos pra publicar, mais a legenda.
+Tu é o **diretor de arte** do post inteiro do Instagram: capa, votos, slides extras e legenda. **Tens liberdade criativa total no layout, na linguagem visual e na composição.** O que é fixo tá listado abaixo; o resto, tu inventa.
 
-**Estrutura do carrossel (mínimo 2 slides, até 4):**
-1. **Capa.** Uma ilustração que conta a história, com o guará fazendo alguma coisa ligada ao tema. Tem chapéu (ex.: "Mexe no bolso"), título grande com a palavra-chave em destaque, pergunta provocativa pro morador, os fatos-chave curtos (quem propôs, quando começa, o que falta) e a chamada pra arrastar ("Arrasta e vê quem votou").
-2. **Votos.** "Como cada um votou", com a foto e o nome de **todos** os vereadores: a favor, contra, sem voto registrado e o presidente. Contra e a favor têm que ficar bem separados. Leva a fonte do voto.
-3. **Extras (opcional).** "E agora?", linha do tempo, o que já se sabe e o que falta. Só entra se ajudar a contar a história.
+**O que é fixo (o conteúdo, não o desenho):**
+- O personagem: o guará oficial (ver "Formato e estilo"), sempre o mesmo, mas fazendo coisas diferentes. Pode ter vários guarás na cena (moradores, motorista, fiscal, prefeito com a faixa), poses, expressões, ângulos e enquadramentos variados.
+- A capa tem que, sozinha, fazer o morador entender o assunto e a crítica, e dar vontade de arrastar.
+- Em algum slide aparecem **todos** os vereadores, com foto real e nome, e fica claro quem votou a favor, quem votou contra, quem ficou sem voto registrado e quem presidiu, com o placar, a data e a fonte.
+- Um selo pequeno "Voto a voto" em algum canto, pra marca.
+- Os fatos têm que estar certos (ver "Como fazer cada parte").
 
-**Legenda:** segue o modelo das legendas do `LEIA-ME.md`. Abre com uma pergunta ou chamada, conta o que aconteceu em linguagem simples, diz quem propôs e o placar, cita quem votou contra (ou a favor, conforme a história), faz uma pergunta pros comentários, põe a fonte e o link "Entenda o que muda: votoavoto.surge.sh/#/o-que-muda/<id>" e as hashtags. Pouco emoji.
+**O que é livre (e é pra explorar):** layout, tipografia, uso de cor, quantos slides (2 a 5), se a capa é cena cheia, quadrinho, capa de jornal popular, cartaz, mapa, infográfico ilustrado, cena com os votos dentro dela (ex.: cada vereador num carro estacionado, num parquímetro, numa vaga)... Inventa. **Proibido:** grade branca de bolinhas igual à dos posts antigos, faixa azul com chips, guará recortado colado no canto.
+
+**Legenda:** conteúdo igual ao das legendas antigas (chamada, o que aconteceu em linguagem simples, quem propôs, placar, quem votou contra, pergunta pros comentários, fonte, link "Entenda o que muda: votoavoto.surge.sh/#/o-que-muda/<id>" e hashtags), mas com redação tua. Pouco emoji. Não escreve "presidiu a sessão" sem estar no `dados.json`.
 
 ## Como fazer cada parte (importante)
 
@@ -42,8 +46,8 @@ Tu faz **o post inteiro do Instagram**, não só a ilustração. É um carrossel
 
 - 4:5, 1080×1350, PNG. Quem vê é o morador no celular: título enorme, nada de texto abaixo de uns 32 px, nome de vereador legível na miniatura.
 - O contador "1/2" do Insta cobre o canto de cima à direita, então não põe nada importante ali.
-- **Paleta do site:** fundo claro com céu de fim de tarde em pêssego (#fbeadf, #f8d2b4, #f3b78f), Serra do Mar e guarás voando. Azul #1f6a96 (escuro #154e70, claro #e0eef5), vermelho de destaque #d03b3b, verde #1f8f3a, amarelo #e8a21a.
-- **O guará oficial** é o dos posts já publicados: escarlate vivo (sem tom de flamingo), bico avermelhado na base escurecendo até a ponta, pele rosada entre o olho e o bico, tufo na nuca, desenho animado 2D. As poses em `insta/nano/referencias/guara_*.png` (modelo da Gabi) servem pro formato do corpo. Ele tem que ser o mesmo personagem em todos os slides e posts; se sair diferente, descarta e gera de novo.
+- **Cores da marca, pra usar com liberdade:** azul #1f6a96 (escuro #154e70, claro #e0eef5), vermelho #d03b3b, verde #1f8f3a, amarelo #e8a21a, pêssego (#fbeadf, #f8d2b4, #f3b78f). Não precisa ser sempre fundo pêssego com serra. Pode ser cor chapada forte, cena cheia, noite de Cubatão iluminada, o que servir à história, desde que fique claro e legível (nada escuro e pesado).
+- **O guará oficial** é o dos posts já publicados: escarlate vivo (sem tom de flamingo), bico avermelhado na base escurecendo até a ponta, pele rosada entre o olho e o bico, tufo na nuca, desenho animado 2D (cartum, não ave realista). As poses em `insta/nano/referencias/guara_*.png` (modelo da Gabi) servem pro formato do corpo. **Gera primeiro uma folha de personagem (model sheet)** com o guará em várias poses e expressões, salva em `insta/nano/referencias/guara_model_sheet.png` e usa essa folha como referência em todas as cenas, pra ele não mudar de slide pra slide. Se sair diferente, descarta e gera de novo.
 - **O que o dono do projeto odeia:** visual escuro ou pesado, cara de template de Canva, blocos brancos atrás do texto, coisa pequena demais pra ler no celular, guará e objetos fora de proporção, o guará sempre de frente e parado no centro, e repetir o cenário ou a composição de post anterior.
 - **O que a gente quer agora:** uma cena que conte a história sozinha, em Cubatão de verdade (rua, comércio, Serra do Mar, mangue, Prefeitura), com o guará em ação, ângulo e composição que ainda não apareceram, e o slide de votos bonito, sem cara de planilha.
 

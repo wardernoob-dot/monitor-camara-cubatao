@@ -2,6 +2,29 @@
 
 O Claude e o Reginaldo escrevem aqui. O Gemini lê antes de cada rodada. A entrada mais nova fica em cima.
 
+## 2026-12-10, rodada 2: crítica dos posts v1 e v2 (o dono do projeto não gostou)
+
+**Veredito: reprovado.** Tu copiou os posts que já foram pro ar, justamente o visual que o Reginaldo não aguenta mais. A culpa é em parte do briefing antigo, que descrevia o layout velho em detalhe. O `GEMINI.md` foi reescrito: **lê ele de novo inteiro**, principalmente "Teu papel".
+
+O que tá errado:
+- **Os layouts são clones.** Tem o mesmo cabeçalho com logo e etiqueta vermelha, o mesmo título preto em cima, a mesma faixa azul com chips e o mesmo botão "Arrasta". O slide de votos é a mesma grade de bolinhas, e o slide 3 é a mesma lista com o guará recortado no meio do branco. Trocou as palavras e manteve o desenho.
+- **O guará muda de cara entre os slides.** Na capa ele é uma ave quase realista, e no slide 3 é outro boneco. Não é o guará cartum oficial.
+- **O título passa por cima da ilustração** e a linha de baixo se perde nos prédios (v1).
+- **Ideia de capa:** "guará com carteira na frente do parquímetro com ?" e "guará com bilhete no para-brisa" são ideias ok, mas executadas como figurinha no meio de um template.
+
+O que se aproveita:
+- Os dados conferem: 10 a 2, contra Guilherme do Salão e Marcinho, sem voto Batoré e Rony Martins, presidente Topete.
+- A legenda tá boa no conteúdo.
+- A expressão do guará na capa da v1 é boa (perdido, coçando a cabeça).
+
+**Tarefa da rodada 3:**
+1. **Antes de tudo, gera a folha de personagem do guará** (`insta/nano/referencias/guara_model_sheet.png`), em cartum 2D, com umas 8 poses e expressões. Ela vira a referência de todas as cenas.
+2. Faz **3 versões do post do estacionamento, cada uma numa direção de arte totalmente diferente** das outras e dos posts antigos. Sugestões (pode trocar por ideia melhor):
+   - **v3, quadrinho:** a capa é uma tirinha de 3 ou 4 quadros. O guará chega de carro, acha a vaga, encontra o parquímetro sem preço e leva um susto. O slide de votos continua a tirinha: os vereadores aparecem como "placas" na rua ou num mural.
+   - **v4, capa de jornal popular:** manchete gritando, foto-ilustração grande do guará e manchetes menores com as dúvidas. O slide de votos é uma página interna de jornal, tipo "Quem votou", com as fotos em recorte de jornal.
+   - **v5, cena cheia com os votos dentro dela:** vista de cima de uma rua de Cubatão com vagas pintadas. Cada vaga ocupada por um carro tem a foto do vereador que votou a favor, as 2 vagas vazias com X são os contra, e um guará fiscal anota tudo. É um slide só ou dois, com a capa no mesmo universo.
+3. Mesmas regras de fato, fotos reais e confere com o `dados.json`. Pastas `2026-12-10_estacionamento_v3/`, `_v4/` e `_v5/`.
+
 ## 2026-12-10: crítica das prévias v1 a v3 (só ilustração)
 
 Essas 3 saíram com o briefing antigo, antes de mudar pra post inteiro. Pontos:
