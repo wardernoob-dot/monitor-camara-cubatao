@@ -1,0 +1,651 @@
+{
+ "data": "2026-12-08",
+ "status": "provisorio_painel",
+ "sessoes": [],
+ "transmissoes": [
+  {
+   "titulo": "42ª SESSÃO ORDINÁRIA DIA 08 DE DEZEMBRO DE 2026",
+   "url": "https://www.youtube.com/watch?v=zY-XnUJY-Ks"
+  }
+ ],
+ "noticias": [],
+ "materias": [
+  {
+   "tipo": "PLC",
+   "numero": "91",
+   "ano": "2026",
+   "autoria": "PREFEITO MUNICIPAL",
+   "assunto": "DISPÕE SOBRE A CONCESSÃO DE FOLGAS COMPENSATÓRIAS AOS GUARDAS CIVIS MUNICIPAIS SUBMETIDOS AO REGIME ESPECIAL DE TRABALHO DE 12 (DOZE) HORAS DE JORNADA POR 36 (TRINTA E SEIS) HORAS DE DESCANSO E DÁ OUTRAS PROVIDÊNCIAS",
+   "na_pauta": true,
+   "resultado_oficial": null,
+   "votacoes": [
+    {
+     "etapa": "parecer",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=zY-XnUJY-Ks",
+      "n": 2,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 11,
+       "NAO": 0,
+       "BRANCO": 3,
+       "AUSENTE": 1,
+       "?": 0
+      },
+      "votos": {
+       "alessandro donizete de oliveira": "SIM",
+       "alexandre mendes da silva": "BRANCO",
+       "joemerson alves de souza": "BRANCO",
+       "guilherme dos santos malaquias": "SIM",
+       "jose elan dos santos gomes": "SIM",
+       "jair ferreira lucas": "SIM",
+       "marcio silva nascimento": "SIM",
+       "ronaldo araujo queiroz": "SIM",
+       "roniele martins da silva": "BRANCO",
+       "marcos roberto silva": "SIM",
+       "daniel barbosa de assis silva": "SIM",
+       "jose afonso": "SIM",
+       "allan matias barboza de souza": "SIM",
+       "anderson de lana andrade": "SIM",
+       "edson menezes mota": "AUSENTE"
+      },
+      "completo": true,
+      "link": "https://youtu.be/zY-XnUJY-Ks?t=4590",
+      "evidencia": "painel/img/zY-XnUJY-Ks_02.jpg",
+      "lido": "Parecer em Conjunto Favorável - PLC nº 91/2026",
+      "validacao": "confirmado_pauta",
+      "aviso": null
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    },
+    {
+     "etapa": "1a_discussao",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=zY-XnUJY-Ks",
+      "n": 3,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 11,
+       "NAO": 0,
+       "BRANCO": 3,
+       "AUSENTE": 1,
+       "?": 0
+      },
+      "votos": {
+       "alessandro donizete de oliveira": "SIM",
+       "alexandre mendes da silva": "BRANCO",
+       "joemerson alves de souza": "SIM",
+       "guilherme dos santos malaquias": "BRANCO",
+       "jose elan dos santos gomes": "SIM",
+       "jair ferreira lucas": "BRANCO",
+       "marcio silva nascimento": "SIM",
+       "ronaldo araujo queiroz": "SIM",
+       "roniele martins da silva": "SIM",
+       "marcos roberto silva": "SIM",
+       "daniel barbosa de assis silva": "SIM",
+       "jose afonso": "SIM",
+       "allan matias barboza de souza": "SIM",
+       "anderson de lana andrade": "SIM",
+       "edson menezes mota": "AUSENTE"
+      },
+      "completo": true,
+      "link": "https://youtu.be/zY-XnUJY-Ks?t=4910",
+      "evidencia": "painel/img/zY-XnUJY-Ks_03.jpg",
+      "lido": "PLC nº 91/2026 - 1ª Discussão - Autor: Prefeito Municipal",
+      "validacao": "confirmado_pauta",
+      "aviso": null
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    },
+    {
+     "etapa": "2a_discussao",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=zY-XnUJY-Ks",
+      "n": 8,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 12,
+       "NAO": 0,
+       "BRANCO": 2,
+       "AUSENTE": 1,
+       "?": 0
+      },
+      "votos": {
+       "alessandro donizete de oliveira": "SIM",
+       "alexandre mendes da silva": "BRANCO",
+       "joemerson alves de souza": "SIM",
+       "guilherme dos santos malaquias": "SIM",
+       "jose elan dos santos gomes": "SIM",
+       "jair ferreira lucas": "BRANCO",
+       "marcio silva nascimento": "SIM",
+       "ronaldo araujo queiroz": "SIM",
+       "roniele martins da silva": "SIM",
+       "marcos roberto silva": "SIM",
+       "daniel barbosa de assis silva": "SIM",
+       "jose afonso": "SIM",
+       "allan matias barboza de souza": "SIM",
+       "anderson de lana andrade": "SIM",
+       "edson menezes mota": "AUSENTE"
+      },
+      "completo": true,
+      "link": "https://youtu.be/zY-XnUJY-Ks?t=10940",
+      "evidencia": "painel/img/zY-XnUJY-Ks_08.jpg",
+      "lido": "PLC nº 91/2026 - 2ª Discussão - Autor: Prefeito Municipal",
+      "validacao": "confirmado_pauta",
+      "aviso": null
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    }
+   ],
+   "sem_painel": false
+  },
+  {
+   "tipo": "PL",
+   "numero": "72",
+   "ano": "2026",
+   "autoria": "ANDERSON DE LANA ANDRADE",
+   "assunto": "INSTITUI DIRETRIZES PARA A POLÍTICA MUNICIPAL DE PROTEÇÃO AOS ACOLHEDORES DE ANIMAIS E DÁ OUTRAS PROVIDÊNCIAS",
+   "na_pauta": true,
+   "resultado_oficial": null,
+   "votacoes": [
+    {
+     "etapa": "parecer",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=zY-XnUJY-Ks",
+      "n": 6,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 9,
+       "NAO": 0,
+       "BRANCO": 5,
+       "AUSENTE": 1,
+       "?": 0
+      },
+      "votos": {
+       "alessandro donizete de oliveira": "SIM",
+       "alexandre mendes da silva": "BRANCO",
+       "joemerson alves de souza": "SIM",
+       "guilherme dos santos malaquias": "BRANCO",
+       "jose elan dos santos gomes": "SIM",
+       "jair ferreira lucas": "SIM",
+       "marcio silva nascimento": "SIM",
+       "ronaldo araujo queiroz": "SIM",
+       "roniele martins da silva": "BRANCO",
+       "marcos roberto silva": "SIM",
+       "daniel barbosa de assis silva": "BRANCO",
+       "jose afonso": "SIM",
+       "allan matias barboza de souza": "BRANCO",
+       "anderson de lana andrade": "SIM",
+       "edson menezes mota": "AUSENTE"
+      },
+      "completo": true,
+      "link": "https://youtu.be/zY-XnUJY-Ks?t=8650",
+      "evidencia": "painel/img/zY-XnUJY-Ks_06.jpg",
+      "lido": "Parecer em Conjunto Favorável - PL nº 72/2026",
+      "validacao": "confirmado_pauta",
+      "aviso": null
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    },
+    {
+     "etapa": "1a_discussao",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=zY-XnUJY-Ks",
+      "n": 7,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 12,
+       "NAO": 0,
+       "BRANCO": 2,
+       "AUSENTE": 1,
+       "?": 0
+      },
+      "votos": {
+       "alessandro donizete de oliveira": "SIM",
+       "alexandre mendes da silva": "BRANCO",
+       "joemerson alves de souza": "SIM",
+       "guilherme dos santos malaquias": "SIM",
+       "jose elan dos santos gomes": "BRANCO",
+       "jair ferreira lucas": "SIM",
+       "marcio silva nascimento": "SIM",
+       "ronaldo araujo queiroz": "SIM",
+       "roniele martins da silva": "SIM",
+       "marcos roberto silva": "SIM",
+       "daniel barbosa de assis silva": "SIM",
+       "jose afonso": "SIM",
+       "allan matias barboza de souza": "SIM",
+       "anderson de lana andrade": "SIM",
+       "edson menezes mota": "AUSENTE"
+      },
+      "completo": true,
+      "link": "https://youtu.be/zY-XnUJY-Ks?t=9280",
+      "evidencia": "painel/img/zY-XnUJY-Ks_07.jpg",
+      "lido": "PL nº 72/2026 - 1ª Discussão - Autor: Anderson de Luna",
+      "validacao": "confirmado_pauta",
+      "aviso": null
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    },
+    {
+     "etapa": "2a_discussao",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=zY-XnUJY-Ks",
+      "n": 10,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 11,
+       "NAO": 0,
+       "BRANCO": 3,
+       "AUSENTE": 1,
+       "?": 0
+      },
+      "votos": {
+       "alessandro donizete de oliveira": "SIM",
+       "alexandre mendes da silva": "BRANCO",
+       "joemerson alves de souza": "SIM",
+       "guilherme dos santos malaquias": "BRANCO",
+       "jose elan dos santos gomes": "SIM",
+       "jair ferreira lucas": "SIM",
+       "marcio silva nascimento": "SIM",
+       "ronaldo araujo queiroz": "SIM",
+       "roniele martins da silva": "SIM",
+       "marcos roberto silva": "SIM",
+       "daniel barbosa de assis silva": "SIM",
+       "jose afonso": "SIM",
+       "allan matias barboza de souza": "BRANCO",
+       "anderson de lana andrade": "SIM",
+       "edson menezes mota": "AUSENTE"
+      },
+      "completo": true,
+      "link": "https://youtu.be/zY-XnUJY-Ks?t=13880",
+      "evidencia": "painel/img/zY-XnUJY-Ks_10.jpg",
+      "lido": "PL nº 72/2026 - 2ª Discussão - Autor: Anderson de Luna",
+      "validacao": "confirmado_pauta",
+      "aviso": null
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    }
+   ],
+   "sem_painel": false
+  },
+  {
+   "tipo": "PL",
+   "numero": "98",
+   "ano": "2026",
+   "autoria": "PREFEITO MUNICIPAL",
+   "assunto": "ALTERA A LEI MUNICIPAL Nº 4.403, DE 19 DE SETEMBRO DE 2025, QUE INSTITUI A DIÁRIA ESPECIAL POR JORNADA EXTRAORDINÁRIA DE TRABALHO - DEJET AOS INTEGRANTES DA GUARDA CIVILMUNICIPAL DECUBATÃO-GCMC,E DÁOUTRAS PROVIDÊNCIAS",
+   "na_pauta": true,
+   "resultado_oficial": null,
+   "votacoes": [
+    {
+     "etapa": "parecer",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=zY-XnUJY-Ks",
+      "n": 4,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 12,
+       "NAO": 0,
+       "BRANCO": 1,
+       "AUSENTE": 2,
+       "?": 0
+      },
+      "votos": {
+       "alessandro donizete de oliveira": "SIM",
+       "joemerson alves de souza": "SIM",
+       "guilherme dos santos malaquias": "SIM",
+       "jose elan dos santos gomes": "SIM",
+       "jair ferreira lucas": "SIM",
+       "marcio silva nascimento": "SIM",
+       "ronaldo araujo queiroz": "SIM",
+       "roniele martins da silva": "SIM",
+       "marcos roberto silva": "SIM",
+       "daniel barbosa de assis silva": "SIM",
+       "jose afonso": "SIM",
+       "allan matias barboza de souza": "BRANCO",
+       "anderson de lana andrade": "SIM",
+       "alexandre mendes da silva": "AUSENTE",
+       "edson menezes mota": "AUSENTE"
+      },
+      "completo": true,
+      "link": "https://youtu.be/zY-XnUJY-Ks?t=6580",
+      "evidencia": "painel/img/zY-XnUJY-Ks_04.jpg",
+      "lido": "Parecer em Conjunto Favorável - PL nº 98/2026",
+      "validacao": "confirmado_pauta",
+      "aviso": null
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    },
+    {
+     "etapa": "1a_discussao",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=zY-XnUJY-Ks",
+      "n": 5,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 12,
+       "NAO": 0,
+       "BRANCO": 2,
+       "AUSENTE": 1,
+       "?": 0
+      },
+      "votos": {
+       "alessandro donizete de oliveira": "SIM",
+       "alexandre mendes da silva": "BRANCO",
+       "joemerson alves de souza": "SIM",
+       "guilherme dos santos malaquias": "SIM",
+       "jose elan dos santos gomes": "SIM",
+       "jair ferreira lucas": "SIM",
+       "marcio silva nascimento": "SIM",
+       "ronaldo araujo queiroz": "SIM",
+       "roniele martins da silva": "BRANCO",
+       "marcos roberto silva": "SIM",
+       "daniel barbosa de assis silva": "SIM",
+       "jose afonso": "SIM",
+       "allan matias barboza de souza": "SIM",
+       "anderson de lana andrade": "SIM",
+       "edson menezes mota": "AUSENTE"
+      },
+      "completo": true,
+      "link": "https://youtu.be/zY-XnUJY-Ks?t=7060",
+      "evidencia": "painel/img/zY-XnUJY-Ks_05.jpg",
+      "lido": "PL nº 98/2026 - 1ª Discussão - Autor: Prefeito Municipal",
+      "validacao": "confirmado_pauta",
+      "aviso": null
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    },
+    {
+     "etapa": "2a_discussao",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=zY-XnUJY-Ks",
+      "n": 9,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 13,
+       "NAO": 0,
+       "BRANCO": 1,
+       "AUSENTE": 1,
+       "?": 0
+      },
+      "votos": {
+       "alessandro donizete de oliveira": "SIM",
+       "alexandre mendes da silva": "BRANCO",
+       "joemerson alves de souza": "SIM",
+       "guilherme dos santos malaquias": "SIM",
+       "jose elan dos santos gomes": "SIM",
+       "jair ferreira lucas": "SIM",
+       "marcio silva nascimento": "SIM",
+       "ronaldo araujo queiroz": "SIM",
+       "roniele martins da silva": "SIM",
+       "marcos roberto silva": "SIM",
+       "daniel barbosa de assis silva": "SIM",
+       "jose afonso": "SIM",
+       "allan matias barboza de souza": "SIM",
+       "anderson de lana andrade": "SIM",
+       "edson menezes mota": "AUSENTE"
+      },
+      "completo": true,
+      "link": "https://youtu.be/zY-XnUJY-Ks?t=12690",
+      "evidencia": "painel/img/zY-XnUJY-Ks_09.jpg",
+      "lido": "PL nº 98/2026 - 2ª Discussão - Autor: Prefeito Municipal",
+      "validacao": "confirmado_pauta",
+      "aviso": null
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    }
+   ],
+   "sem_painel": false
+  },
+  {
+   "tipo": "RQ",
+   "numero": "63",
+   "ano": null,
+   "autoria": null,
+   "assunto": null,
+   "na_pauta": false,
+   "resultado_oficial": null,
+   "votacoes": [
+    {
+     "etapa": "unica",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=zY-XnUJY-Ks",
+      "n": 1,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 11,
+       "NAO": 0,
+       "BRANCO": 2,
+       "AUSENTE": 2,
+       "?": 0
+      },
+      "votos": {
+       "alessandro donizete de oliveira": "SIM",
+       "alexandre mendes da silva": "BRANCO",
+       "joemerson alves de souza": "SIM",
+       "guilherme dos santos malaquias": "SIM",
+       "jose elan dos santos gomes": "SIM",
+       "jair ferreira lucas": "BRANCO",
+       "marcio silva nascimento": "SIM",
+       "ronaldo araujo queiroz": "SIM",
+       "marcos roberto silva": "SIM",
+       "daniel barbosa de assis silva": "SIM",
+       "jose afonso": "SIM",
+       "allan matias barboza de souza": "SIM",
+       "anderson de lana andrade": "SIM",
+       "edson menezes mota": "AUSENTE",
+       "roniele martins da silva": "AUSENTE"
+      },
+      "completo": true,
+      "link": "https://youtu.be/zY-XnUJY-Ks?t=2800",
+      "evidencia": "painel/img/zY-XnUJY-Ks_01.jpg",
+      "lido": "RQ nº 63/2026 - Autor: Cléber do Cavaco",
+      "validacao": "a_confirmar_resumo",
+      "aviso": null
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    }
+   ],
+   "sem_painel": false
+  }
+ ],
+ "votacoes_nao_identificadas": [],
+ "divergencias": [],
+ "nomes": {
+  "alessandro donizete de oliveira": {
+   "nome": "Alessandro Donizete de Oliveira",
+   "bancada_declarada": "REPUBLICANOS",
+   "presenca": {
+    "sim": 72,
+    "justificada": 2
+   }
+  },
+  "alexandre mendes da silva": {
+   "nome": "Alexandre Mendes da Silva",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 69,
+    "ausente": 3,
+    "justificada": 2
+   }
+  },
+  "allan matias barboza de souza": {
+   "nome": "Allan Matias Barboza de Souza",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 65,
+    "justificada": 6,
+    "ausente": 2
+   }
+  },
+  "anderson de lana andrade": {
+   "nome": "Anderson de Lana Andrade",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 46,
+    "justificada": 4
+   }
+  },
+  "daniel barbosa de assis silva": {
+   "nome": "Daniel Barbosa de Assis Silva",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 73,
+    "ausente": 1
+   }
+  },
+  "edson menezes mota": {
+   "nome": "Edson Menezes Mota",
+   "bancada_declarada": "UNIÃO BRASIL",
+   "presenca": {
+    "sim": 66,
+    "justificada": 8
+   }
+  },
+  "guilherme amaral belo nogueira": {
+   "nome": "Guilherme Amaral Belo Nogueira",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 1
+   }
+  },
+  "guilherme dos santos malaquias": {
+   "nome": "Guilherme dos Santos Malaquias",
+   "bancada_declarada": null,
+   "presenca": {
+    "justificada": 1,
+    "sim": 72,
+    "ausente": 1
+   }
+  },
+  "ivan da silva": {
+   "nome": "Ivan da Silva",
+   "bancada_declarada": "PSDB",
+   "presenca": {
+    "sim": 7
+   }
+  },
+  "jair ferreira lucas": {
+   "nome": "Jair Ferreira Lucas",
+   "bancada_declarada": "PSDB",
+   "presenca": {
+    "sim": 73,
+    "ausente": 1
+   }
+  },
+  "joemerson alves de souza": {
+   "nome": "Joemerson Alves de Souza",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 70,
+    "justificada": 4
+   }
+  },
+  "jose afonso": {
+   "nome": "José Afonso",
+   "bancada_declarada": "PSD",
+   "presenca": {
+    "sim": 71,
+    "justificada": 2
+   }
+  },
+  "jose elan dos santos gomes": {
+   "nome": "José Elan dos Santos Gomes",
+   "bancada_declarada": "AGIR",
+   "presenca": {
+    "sim": 71,
+    "justificada": 2,
+    "ausente": 1
+   }
+  },
+  "marcio silva nascimento": {
+   "nome": "Márcio Silva Nascimento",
+   "bancada_declarada": "PSB",
+   "presenca": {
+    "sim": 71,
+    "justificada": 2,
+    "ausente": 1
+   }
+  },
+  "marcos roberto silva": {
+   "nome": "Marcos Roberto Silva",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 71,
+    "justificada": 3
+   }
+  },
+  "maria jaqueline da silva": {
+   "nome": "Maria Jaqueline da Silva",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 1
+   }
+  },
+  "ronaldo araujo queiroz": {
+   "nome": "Ronaldo Araújo Queiroz",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 71,
+    "justificada": 2,
+    "ausente": 1
+   }
+  },
+  "roniele martins da silva": {
+   "nome": "Roniele Martins da Silva",
+   "bancada_declarada": "PSD",
+   "presenca": {
+    "justificada": 5,
+    "sim": 68,
+    "ausente": 1
+   }
+  },
+  "washington luiz lessa de souza": {
+   "nome": "Washington Luiz Lessa de Souza",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 15
+   }
+  }
+ }
+}

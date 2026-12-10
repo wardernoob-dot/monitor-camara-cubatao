@@ -1,0 +1,13 @@
+🏛️ Câmara de Cubatão — votações de 08/12/2026
+
+▪️ PLC 91/2026 (Prefeito Municipal): aprovado em 2ª discussão, 12 a 0. Não votaram: Topete e Jair do Bar. Ausentes: Edson Mota.
+
+▪️ PL 72/2026 (Dr. Anderson de Lana): aprovado em 2ª discussão, 11 a 0. Não votaram: Topete, Guilherme do Salão e Allan Matias. Ausentes: Edson Mota.
+O projeto cria regras e ideias para cuidar de quem ajuda animais abandonados em Cubatão. Ele traz diretrizes para proteger os bichos, evitar o abandono e prevenir o acúmulo de animais. O texto permite que a prefeitura crie um cadastro de protetores e faça parcerias. A lei vale a partir do dia em que for publicada.
+
+▪️ PL 98/2026 (Prefeito Municipal): aprovado em 2ª discussão, 13 a 0. Não votaram: Topete. Ausentes: Edson Mota.
+Este projeto muda a forma como é pago o valor da DEJET (Diária Especial por Jornada Extraordinária de Trabalho) para os guardas civis municipais. O texto troca o cálculo baseado em taxas variáveis por um valor fixo em dinheiro, que passa a ser de R$ 291,99. A mudança serve para obedecer a leis maiores e decisões da Justiça. O projeto entra em vigor logo no dia de sua publicação.
+
+Os votos individuais vêm do painel eletrônico exibido na transmissão oficial da TV Câmara. Os resumos de projeto são gerados por IA só com o texto oficial; o prompt e o código são públicos (github.com/wardernoob-dot/monitor-camara-cubatao).
+
+#Cubatão #CâmaraDeCubatão #Transparência
