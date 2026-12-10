@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1080px;
+    height: 1350px;
+    overflow: hidden;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    color: #13222e;
+    -webkit-font-smoothing: antialiased;
+  }
+  .slide {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    overflow: hidden;
+    background: #fbeadf;
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    /* Mantem canto superior direito livre pro contador 1/3 do Instagram */
+    max-width: 820px;
+  }
+  .brand-mark {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.05;
+  }
+  .brand-title {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    font-weight: 800;
+    font-size: 27px;
+    color: #13222e;
+    letter-spacing: -0.02em;
+  }
+  .brand-sub {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #556673;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+  .kicker-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 20px;
+    border-radius: 999px;
+    background: #d03b3b;
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    box-shadow: 0 4px 12px rgba(208, 59, 59, 0.25);
+  }
+  .kicker-pill.blue {
+    background: #154e70;
+    box-shadow: 0 4px 12px rgba(21, 78, 112, 0.22);
+  }
+  .serra-watermark {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 130px;
+    width: 1080px;
+    height: 300px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .slide {
+    background: linear-gradient(180deg, #fceee3 0%, #fae7d7 60%, #f4d3b8 100%);
+  }
+  .content {
+    position: relative;
+    z-index: 2;
+    padding: 42px 56px 0 56px;
+  }
+  h1 {
+    margin-top: 20px;
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    font-weight: 800;
+    font-size: 62px;
+    line-height: 1.04;
+    letter-spacing: -0.035em;
+    color: #10212e;
+  }
+  h1 .hl { color: #d03b3b; }
+
+  .art-band {
+    margin: 14px -24px 12px -24px;
+    height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .art-band img {
+    width: 790px;
+    height: 444px;
+    object-fit: cover;
+    mix-blend-mode: multiply;
+    -webkit-mask-image: radial-gradient(ellipse 76% 74% at 50% 50%, #000 62%, transparent 98%);
+    mask-image: radial-gradient(ellipse 76% 74% at 50% 50%, #000 62%, transparent 98%);
+  }
+
+  .two-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 34px;
+    margin-top: 14px;
+  }
+  .col-head {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+    border-bottom: 4px solid #1f6a96;
+    color: #154e70;
+  }
+  .col-head.open {
+    border-bottom-color: #d03b3b;
+    color: #d03b3b;
+  }
+  .list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .list li {
+    font-size: 31px;
+    font-weight: 500;
+    line-height: 1.24;
+    color: #1e3140;
+    padding-left: 26px;
+    position: relative;
+  }
+  .list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: -1px;
+    font-weight: 900;
+    color: #1f6a96;
+  }
+  .list.open li::before {
+    content: "?";
+    color: #d03b3b;
+    font-weight: 800;
+  }
+  .list li strong {
+    color: #10212e;
+    font-weight: 800;
+  }
+
+  .risk-strip {
+    margin-top: 30px;
+    padding: 20px 26px;
+    border-radius: 18px;
+    background: rgba(208, 59, 59, 0.11);
+    border-left: 8px solid #d03b3b;
+  }
+  .risk-title {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    font-size: 31px;
+    font-weight: 800;
+    color: #b52b2b;
+  }
+  .risk-text {
+    margin-top: 6px;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.26;
+    color: #13222e;
+  }
+
+  .footer-bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 3;
+    background: linear-gradient(180deg, #175478 0%, #103c58 100%);
+    padding: 22px 56px 26px 56px;
+    border-top: 5px solid #d03b3b;
+  }
+  .f-question {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: #ffffff;
+  }
+  .f-question span { color: #ffd36e; }
+  .f-meta {
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 23px;
+    font-weight: 600;
+    color: #b4dcf2;
+  }
+  .f-meta strong { color: #ffffff; }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="content">
+      <div class="brand-row">
+        <div class="brand-mark">
+          <svg viewBox="0 0 48 48" width="44" height="44" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="46" height="46" rx="12" fill="#fdecea" stroke="#f3b9b0" stroke-width="2"/>
+  <g transform="translate(1.5 0.5) scale(0.94)" fill="none" stroke-linecap="round">
+    <path d="M12 31l-8 5" stroke="#ee4b36" stroke-width="2.6"/>
+    <ellipse cx="22" cy="29" rx="12" ry="7.4" transform="rotate(-10 22 29)" fill="#ee4b36"/>
+    <path d="M29 24c7-1 8-9 5-13" stroke="#ee4b36" stroke-width="3.8"/>
+    <circle cx="34.4" cy="9.6" r="2.9" fill="#ee4b36"/>
+    <path d="M36.4 10.6c4.6.2 7.2 3 8.2 8" stroke="#2b2b30" stroke-width="2"/>
+    <path d="M20 36l-1 9M25 36.4l1 8.6" stroke="#2b2b30" stroke-width="1.8"/>
+    <path d="M13 26c3 1 6 1 8-1" stroke="#26262b" stroke-width="1.6" opacity=".55"/>
+  </g>
+</svg>
+          <div class="brand-text">
+            <span class="brand-title">Voto a voto</span>
+            <span class="brand-sub">Câmara de Cubatão</span>
+          </div>
+        </div>
+        <span class="kicker-pill">Lei 4.451/2026</span>
+      </div>
+
+      <h1>O que está na lei — e o que ficou <span class="hl">no escuro</span></h1>
+
+      <div class="art-band">
+        <img src="file:///C:/Users/Reginaldo%20Final%20boss/votoavoto-artes/insta/nano/src/assets/v2_slide3_art.jpg" alt="Guará com lupa olhando mapa em branco">
+      </div>
+
+      <div class="two-cols">
+        <div>
+          <div class="col-head">Já está definido</div>
+          <ul class="list">
+            <li>Começa em <strong>1º/01/2027</strong></li>
+            <li>Pode passar pra <strong>empresa privada</strong></li>
+            <li>Isento até <strong>15 min</strong> em farmácias</li>
+          </ul>
+        </div>
+        <div>
+          <div class="col-head open">Ninguém disse ainda</div>
+          <ul class="list open">
+            <li><strong>Quais ruas</strong> (a CMT vai escolher)</li>
+            <li><strong>Quanto custa</strong> (sai por decreto)</li>
+            <li><strong>Dias e horários</strong> da cobrança</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="risk-strip">
+        <div class="risk-title">E se roubarem ou danificarem o carro na vaga?</div>
+        <div class="risk-text">Prefeitura e empresa não indenizam — só se provar culpa direta da empresa.</div>
+      </div>
+    </div>
+
+    <div class="footer-bar">
+      <div class="f-question">Tu apoia pagar pra parar na rua? <span>Fala nos comentários.</span></div>
+      <div class="f-meta">
+        <span>Fonte: Lei 4.451/2026 · Diário Oficial 27/03/2026</span>
+        <strong>votoavoto.surge.sh</strong>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

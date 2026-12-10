@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1080px;
+    height: 1350px;
+    overflow: hidden;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    color: #13222e;
+    -webkit-font-smoothing: antialiased;
+  }
+  .slide {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    overflow: hidden;
+    background: #fbeadf;
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    /* Mantem canto superior direito livre pro contador 1/3 do Instagram */
+    max-width: 820px;
+  }
+  .brand-mark {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.05;
+  }
+  .brand-title {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    font-weight: 800;
+    font-size: 27px;
+    color: #13222e;
+    letter-spacing: -0.02em;
+  }
+  .brand-sub {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    color: #556673;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+  .kicker-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 20px;
+    border-radius: 999px;
+    background: #d03b3b;
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    box-shadow: 0 4px 12px rgba(208, 59, 59, 0.25);
+  }
+  .kicker-pill.blue {
+    background: #154e70;
+    box-shadow: 0 4px 12px rgba(21, 78, 112, 0.22);
+  }
+  .serra-watermark {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 130px;
+    width: 1080px;
+    height: 300px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .slide {
+    background: linear-gradient(180deg, #fae2cb 0%, #f8d4b5 36%, #f3b78f 54%, #103c58 100%);
+  }
+  .art-layer {
+    position: absolute;
+    left: 0;
+    top: 120px;
+    width: 1080px;
+    height: 1050px;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.45) 6%, #000 18%, #000 94%, transparent 100%);
+    mask-image: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.45) 6%, #000 18%, #000 94%, transparent 100%);
+  }
+  .art-layer img {
+    width: 1080px;
+    height: 1440px;
+    object-fit: cover;
+    object-position: center top;
+    transform: translateY(-235px);
+  }
+  .header-zone {
+    position: relative;
+    z-index: 3;
+    padding: 44px 56px 0 56px;
+  }
+  h1 {
+    margin-top: 22px;
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    font-weight: 800;
+    font-size: 74px;
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    color: #10212e;
+    max-width: 960px;
+  }
+  h1 .hl-box {
+    color: #d03b3b;
+  }
+  .sub-question {
+    margin-top: 18px;
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 1.24;
+    color: #154e70;
+    max-width: 870px;
+  }
+
+  .footer-bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 4;
+    background: linear-gradient(180deg, rgba(16, 60, 88, 0.97) 0%, #0d324a 100%);
+    padding: 24px 56px 30px 56px;
+    border-top: 5px solid #d03b3b;
+  }
+  .meta-line {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(255,255,255,0.18);
+  }
+  .proposer {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .proposer img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 20%;
+    border: 3px solid #9ad0ee;
+  }
+  .m-label {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #9ad0ee;
+  }
+  .m-val {
+    font-size: 29px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.15;
+  }
+  .m-val.alert {
+    color: #ffd36e;
+  }
+  .m-col {
+    padding-left: 20px;
+    border-left: 1px solid rgba(255,255,255,0.2);
+  }
+  .cta-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 18px;
+  }
+  .cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    background: #d03b3b;
+    color: #ffffff;
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    padding: 13px 26px;
+    border-radius: 999px;
+    letter-spacing: -0.015em;
+  }
+  .law-info {
+    text-align: right;
+  }
+  .law-num {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    font-size: 31px;
+    font-weight: 800;
+    color: #ffffff;
+  }
+  .law-sub {
+    font-size: 20px;
+    font-weight: 600;
+    color: #a9d5ee;
+  }
+</style>
+</head>
+<body>
+  <div class="slide">
+    <div class="art-layer">
+      <img src="file:///C:/Users/Reginaldo%20Final%20boss/votoavoto-artes/insta/nano/src/assets/v2_capa_art.jpg" alt="Guará encontrando bilhete amarelo no para-brisa em Cubatão">
+    </div>
+
+    <div class="header-zone">
+      <div class="brand-row">
+        <div class="brand-mark">
+          <svg viewBox="0 0 48 48" width="44" height="44" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="46" height="46" rx="12" fill="#fdecea" stroke="#f3b9b0" stroke-width="2"/>
+  <g transform="translate(1.5 0.5) scale(0.94)" fill="none" stroke-linecap="round">
+    <path d="M12 31l-8 5" stroke="#ee4b36" stroke-width="2.6"/>
+    <ellipse cx="22" cy="29" rx="12" ry="7.4" transform="rotate(-10 22 29)" fill="#ee4b36"/>
+    <path d="M29 24c7-1 8-9 5-13" stroke="#ee4b36" stroke-width="3.8"/>
+    <circle cx="34.4" cy="9.6" r="2.9" fill="#ee4b36"/>
+    <path d="M36.4 10.6c4.6.2 7.2 3 8.2 8" stroke="#2b2b30" stroke-width="2"/>
+    <path d="M20 36l-1 9M25 36.4l1 8.6" stroke="#2b2b30" stroke-width="1.8"/>
+    <path d="M13 26c3 1 6 1 8-1" stroke="#26262b" stroke-width="1.6" opacity=".55"/>
+  </g>
+</svg>
+          <div class="brand-text">
+            <span class="brand-title">Voto a voto</span>
+            <span class="brand-sub">Câmara de Cubatão</span>
+          </div>
+        </div>
+        <span class="kicker-pill">Mexe no bolso</span>
+      </div>
+
+      <h1>Vaga na rua vai ser <span class="hl-box">paga</span> em Cubatão.</h1>
+      <div class="sub-question">Quanto? Onde? Sem garantia contra furto. Teu vereador aprovou?</div>
+    </div>
+
+    <div class="footer-bar">
+      <div class="meta-line">
+        <div class="proposer">
+          <img src="file:///C:/Users/Reginaldo%20Final%20boss/votoavoto-artes/docs/fotos/executivo/prefeito.webp" alt="Prefeito César">
+          <div>
+            <div class="m-label">Projeto do</div>
+            <div class="m-val">Prefeito César</div>
+          </div>
+        </div>
+        <div class="m-col">
+          <div class="m-label">Começa em</div>
+          <div class="m-val">Jan / 2027</div>
+        </div>
+        <div class="m-col">
+          <div class="m-label">Preço e ruas</div>
+          <div class="m-val alert">CMT e decreto</div>
+        </div>
+      </div>
+
+      <div class="cta-row">
+        <div class="cta-btn">Arrasta e vê os votos →</div>
+        <div class="law-info">
+          <div class="law-num">Lei 4.451/2026</div>
+          <div class="law-sub">Aprovada por 10 a 2</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
