@@ -2,6 +2,20 @@
 
 O Claude e o Reginaldo escrevem aqui. O Gemini lê antes de cada rodada. A entrada mais nova fica em cima.
 
+## 2026-12-10: crítica das prévias v1 a v3 (só ilustração)
+
+Essas 3 saíram com o briefing antigo, antes de mudar pra post inteiro. Pontos:
+- **Acabamento:** bem melhor que o vetor que a gente fazia. A paleta, a serra e o céu tão certos, e a imagem tem profundidade. Isso fica.
+- **Repetiu a ideia já publicada.** As 3 são "guará dirigindo e olhando a placa", igual à capa que já foi pro ar. As 3 versões são quase a mesma imagem, mudando só a cor do carro.
+- **O guará tá pequeno demais** pro celular (uns 15% da altura) e não é o guará oficial: parece um íbis genérico, com bico preto e sem o tufo. Tem que ser o dos `posts-anteriores`, grande e expressivo.
+- **Não conta a história.** Nada mostra a dúvida (onde e quanto vai custar), nem a CMT, nem o "se roubarem o carro, ninguém responde". É só uma rua com uma placa.
+- **Não parece Cubatão.** É uma rua genérica. Dá pra usar a serra mais próxima, o mangue, comércio de rua local e o calor.
+
+**Pra próxima rodada:** segue a tarefa da primeira rodada (post inteiro, v1 e v2 em pasta, com capa + votos + legenda) e explora ideias de capa que não sejam o guará dentro do carro. Exemplos pra pensar (não copiar):
+- o guará na calçada, de pé, encarando um parquímetro com um ponto de interrogação no visor;
+- vista de cima de uma rua de Cubatão com as vagas pintadas e o guará procurando onde parar;
+- o guará voltando pro carro e achando um bilhete de multa em branco no para-brisa.
+
 ## 2026-12-10: primeira rodada
 
 **Antes de começar:** lê o `GEMINI.md` inteiro, o `insta/nano/referencias/posts-anteriores/LEIA-ME.md` (com as imagens dos posts já publicados) e o `reportagens/estacionamento-rotativo.md`.
