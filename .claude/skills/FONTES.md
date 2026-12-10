@@ -19,6 +19,7 @@ As 5 skills do projeto (`conferir-coleta-do-dia`, `revisar-regra-de-voto`, `vali
 | `property-based-testing`, `supply-chain-risk-auditor`, `differential-review`, `audit-context-building` | [trailofbits/skills](https://github.com/trailofbits/skills) | `149d7b2` (2026-11-12) | CC-BY-SA 4.0 | Modificar = compartilhar sob a mesma licença. `supply-chain-risk-auditor` usa `gh` e `pip-audit` |
 | `webapp-testing`, `skill-creator`, `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills) | `e4bb5d9` (2026-11-16) | Apache-2.0 (LICENSE.txt de cada pasta) | `skill-creator` roda `claude -p` em subprocesso |
 | `impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | `b49177d` (2026-11-18) | Apache-2.0 | O lançador baixa um binário do GitHub Releases e confere o sha256 em `scripts/engine-checksums.txt`. O hook de detector só liga com `/impeccable hooks on` |
+| `design-taste-frontend` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) `skills/taste-skill` | `952435f` (2026-11-27) | MIT (LICENSE copiado da raiz do repo) | Instalada em 2026-12-10 a pedido do dono do projeto. 40 MB e 1.631 arquivos (fotos, ícones e componentes de exemplo em `assets/`). Declara um hook `Stop` no SKILL.md que roda `scripts/gate.mjs` ao fim de cada resposta; sem `.taste-skill/build.json` na pasta, o gate sai na hora (exit 0). Precisa de Node 22+ e Chrome. Os scripts só acessam CDN do jsdelivr, Wikimedia, Picsum, Unsplash e Overpass (mapas). Feita para site comercial: as regras dela ("o que é vendido", foto de banco) não valem contra o `CLAUDE.md` |
 | `grill-me`, `grilling`, `grill-with-docs`, `improve-codebase-architecture`, `codebase-design`, `prototype`, `diagnosing-bugs` | [mattpocock/skills](https://github.com/mattpocock/skills) | `abeeaf9` (2026-11-19) | MIT | `grill-me` depende de `grilling`; `improve-codebase-architecture` usa `codebase-design` |
 | `break-ui`, `review-animations`, `remove-animations`, `find-animation-opportunities`, `emil-design-eng`, `learn-taste`, `choreograph` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `64eb3de` (2026-11-15) | MIT | Só markdown |
 | `scrollytelling-and-parallax-data-visualization`, `visualization-strategy-and-critique`, `statistical-and-uncertainty-visualization`, `accessibility-and-inclusive-visualization`, `testing-data-visualizations`, `react-and-nextjs-data-visualization`, `_dataviz-compartilhado/` | [openai/plugins](https://github.com/openai/plugins) `plugins/build-web-data-visualization` | `981b02c` (2026-11-18) | MIT (declarado no `plugin.json`; o repo não tem arquivo LICENSE) | Escritas para o Codex. **Modificado:** os caminhos `../../references/` e `../../assets/` viraram `../_dataviz-compartilhado/...`. Citam outras skills do plugin que não instalamos; essas referências ficam soltas |
@@ -36,6 +37,18 @@ As 5 skills do projeto (`conferir-coleta-do-dia`, `revisar-regra-de-voto`, `vali
 
 ## Avaliadas e não instaladas
 
-- `Leonxlnx/taste-skill`: 14 MB e 1.481 arquivos mesmo sem as fotos, declara um hook `Stop` que roda `scripts/gate.mjs` ao fim de cada resposta, e é feita para site comercial (pede "o que é vendido").
+- `Leonxlnx/taste-skill`: avaliada aqui em 2026-11-22 e deixada de fora; instalada depois, em 2026-12-10 (ver tabela e scan abaixo).
 - `coreyhaines31/marketingskills`, `vercel-labs/agent-skills`, `nextlevelbuilder/ui-ux-pro-max`, `hardikpandya/stop-slop`: aproveitar adaptando, não copiar cru.
 - `promptfoo`: scripts do plugin ainda não auditados.
+
+## Scan de 2026-12-10 (`design-taste-frontend`)
+
+`skill-scanner scan` deu 439 achados (251 CRITICAL, 43 MEDIUM, 144 LOW). Lidos por amostra no código, nenhum é malicioso:
+
+| Achado | Leitura |
+|---|---|
+| 231 CRITICAL `COMMAND_INJECTION_EVAL` (quase todos em `scripts/consistency.mjs`) | Falso positivo: é `tab.eval(...)`, que roda JavaScript dentro da página aberta no Chrome headless pra medir layout, não `eval` no Node |
+| 20 CRITICAL `COMMAND_INJECTION_JS_CHILD_PROCESS` | Por design: `spawn`/`execFileSync` em lista, pra abrir o Chrome headless e o próprio Node do gate. Sem shell |
+| 11 MEDIUM `prompt_injection_unicode_steganography` | Falso positivo: bytes aleatórios dentro de fotos `.jpg`/`.webp` |
+| 2 MEDIUM `ASSET_PROMPT_INJECTION` em `assets/ui/ui.js` | Falso positivo: comentário de código com "from now on" |
+| `UNDECLARED_NETWORK_DESTINATION` | Fontes públicas de mapa e foto (Overpass, Wikimedia, Unsplash) |

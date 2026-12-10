@@ -79,7 +79,7 @@ Ordem sugerida para uma mudança que vai pra `main`: `revisar-regra-de-voto` (se
 | Bug difícil | `diagnosing-bugs` |
 | Decisão grande (ADR) | `grill-with-docs`, `grill-me` |
 | Testar fluxo de tela no navegador | `webapp-testing` (complementa `scripts/conferir_tela.py`) |
-| Direção visual, crítica e variações de tela | `frontend-design`, `impeccable`, `emil-design-eng`, `prototype` |
+| Direção visual, crítica e variações de tela | `frontend-design`, `impeccable`, `emil-design-eng`, `prototype`, `design-taste-frontend` (anti-cara-de-IA; tem hook `Stop`, ver `FONTES.md`) |
 | Dado extremo na tela (apelido enorme, sem foto, sem voto) | `break-ui` |
 | Animação | `find-animation-opportunities`, `choreograph`, `review-animations`, `remove-animations` |
 | Gráficos e narrativa com dados | `visualization-strategy-and-critique`, `scrollytelling-and-parallax-data-visualization`, `statistical-and-uncertainty-visualization`, `accessibility-and-inclusive-visualization`, `testing-data-visualizations`, `react-and-nextjs-data-visualization` |
