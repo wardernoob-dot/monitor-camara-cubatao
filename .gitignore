@@ -15,3 +15,6 @@ pc/*.sec
 pc/log.txt
 .coverage
 .hypothesis/
+
+# saida padrao da extensao nanobanana do Gemini CLI
+nanobanana-output/
