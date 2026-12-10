@@ -8,7 +8,13 @@
    "url": "https://www.youtube.com/watch?v=zY-XnUJY-Ks"
   }
  ],
- "noticias": [],
+ "noticias": [
+  {
+   "titulo": "Legislativo aprova projeto que institui diretrizes para proteção a acolhedores de animais",
+   "url": "https://www.cubatao.sp.leg.br/legislativo-aprova-projeto-que-institui-diretrizes-para-protecao-a-acolhedores-de-animais",
+   "publicado": "2026-12-09T17:43:40Z"
+  }
+ ],
  "materias": [
   {
    "tipo": "PLC",
@@ -149,7 +155,16 @@
      }
     }
    ],
-   "sem_painel": false
+   "sem_painel": false,
+   "noticias": [
+    {
+     "url": "https://www.cubatao.sp.leg.br/legislativo-aprova-projeto-que-institui-diretrizes-para-protecao-a-acolhedores-de-animais",
+     "titulo": "Legislativo aprova projeto que institui diretrizes para proteção a acolhedores de animais",
+     "resultado": "aprovado",
+     "votos": [],
+     "nomes_nao_reconhecidos": []
+    }
+   ]
   },
   {
    "tipo": "PL",
@@ -290,7 +305,16 @@
      }
     }
    ],
-   "sem_painel": false
+   "sem_painel": false,
+   "noticias": [
+    {
+     "url": "https://www.cubatao.sp.leg.br/legislativo-aprova-projeto-que-institui-diretrizes-para-protecao-a-acolhedores-de-animais",
+     "titulo": "Legislativo aprova projeto que institui diretrizes para proteção a acolhedores de animais",
+     "resultado": "aprovado",
+     "votos": [],
+     "nomes_nao_reconhecidos": []
+    }
+   ]
   },
   {
    "tipo": "PL",
