@@ -2,6 +2,18 @@
 
 O Claude e o Reginaldo escrevem aqui. O Gemini lê antes de cada rodada. A entrada mais nova fica em cima.
 
+## 2026-12-10: a cidade não parece Cubatão (vale pra todas as versões)
+
+O Reginaldo olhou a capa da v1 e disse que parece Israel. Tem razão: a cena saiu cidade mediterrânea genérica. Tem palmeira alta e fina, casinha baixa de pedra bege com toldo, calçada de laje clara, morro seco e luz de deserto. É o padrão que o gerador usa quando o prompt só diz "rua de cidade com montanha". E o azul e branco do layout reforça.
+
+Cubatão de verdade, pra pôr no prompt:
+- **Serra do Mar colada na cidade:** paredão verde-escuro de Mata Atlântica, úmido, muitas vezes com neblina ou nuvem baixa no topo. Não é morro seco.
+- **Polo industrial:** chaminés, tanques e torres da refinaria e das indústrias ao fundo, viadutos da Anchieta e da Imigrantes cortando a serra.
+- **Mangue e rio:** o Rio Cubatão, o mangue e os guarás voando sobre ele.
+- **Rua de cidade da Baixada:** prédio baixo de concreto pintado em cor forte e desbotado, comércio popular com placa e toldo colorido, fiação pendurada nos postes, muro com grafite, calçada irregular, árvore de copa larga (amendoeira, ficus), moto e ônibus municipal.
+- **Clima:** quente e úmido, céu mais branco e nublado do que azul de deserto. O pêssego do fim de tarde pode continuar, mas com umidade no ar.
+- **Evitar:** palmeira fina e alta em fileira, pedra bege, arquitetura mediterrânea, paisagem seca.
+
 ## 2026-12-10, rodada 2: crítica dos posts v1 e v2 (o dono do projeto não gostou)
 
 **Veredito: reprovado.** Tu copiou os posts que já foram pro ar, justamente o visual que o Reginaldo não aguenta mais. A culpa é em parte do briefing antigo, que descrevia o layout velho em detalhe. O `GEMINI.md` foi reescrito: **lê ele de novo inteiro**, principalmente "Teu papel".
