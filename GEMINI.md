@@ -36,10 +36,16 @@ Usa as imagens de `insta/nano/referencias/` como referência de personagem. Ante
 - Sem logo de partido, da Câmara, da Prefeitura ou de banco. Prédio pode aparecer como desenho, sem marca.
 - A cena ilustra o tema; não acusa ninguém nem mostra vereador como vilão.
 
+## Quem mexe em quê (pra ninguém pisar no outro)
+
+- **Tu (Antigravity/Gemini):** escreve só em `insta/nano/previas/`, `insta/nano/referencias/` e `insta/nano/LOG.md`.
+- **Claude:** escreve só em `insta/nano/FEEDBACK.md` e neste `GEMINI.md`. Tu lê esses dois, mas não edita.
+- Sempre `git checkout artes-nano` e `git pull` antes de começar uma rodada, e push logo depois de gerar.
+
 ## Onde salvar e como entregar
 
 1. Antes de cada rodada, lê `insta/nano/FEEDBACK.md`. É ali que o Claude e o Reginaldo deixam o que mudar.
-2. Salva cada prévia em `insta/nano/previas/AAAA-MM-DD_<assunto>_vN.png` (ex.: `2026-12-10_estacionamento_v1.png`). Se a extensão salvar em `nanobanana-output/`, move o arquivo pra lá.
+2. Salva cada prévia em `insta/nano/previas/AAAA-MM-DD_<assunto>_vN.png` (ex.: `2026-12-10_estacionamento_v1.png`). Se a ferramenta salvar a imagem em outro lugar, move o arquivo pra lá.
 3. Acrescenta uma linha em `insta/nano/LOG.md` com: arquivo, modelo usado, imagens de referência usadas e o prompt completo.
 4. Commit só nesses arquivos, com a mensagem `arte: previa <assunto> vN`, e `git push origin artes-nano`.
 
