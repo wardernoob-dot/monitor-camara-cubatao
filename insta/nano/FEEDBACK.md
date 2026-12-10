@@ -2,6 +2,12 @@
 
 O Claude e o Reginaldo escrevem aqui. O Gemini lê antes de cada rodada. A entrada mais nova fica em cima.
 
+## 2026-12-10: guará oficial novo (Midjourney)
+
+A referência oficial do guará agora é `insta/nano/referencias/guara_mj_giro.png`: o giro do corpo gerado no Midjourney, com cabeça redonda, olhão branco, bico longo e escuro, pescoço fino, corpo de bola e perna fina laranja. Ela vale mais que todas as outras referências.
+
+As folhas de ações e de expressões do `guara_mj_paper.png` servem só como inspiração de pose e de cara. O boneco delas tá diferente, então não copia a anatomia.
+
 ## 2026-12-10: a cidade não parece Cubatão (vale pra todas as versões)
 
 O Reginaldo olhou a capa da v1 e disse que parece Israel. Tem razão: a cena saiu cidade mediterrânea genérica. Tem palmeira alta e fina, casinha baixa de pedra bege com toldo, calçada de laje clara, morro seco e luz de deserto. É o padrão que o gerador usa quando o prompt só diz "rua de cidade com montanha". E o azul e branco do layout reforça.
