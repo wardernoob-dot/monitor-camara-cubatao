@@ -3,64 +3,54 @@
   "tipo": "PL",
   "numero": "95",
   "ano": "2026",
-  "autoria": null,
-  "ementa": "AUTORIZAÇÃO PARA CONTRATAÇÃO DE OPERAÇÃO DE CRÉDITO COM A CAIXA ECONÔMICA FEDERAL."
+  "autoria": "PREFEITO MUNICIPAL",
+  "ementa": "AUTORIZA O PODER EXECUTIVO A CONTRATAR OPERAÇÃO DE CRÉDITO COM A CAIXA ECONÔMICA FEDERAL, COM A GARANTIA DA UNIÃO E DÁ OUTRAS PROVIDÊNCIAS"
  },
  "documento": {
-  "fonte": "texto integral do projeto publicado no site da Camara",
+  "fonte": "texto da lei publicada no Diario Oficial e texto original do projeto",
   "url": "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-95.2026",
   "so_ementa": false
  },
  "analise": {
-  "resumo": "Este projeto autoriza a Prefeitura de Cubatão a pegar um empréstimo de até 450 milhões de reais com a Caixa Econômica Federal. O dinheiro deve ser usado em obras e investimentos na cidade, como infraestrutura e saneamento. A União dará garantia para o empréstimo, e a Prefeitura usará suas próprias receitas como contragarantia. A lei entra em vigor logo no dia em que for publicada.",
+  "resumo": "Este projeto autoriza a Prefeitura de Cubatão a pegar um empréstimo de até 450 milhões de reais com a Caixa Econômica Federal. O dinheiro deve ser usado em investimentos e melhorias na cidade, como obras e compras de grande porte. A União garante o empréstimo, e a Prefeitura usa receitas próprias como garantia de pagamento. O texto entra em vigor na data de sua publicação.",
   "o_que_muda": [
-   "A Prefeitura ganha autorização para contratar um empréstimo de até R$ 450.000.000,00 junto à Caixa Econômica Federal.",
-   "O empréstimo será feito pelo programa FINISA (Financiamento à Infraestrutura e ao Saneamento).",
-   "A Prefeitura fica autorizada a dar suas próprias receitas como contragarantia para a União.",
-   "Os valores do empréstimo devem entrar como receita no Orçamento da cidade.",
-   "O orçamento municipal passa a ter a obrigação de reservar dinheiro para pagar os empréstimos e os juros todos os anos.",
-   "O chefe do Poder Executivo ganha autorização para abrir créditos adicionais para pagar as dívidas do empréstimo.",
-   "A lei entra em vigor na data em que for publicada."
+   "A Prefeitura ganha autorização para contratar um empréstimo de até 450.000.000,00 reais com a Caixa Econômica Federal.",
+   "O dinheiro do empréstimo só pode ser usado para Despesas de Capital (gastos com investimentos em obras e bens duráveis).",
+   "Fica proibido usar o dinheiro do empréstimo para pagar salários de funcionários públicos ou encargos sociais.",
+   "A Prefeitura pode dar como contragarantia para a União as receitas que entram nos cofres municipais listadas na Constituição Federal.",
+   "A Prefeitura pode criar créditos adicionais no orçamento para registrar o dinheiro recebido e pagar as dívidas do empréstimo."
   ],
-  "quem_e_afetado": "O Poder Executivo (Prefeitura) ganha o direito de buscar o empréstimo e a obrigação de pagar as parcelas anuais. A população de Cubatão pode ser afetada pelos futuros investimentos em obras e serviços. O texto não diz que nenhum grupo de moradores fica de fora das melhorias.",
-  "de_onde_sai_o_dinheiro": "O dinheiro vem de um empréstimo feito com a Caixa Econômica Federal, que pode chegar a 450 milhões de reais. O pagamento futuro virá do Orçamento do Município.",
+  "quem_e_afetado": "A Prefeitura ganha a permissão para buscar o empréstimo e assumir a dívida. A população de Cubatão pode ser afetada pelos futuros investimentos em infraestrutura. Nenhum grupo de moradores fica de fora de forma específica, mas o texto proíbe o uso do dinheiro com pagamento de pessoal.",
+  "de_onde_sai_o_dinheiro": "O dinheiro vem de um empréstimo feito pela Caixa Econômica Federal por meio do programa FINISA (Financiamento à Infraestrutura e ao Saneamento).",
   "o_que_falta_definir": [
    "Quais obras ou serviços exatos serão feitos com o dinheiro.",
-   "O valor exato dos juros e o prazo final para quitar o empréstimo.",
-   "Quais receitas específicas da Prefeitura serão usadas como contragarantia exata em cada etapa."
+   "Qual será o prazo de pagamento do empréstimo e os juros cobrados pelo banco.",
+   "Quais regras específicas dos contratos com as empresas que vão executar os serviços."
   ],
   "palavras_dificeis": [
    {
-    "termo": "operação de crédito",
-    "explicacao": "É um empréstimo de dinheiro feito com um banco."
+    "termo": "Operação de crédito",
+    "explicacao": "É um empréstimo de dinheiro que a Prefeitura faz com um banco."
    },
    {
-    "termo": "contragarantia",
-    "explicacao": "É uma garantia dada ao fiador (neste caso, a União) de que a Prefeitura vai pagar a dívida."
+    "termo": "Despesas de Capital",
+    "explicacao": "São gastos com investimentos em obras, compra de máquinas e equipamentos que aumentam o patrimônio da cidade."
    },
    {
-    "termo": "créditos adicionais",
-    "explicacao": "São autorizações de dinheiro no orçamento para gastos que não estavam planejados antes."
-   },
-   {
-    "termo": "Despesa de Capital",
-    "explicacao": "Dinheiro gasto com investimentos em obras, equipamentos e bens que aumentam o patrimônio da cidade."
+    "termo": "Contragarantia",
+    "explicacao": "É uma garantia que a Prefeitura dá ao governo federal para o caso de não pagar o empréstimo em dia."
    }
   ],
-  "justificativa_do_autor": "Segundo o autor, a medida busca viabilizar recursos financeiros para investimentos estratégicos e o desenvolvimento sustentável de Cubatão. O autor afirma que o dinheiro poderá ser aplicado em obras de infraestrutura urbana, mobilidade, drenagem, saneamento, modernização administrativa, revitalização de equipamentos públicos e qualificação dos serviços municipais. Ele também diz que o FINISA oferece boas condições de prazo e custo financeiro.",
+  "justificativa_do_autor": "Segundo o autor, a medida busca viabilizar recursos financeiros para investimentos estratégicos e desenvolvimento sustentável de Cubatão. O autor afirma que o dinheiro poderá ser aplicado em infraestrutura urbana, mobilidade, drenagem, saneamento, modernização administrativa e revitalização de equipamentos públicos. Segundo o autor, o programa FINISA oferece boas condições de prazo e custo para melhorar os serviços prestados à população.",
   "natureza": "orcamento_financas",
-  "limitacoes": "O documento apenas autoriza o empréstimo, mas não garante que o banco vai aprovar nem define quais obras serão feitas na prática.",
+  "limitacoes": "O documento apenas autoriza o empréstimo, mas não garante que o banco vai aprovar ou que o dinheiro será efetivamente contratado.",
   "pontos_de_atencao": [
    {
     "ponto": "O valor máximo do empréstimo autorizado é de 450 milhões de reais.",
-    "trecho": "até o valor de R$ 450.000.000,00 (quatrocentos e cinquenta milhões de reais), no âmbito do FINISA"
+    "trecho": "até o valor de 450.000.000,00 (quatrocentos e cinquenta milhões de reais)"
    },
    {
-    "ponto": "O texto não define prazos para o pagamento do empréstimo.",
-    "trecho": ""
-   },
-   {
-    "ponto": "O texto não prevê multas ou penalidades diretas.",
+    "ponto": "O texto não informa quem vai fiscalizar a aplicação exata desse dinheiro.",
     "trecho": ""
    }
   ],
@@ -68,6 +58,6 @@
  },
  "modelo": "Gemini (gemini-3.5-flash-lite)",
  "versao_prompt": "1e7596ac5d",
- "hash_documento": "ef43b08b9ce0d886",
- "gerado_em": "2026-11-11T06:28:55Z"
+ "hash_documento": "441265405fc4816c",
+ "gerado_em": "2026-12-11T10:31:29Z"
 }
