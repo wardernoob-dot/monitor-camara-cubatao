@@ -1,7 +1,7 @@
 ---
 id: emprestimo-caixa-aprovado
 status: publicado
-data: 2026-12-02
+data: 2026-12-11
 destaque: sim
 chapeu: Dinheiro da cidade
 manchete: Barrado em outubro, aprovado em dezembro: empréstimo de R$ 450 milhões passa sem lista de obras, sem juros e sem valor das parcelas
@@ -127,10 +127,15 @@ Se a Prefeitura ou a Câmara responderem, este texto é atualizado.
 
 ## O que acontece agora
 
-1. O projeto vai para o prefeito, que é o autor. Ele pode sancionar (virar lei) ou vetar.
-2. Com a lei, a Prefeitura pede ao Tesouro Nacional para checar se a cidade pode pagar.
-3. A Caixa analisa e assina o contrato.
-4. O dinheiro sai aos poucos, obra por obra, depois de cada licitação.
+O prefeito sancionou o projeto em 10 de dezembro de 2026. Ele virou a **Lei 4.493**, publicada no Diário Oficial no mesmo dia. A lei vale desde a publicação.
+
+O texto publicado diz que o dinheiro vai "exclusivamente" para despesas de capital, ou seja, obra e investimento. E proíbe usar o dinheiro para pagar salários e encargos de servidores.
+
+Os próximos passos:
+
+1. A Prefeitura pede ao Tesouro Nacional para checar se a cidade pode pagar.
+2. A Caixa analisa e assina o contrato.
+3. O dinheiro sai aos poucos, obra por obra, depois de cada licitação.
 
 Sem a emenda, a lei não cria nenhum relatório próprio do empréstimo para a Câmara. Os gastos aparecem só no orçamento anual e na prestação de contas de sempre, misturados com o resto. Detalhe por obra, a Câmara terá de pedir.
 
@@ -147,6 +152,7 @@ Sem a emenda, a lei não cria nenhum relatório próprio do empréstimo para a C
 
 ## Documentos
 
+- [Lei 4.493, de 10 de dezembro de 2026, no Diário Oficial de Cubatão (edição 2149)](https://diariooficial.cubatao.sp.gov.br/imprimir.php?acao=materia&id=26668)
 - [Resumo oficial da 41ª Sessão Ordinária (01/12/2026), com a 1ª discussão](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-41a-sessao-ordinaria-01-12-2026/at_download/file)
 - [Resumo oficial da 34ª Sessão Extraordinária (01/12/2026), com a 2ª discussão](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-34a-sessao-extraordinaria-01-12-2026/at_download/file)
 - [Pauta da 41ª Sessão Ordinária, com o projeto, os pareceres e a emenda (PDF, 169 páginas)](https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/41a%20%2030.11.2026.pdf)

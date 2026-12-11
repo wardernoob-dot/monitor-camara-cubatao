@@ -1,7 +1,7 @@
 ---
 id: emprestimo-caixa
 status: publicado
-data: 2026-12-02
+data: 2026-12-11
 ordem: 2
 chapeu: Dinheiro da cidade
 manchete: Câmara barra empréstimo de até R$ 500 milhões com a Caixa
@@ -78,7 +78,7 @@ Em novembro, o prefeito mandou à Câmara um novo pedido, o [PL 95/2026](#/proje
 
 O PL 95/2026 entrou na pauta da 33ª Sessão Extraordinária, em 27 de novembro, mas não foi votado. Ele recebeu uma emenda e voltou para as comissões da Câmara, segundo o resumo oficial da sessão.
 
-Em 1º de dezembro, a Câmara aprovou o PL 95/2026 em 1ª discussão, com emendas, e depois em 2ª discussão e redação final, segundo os resumos oficiais da 41ª Sessão Ordinária e da 34ª Sessão Extraordinária. Agora ele vai para o prefeito sancionar ou vetar. O que mudou do pedido de outubro para o de dezembro está [neste outro texto](#/o-que-muda/emprestimo-caixa-aprovado).
+Em 1º de dezembro, a Câmara aprovou o PL 95/2026 em 1ª discussão, com emendas, e depois em 2ª discussão e redação final, segundo os resumos oficiais da 41ª Sessão Ordinária e da 34ª Sessão Extraordinária. O prefeito sancionou em 10 de dezembro, e o texto virou a Lei 4.493, publicada no Diário Oficial no mesmo dia. O que mudou do pedido de outubro para o de dezembro está [neste outro texto](#/o-que-muda/emprestimo-caixa-aprovado).
 
 ## Palavras difíceis explicadas
 
@@ -94,3 +94,4 @@ Em 1º de dezembro, a Câmara aprovou o PL 95/2026 em 1ª discussão, com emenda
 - [Resumo oficial da 33ª Sessão Extraordinária (27/11/2026)](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-33a-sessao-extraordinaria-27-11-2026/at_download/file)
 - [Resumo oficial da 41ª Sessão Ordinária (01/12/2026)](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-41a-sessao-ordinaria-01-12-2026/at_download/file)
 - [Resumo oficial da 34ª Sessão Extraordinária (01/12/2026)](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-34a-sessao-extraordinaria-01-12-2026/at_download/file)
+- [Lei 4.493, de 10 de dezembro de 2026, no Diário Oficial de Cubatão (edição 2149)](https://diariooficial.cubatao.sp.gov.br/imprimir.php?acao=materia&id=26668)
