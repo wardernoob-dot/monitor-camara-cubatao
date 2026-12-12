@@ -23,6 +23,12 @@
   "sha256": "5620a8824f5a9598fd9b4df98b8bb923db99360a8f3d5025e958572ccbd959e4",
   "wayback": "https://web.archive.org/web/20261202213810/https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/34a%2001.12.2026.pdf"
  },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/35a-extraordinaria": {
+  "confere": true,
+  "quando": "2026-12-12T05:55:53+00:00",
+  "sha256": "ed49623306771d3592504a7d71beb0a09fe83efc34fe883b42e1acc8f17f1673",
+  "wayback": "https://web.archive.org/web/20261212055529/https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/35a-extraordinaria"
+ },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/38a-10-11.2026": {
   "confere": true,
   "quando": "2026-11-26T00:24:46+00:00",
@@ -727,9 +733,9 @@
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL_no_37-2026_-_LDO.pdf": {
   "confere": null,
-  "quando": "2026-12-11T10:25:49+00:00",
+  "quando": "2026-12-12T05:56:50+00:00",
   "sha256": "44ad54708353cb35bfd678930d7f8327f0596904d444e266a9ac5a88eccd07fa",
-  "wayback": "https://web.archive.org/web/20261210030524/https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL_no_37-2026_-_LDO.pdf"
+  "wayback": "https://web.archive.org/web/20261211101831/https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PL_no_37-2026_-_LDO.pdf"
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/PR%2002.2026.pdf": {
   "confere": true,
@@ -844,6 +850,24 @@
   "quando": "2026-12-11T10:29:02+00:00",
   "sha256": "54639d7b72a836407567a3833115fc6920ce66a2b1e644d90f268fb48229fb54",
   "wayback": "https://web.archive.org/web/20261211102834/https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-71.2026"
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-72.2026": {
+  "confere": true,
+  "quando": "2026-12-12T05:57:32+00:00",
+  "sha256": "55305a804348d50fdb7ad12f742f4dfc0e3df14d4962e3e0ab635c8c56b056cc",
+  "wayback": "https://web.archive.org/web/20261212055703/https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-72.2026"
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-73.2026": {
+  "confere": true,
+  "quando": "2026-12-12T05:58:15+00:00",
+  "sha256": "9ca5ad38943f801c5356e00d62e8538abdb77fd283ba90423ab3e9516d27f972",
+  "wayback": "https://web.archive.org/web/20261212055746/https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-73.2026"
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-74.2026": {
+  "confere": true,
+  "quando": "2026-12-12T05:59:00+00:00",
+  "sha256": "81b089210064e8b2c88c007d1691ed026dddb53fe789d0dac6147c16471620d0",
+  "wayback": "https://web.archive.org/web/20261212055828/https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-74.2026"
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-93.2026": {
   "confere": true,
