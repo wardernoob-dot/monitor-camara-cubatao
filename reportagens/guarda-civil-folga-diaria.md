@@ -73,6 +73,8 @@ O prefeito pediu que os dois projetos fossem votados com urgência.
 
 Segundo a notícia da Câmara, os dois projetos foram aprovados em 1ª e 2ª discussão no dia 8 de dezembro e seguem para o prefeito.
 
+A pauta oficial mostra que a 2ª discussão foi na 35ª Sessão Extraordinária, no mesmo dia 8.
+
 O prefeito pode sancionar (transformar em lei) ou vetar. As duas leis valem a partir do dia em que forem publicadas.
 
 ## Palavras difíceis explicadas
@@ -89,4 +91,5 @@ O prefeito pode sancionar (transformar em lei) ou vetar. As duas leis valem a pa
 - [Projeto de Lei Complementar 91/2026 (folga compensatória), com a mensagem do prefeito](https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-91.2026)
 - [Projeto de Lei 98/2026 (diária DEJET), com a mensagem do prefeito](https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-98.2026)
 - [Notícia da Câmara sobre a sessão de 8/12/2026](https://www.cubatao.sp.leg.br/legislativo-aprova-projeto-que-institui-diretrizes-para-protecao-a-acolhedores-de-animais)
+- [Pauta da 35ª Sessão Extraordinária (8/12/2026), com a 2ª discussão dos dois projetos](https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/35a-extraordinaria)
 - [Transmissão da 42ª Sessão Ordinária (8/12/2026)](https://www.youtube.com/watch?v=zY-XnUJY-Ks)
