@@ -539,6 +539,16 @@
   "titulo": "PAUTA DA 35ª SESSÃO ORDINÁRIA",
   "url": "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/35a%20%2020.10.2026.pdf"
  },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/35a-extraordinaria": {
+  "baixado_em": "2026-12-12T05:55:03+00:00",
+  "bytes": 93062,
+  "paginas": 1,
+  "precisa_ocr": false,
+  "secao": "pauta",
+  "sha256": "ed49623306771d3592504a7d71beb0a09fe83efc34fe883b42e1acc8f17f1673",
+  "titulo": "PAUTA DA 35ª SESSÃO EXTRAORDINÁRIA",
+  "url": "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/35a-extraordinaria"
+ },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/36a%20%2027.10.2026.pdf": {
   "baixado_em": "2026-11-05T15:37:31+00:00",
   "bytes": 7956184,
