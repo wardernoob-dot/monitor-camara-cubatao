@@ -1,7 +1,7 @@
 ---
 id: venda-dividas-contribuintes
 status: publicado
-data: 2026-12-02
+data: 2026-12-15
 chapeu: Dinheiro da cidade
 manchete: Prefeitura vai poder vender a fundos de investimento as dívidas dos moradores. Quanto vai vender, por quanto e por quê, o projeto não diz
 linha_fina: A justificativa mandada aos vereadores não tem uma linha sobre por que vender. Nem o título do projeto chegou inteiro.
@@ -19,7 +19,7 @@ aprovado_por: equipe Voto a voto
 
 Sabe aquele IPTU atrasado, aquela multa, aquela taxa que caiu na dívida ativa? A Prefeitura de Cubatão agora pode **vender o direito de receber esse dinheiro** a empresas privadas e fundos de investimento.
 
-É o que autoriza o Projeto de Lei 79/2026, do prefeito César Nascimento, aprovado pela Câmara em 1º de dezembro de 2026.
+É o que autoriza a **Lei 4.494**, sancionada pelo prefeito César Nascimento em 14 de dezembro de 2026. Ela veio do Projeto de Lei 79/2026, do próprio prefeito, aprovado pela Câmara em 1º de dezembro.
 
 Funciona assim: o fundo paga um valor à Prefeitura **agora**. Depois, quando o morador quitar a dívida, o dinheiro vai para o fundo, e não para o caixa da cidade. O nome técnico é **cessão de créditos**, ou securitização. Uma lei federal de 2024 liberou as cidades para fazer isso, desde que aprovem uma lei própria.
 
@@ -40,7 +40,7 @@ Todo projeto do prefeito vem com uma "mensagem explicativa", onde ele conta aos 
 
 A deste projeto, por inteiro, diz que o prefeito tem "a honra de encaminhar" o projeto, pede compreensão, renova "protestos de elevada estima" e pede **regime de urgência**. É isso. Não há uma linha sobre por que vender, quanto vender ou para quê.
 
-E o título do projeto chegou cortado. Em vez de dizer o que a lei faz, ele começa no meio de uma frase: "Regulamentados pela Comissão de Valores Mobiliários (CVM)". A Procuradoria da Câmara precisou sugerir a correção.
+E o título do projeto chegou cortado. Em vez de dizer o que a lei faz, ele começa no meio de uma frase: "Regulamentados pela Comissão de Valores Mobiliários (CVM)". A Procuradoria da Câmara precisou sugerir a correção. Na lei publicada no Diário Oficial, o título saiu completo.
 
 ## As perguntas que o projeto não responde
 
@@ -65,7 +65,9 @@ Algumas regras estão no texto:
 
 O projeto chegou em agosto, com pedido de urgência. Entrou na pauta em 20 de outubro e em 27 de novembro, e não foi votado. Em 27 de novembro, a leitura dele foi interrompida por uma briga dentro da Câmara.
 
-Em 1º de dezembro, passou em primeira e em segunda votação na mesma noite. Na primeira, foi aprovado com emendas, segundo o resumo oficial da sessão. Agora vai para o prefeito sancionar ou vetar.
+Em 1º de dezembro, passou em primeira e em segunda votação na mesma noite. Na primeira, foi aprovado com emendas, segundo o resumo oficial da sessão. O prefeito sancionou o projeto em 14 de dezembro de 2026. Ele virou a **Lei 4.494**, publicada no Diário Oficial no mesmo dia. A lei vale desde a publicação.
+
+A lei **autoriza** a venda, mas não diz quanto vai ser vendido nem por quanto.
 
 ## Palavras difíceis explicadas
 
@@ -77,6 +79,7 @@ Em 1º de dezembro, passou em primeira e em segunda votação na mesma noite. Na
 
 ## Documentos
 
+- [Lei 4.494, de 14 de dezembro de 2026, no Diário Oficial de Cubatão (edição 2151)](https://diariooficial.cubatao.sp.gov.br/imprimir.php?acao=materia&id=26704)
 - [Resumo oficial da 41ª Sessão Ordinária (01/12/2026), com a 1ª discussão](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-41a-sessao-ordinaria-01-12-2026/at_download/file)
 - [Resumo oficial da 34ª Sessão Extraordinária (01/12/2026), com a 2ª discussão](https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-extraordinarias/resumo-da-34a-sessao-extraordinaria-01-12-2026/at_download/file)
 - [Pauta da 41ª Sessão Ordinária, com o projeto, a mensagem e os pareceres (PDF, 169 páginas)](https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/41a%20%2030.11.2026.pdf)
