@@ -1478,5 +1478,141 @@
   "conferido_em": "2026-12-13T13:32:02+00:00",
   "estado": "igual",
   "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-27a-sessao-ordinaria-25-08-2026/at_download/file": {
+  "conferido_em": "2026-12-14T06:34:05+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-28a-sessao-ordinaria-01-09-2026/at_download/file": {
+  "conferido_em": "2026-12-14T06:34:07+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-29a-sessao-ordinaria-08-09-2026/at_download/file": {
+  "conferido_em": "2026-12-14T06:34:10+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-2a-sessao-ordinaria-10-02-2026/at_download/file": {
+  "conferido_em": "2026-12-14T06:34:12+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-30a-sessao-ordinaria-15-09-2026/at_download/file": {
+  "conferido_em": "2026-12-14T06:34:14+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-31a-sessao-ordinaria-22-09-2026/at_download/file": {
+  "conferido_em": "2026-12-14T06:34:17+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-32a-sessao-ordinaria-29-09-2026/at_download/file": {
+  "conferido_em": "2026-12-14T06:34:19+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-33a-sessao-ordinaria-06-10-2026/at_download/file": {
+  "conferido_em": "2026-12-14T06:34:22+00:00",
+  "estado": "igual",
+  "historico": []
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-34a-sessao-ordinaria-13-10-2026/at_download/file": {
+  "conferido_em": "2026-12-15T05:14:18+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-15T05:14:18+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "cd0043f1906e6379325260cdd3e60dae96ef74048b399ed467071b8b1f332576",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-35a-sessao-ordinaria-20-10-2026/at_download/file": {
+  "conferido_em": "2026-12-15T05:14:20+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-15T05:14:20+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "520b12ce442ead786364a6dbbe6c4c6a9f3e8beaaf59f46194b9dba6681b68f7",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-36a-sessao-ordinaria-27-10-2026/at_download/file": {
+  "conferido_em": "2026-12-15T05:14:22+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-15T05:14:22+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "c837f80e03ae74ef2dbebf8873be1a45f38892d120bf82838ff518cf89522a68",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-37a-sessao-ordinaria-03-11-2026/at_download/file": {
+  "conferido_em": "2026-12-15T05:14:23+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-15T05:14:23+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "6d3e6f6ee10950bb28ded0f1ed69d4a00765da85ff0ab00c8c39b7a9f74b78f2",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-38a-sessao-ordinaria-10-11-2026/at_download/file": {
+  "conferido_em": "2026-12-15T05:14:25+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-15T05:14:25+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "b8b2dd6aacac7956fe230029e40c8102d64a644f43887cbda6cc1c7ff4b75cf9",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-39a-sessao-ordinaria-17-11-2026/at_download/file": {
+  "conferido_em": "2026-12-15T05:14:27+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-15T05:14:27+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "1b0e55299199f1b6aadc77bbd7a25f598e3fedd0ea20064fc538ea72e35fc569",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-3a-sessao-ordinaria-19-02-2026/at_download/file": {
+  "conferido_em": "2026-12-15T05:14:29+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-15T05:14:29+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "1c19fff3852f9cf59a1158ac07d2c32c3465d65fac0df7f309671636b3ecb85e",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-40a-sessao-ordinaria-24-11-2026/at_download/file": {
+  "conferido_em": "2026-12-15T05:14:31+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-15T05:14:31+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "d271241fbeb96321361bb2c7fe28be6c02f95200f83c695a1f715752f468d6df",
+    "tipo": "mudou"
+   }
+  ]
  }
 }
