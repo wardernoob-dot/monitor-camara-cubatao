@@ -108,44 +108,100 @@
   ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/14a-sessao-extraordinaria": {
-  "conferido_em": "2026-11-25T00:50:40+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T16:14:20+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T16:14:20+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "d279ccfcd3ecbb017c5144b00a42961915e59aae595c9f42d42becfbfb09f4c1",
+    "tipo": "mudou"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/15a-12-05.2026": {
-  "conferido_em": "2026-11-25T00:50:44+00:00",
-  "estado": "grande_demais",
-  "historico": []
+  "conferido_em": "2026-12-16T16:14:21+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T16:14:21+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "6ca50f479e7e7e323bf725cfcedf5f841a6f6693e8c72ab2b7ccbf2d43969384",
+    "tipo": "mudou"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/15a-sessao-extraordinaria": {
-  "conferido_em": "2026-11-25T00:50:47+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T16:14:23+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T16:14:23+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "32967d762e0220974585e6ddc652286ac252cc6debcade6eb874c3470c135af5",
+    "tipo": "mudou"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/16a-19-05.2026": {
-  "conferido_em": "2026-11-25T00:50:52+00:00",
-  "estado": "grande_demais",
-  "historico": []
+  "conferido_em": "2026-12-16T16:14:25+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T16:14:25+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "3f351e2bc91a5fbadff212b869874959d52d0d7ed56f634d79471423188d192f",
+    "tipo": "mudou"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/16a-sessao-extraordinaria": {
-  "conferido_em": "2026-11-25T00:50:55+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T16:14:27+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T16:14:27+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "95d9116454d951c060db27ddb1ccf8c8195f9f31a170812315e62effeec83c73",
+    "tipo": "mudou"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/17a%20%2026.06.2026.pdf": {
-  "conferido_em": "2026-11-25T00:50:58+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T16:14:28+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T16:14:28+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "cc22854018386d8ce2f49072c8117dc4bb9d6321915ced47132081629568be42",
+    "tipo": "mudou"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/17a-26-05.2026": {
-  "conferido_em": "2026-11-25T00:51:02+00:00",
-  "estado": "grande_demais",
-  "historico": []
+  "conferido_em": "2026-12-16T16:14:30+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T16:14:30+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "b26c12610de5ecb5dcf0ee0aabffd1a0aa5f20d90b3af092d6cccbcf7f673af8",
+    "tipo": "mudou"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/18a%20%2030.06.2026.pdf": {
-  "conferido_em": "2026-11-25T14:29:34+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T16:14:32+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T16:14:32+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "6dc9949cbaed7666b06635562feb251e9b4ed7a233fff3f3851cb631d4a53861",
+    "tipo": "mudou"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/18a-02-06.2026": {
   "conferido_em": "2026-11-25T14:29:39+00:00",

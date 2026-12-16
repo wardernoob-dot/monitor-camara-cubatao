@@ -1,0 +1,134 @@
+{
+ "video_id": "JloC8ypVCvU",
+ "titulo": "43ª SESSÃO ORDINÁRIA DIA 15 DE DEZEMBRO DE 2026",
+ "sessao": {
+  "numero": 43,
+  "tipo": "ordinaria",
+  "data": "2026-12-15"
+ },
+ "url": "https://www.youtube.com/watch?v=JloC8ypVCvU",
+ "fonte": "painel eletronico exibido na transmissao oficial da TV Camara (miniaturas do YouTube)",
+ "processado_em": "2026-12-16T16:14:58+00:00",
+ "votacoes": [
+  {
+   "n": 1,
+   "confianca_rostos": 0.25,
+   "inicio_s": 8140,
+   "fim_s": 8180,
+   "quadros": 5,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 12,
+    "NAO": 0,
+    "BRANCO": 1,
+    "AUSENTE": 1,
+    "?": 1
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "2:15:40",
+   "link": "https://youtu.be/JloC8ypVCvU?t=8150",
+   "evidencia": "painel/img/JloC8ypVCvU_01.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "43ª SESSÃO",
+    "texto": "Emendas nºs 01 ao 226 - Projeto de Lei nº 86/2020",
+    "tipo": null,
+    "numero": null,
+    "ano": null,
+    "turno": null,
+    "parecer": null,
+    "autor": null,
+    "ref": null,
+    "identificado": false,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "nao_confirmado",
+     "motivo": "pauta do dia nao encontrada"
+    }
+   }
+  },
+  {
+   "n": 2,
+   "confianca_rostos": 0.24,
+   "inicio_s": 9290,
+   "fim_s": 9300,
+   "quadros": 2,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 10,
+    "NAO": 0,
+    "BRANCO": 2,
+    "AUSENTE": 1,
+    "?": 2
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "2:34:50",
+   "link": "https://youtu.be/JloC8ypVCvU?t=9270",
+   "evidencia": "painel/img/JloC8ypVCvU_02.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "43ª SESSÃO",
+    "texto": "Projeto de Lei nº 86/2020 - 1ª Discussão - Autor: Prefeito Municipal",
+    "tipo": null,
+    "numero": null,
+    "ano": null,
+    "turno": "1ª Discussão",
+    "parecer": null,
+    "autor": "Prefeito Municipal",
+    "ref": null,
+    "identificado": false,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "nao_confirmado",
+     "motivo": "pauta do dia nao encontrada"
+    }
+   }
+  },
+  {
+   "n": 3,
+   "confianca_rostos": 0.25,
+   "inicio_s": 10870,
+   "fim_s": 10890,
+   "quadros": 3,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 11,
+    "NAO": 0,
+    "BRANCO": 2,
+    "AUSENTE": 1,
+    "?": 1
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "3:01:10",
+   "link": "https://youtu.be/JloC8ypVCvU?t=10860",
+   "evidencia": "painel/img/JloC8ypVCvU_03.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "36ª SESSÃO",
+    "texto": "Projeto de Lei nº 86/2020 - 2ª Discussão - Autor: Prefeito Municipal",
+    "tipo": null,
+    "numero": null,
+    "ano": null,
+    "turno": "2ª Discussão",
+    "parecer": null,
+    "autor": "Prefeito Municipal",
+    "ref": null,
+    "identificado": false,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "nao_confirmado",
+     "motivo": "pauta do dia nao encontrada"
+    }
+   }
+  }
+ ]
+}
