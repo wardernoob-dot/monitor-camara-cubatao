@@ -12,44 +12,100 @@
   ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/10a-sessao-extraordinaria": {
-  "conferido_em": "2026-11-24T15:00:35+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T15:25:06+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-16T15:25:06+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "70fe24d5bc58139857abacecfee570717bf2802e591ff653979858c18913b154",
+    "tipo": "sumiu"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/11a-14-04.2026": {
-  "conferido_em": "2026-11-24T15:00:39+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T15:25:08+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-16T15:25:08+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "cfd876bd5242be9ab018b7599d9e99a536f6d162fb3c50b4d6cf25e49f3b3bdf",
+    "tipo": "sumiu"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/11a-sessao-extraordinaria": {
-  "conferido_em": "2026-11-24T15:00:41+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T15:25:11+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-16T15:25:11+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "20a61a7b255224759fdc520e21330292b82aaeaa01abb2c777b4e3424c7e1458",
+    "tipo": "sumiu"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/12a-22-04.2026": {
-  "conferido_em": "2026-11-24T15:00:44+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T15:25:13+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-16T15:25:13+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "3e370e670352e1c946a0f3ac117390e9f653563e42a57ae682b1458588cdae83",
+    "tipo": "sumiu"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/12a-sessao-extraordinaria": {
-  "conferido_em": "2026-11-24T15:00:46+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T15:25:16+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-16T15:25:16+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "fa08ae18001b1207f8fe86a1bff3464f129379fe87e46162501866ff9ac731d5",
+    "tipo": "sumiu"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/13a-28-04.2026": {
-  "conferido_em": "2026-11-24T15:00:49+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T15:25:18+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-16T15:25:18+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "bb35d69a115096614fb022ee036f9b8dccba2e8a4135d2ccd0b1df30a01f5c82",
+    "tipo": "sumiu"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/13a-sessao-extraordinaria": {
-  "conferido_em": "2026-11-24T15:00:51+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T15:25:21+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-16T15:25:21+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "d9427d554f412c65a5ca9e4ac9bcc4c59f5c46012175b88bc3308a9d5e13b47a",
+    "tipo": "sumiu"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/14a-05-05.2026": {
-  "conferido_em": "2026-11-25T00:50:38+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T15:25:23+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-16T15:25:23+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "9a7893a4935a6088f15dd0448d9341e3e2660f971aa4b71cf208eff943e0a96e",
+    "tipo": "sumiu"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/14a-sessao-extraordinaria": {
   "conferido_em": "2026-11-25T00:50:40+00:00",
