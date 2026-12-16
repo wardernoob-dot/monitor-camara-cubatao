@@ -1,8 +1,15 @@
 {
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/10a-07-04.2026": {
-  "conferido_em": "2026-11-24T15:00:33+00:00",
-  "estado": "igual",
-  "historico": []
+  "conferido_em": "2026-12-16T03:49:39+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T03:49:39+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "65a2c4db415a2fc6be8e6f8d54a2c4cf071d88cbfbb9a8fa39c6c1b2c47af5a5",
+    "tipo": "mudou"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/10a-sessao-extraordinaria": {
   "conferido_em": "2026-11-24T15:00:35+00:00",
@@ -1611,6 +1618,90 @@
     "quando": "2026-12-15T05:14:31+00:00",
     "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
     "sha256_coletado": "d271241fbeb96321361bb2c7fe28be6c02f95200f83c695a1f715752f468d6df",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-41a-sessao-ordinaria-01-12-2026/at_download/file": {
+  "conferido_em": "2026-12-16T03:49:27+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T03:49:27+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "69a4d3174672785365734d97b023bf20fc70847dd25201f2e6e603c040a3f03e",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-4a-sessao-ordinaria-24-02-2026/at_download/file": {
+  "conferido_em": "2026-12-16T03:49:29+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T03:49:29+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "e25026adc14ade8c014eda0d77885e058acd92e00b76437fbb747e1757e5d237",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-5a-sessao-ordinaria-24-02-2026/at_download/file": {
+  "conferido_em": "2026-12-16T03:49:30+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T03:49:30+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "594584da8fd1dd9a878559ec26d79635250323ef800d5e0eaee67b3222266d63",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-6a-sessao-ordinaria-10-03-2026/at_download/file": {
+  "conferido_em": "2026-12-16T03:49:32+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T03:49:32+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "1797000fa432bdc1a1e8b411d72218321ccf2d68c455a9ed6c78e574daef7888",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-7a-sessao-ordinaria-17-03-2026/at_download/file": {
+  "conferido_em": "2026-12-16T03:49:34+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T03:49:34+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "0f761fbe6c0d8899fba0d8eea7ea86a7a5629dbf5fe7a02b30089c9c9d32bbf4",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-8a-sessao-ordinaria-24-03-2026/at_download/file": {
+  "conferido_em": "2026-12-16T03:49:36+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T03:49:36+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "19f0a6f736ceb9d8b58b54a55737b6fbce551d60633fb66d7b4e9f081a79df98",
+    "tipo": "mudou"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/processo-legislativo/resumo-das-sessoes/2026/sessoes-ordinarias/resumo-da-9a-sessao-ordinaria-31-03-2026/at_download/file": {
+  "conferido_em": "2026-12-16T03:49:37+00:00",
+  "estado": "mudou",
+  "historico": [
+   {
+    "quando": "2026-12-16T03:49:37+00:00",
+    "sha256_agora": "72712514bd6a275fc3209d205f5fd8c6d19821dafa7c41f66c703ca37dad8703",
+    "sha256_coletado": "86ce8afd0cdc088fbde899459420971ec3377d3a7773c05b1e008a57040fa5dd",
     "tipo": "mudou"
    }
   ]
