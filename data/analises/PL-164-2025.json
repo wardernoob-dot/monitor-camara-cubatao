@@ -3,61 +3,59 @@
   "tipo": "PL",
   "numero": "164",
   "ano": "2025",
-  "autoria": null,
-  "ementa": "INSTITUI O PROJETO BANCO VERMELHO QUE VISA CONSCIENTIZAR, PREVENIR, INFORMAR E SENSIBILIZAR A POPULAÇÃO POR MEIO DE CAMPANHA CONTRA A VIOLÊNCIA DOMÉSTICA E FAMILIAR E O ENFRENTAMENTO DO FEMINICIDIO E DÁ OUTRAS PROVIDÊNCIAS."
+  "autoria": "RONIELE MARTINS DA SILVA",
+  "ementa": "INSTITUI O PROJETO BANCO VERMELHO QUE VISA CONSCIENTIZAR, PREVENIR, INFORMAR E SENSIBILIZAR A POPULAÇÃO POR MEIO DE CAMPANHA CONTRA A VIOLÊNCIA DOMÉSTICA E FAMILIAR E O ENFRENTAMENTO DO FEMINICIDIO E DÁ OUTRAS PROVIDÊNCIAS"
  },
  "documento": {
-  "fonte": "texto integral do projeto publicado no site da Camara",
+  "fonte": "texto da lei publicada no Diario Oficial e texto original do projeto",
   "url": "https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/2025/PL_164-2025.pdf",
   "so_ementa": false
  },
  "analise": {
-  "resumo": "O projeto cria o \"Banco Vermelho\" em espaços públicos de Cubatão para combater a violência contra a mulher. Serão instalados ou pintados bancos na cor vermelha com números de denúncia e frases de conscientização. A ideia é usar esses locais para informar a população e prevenir o feminicídio.",
+  "resumo": "A lei cria o Projeto Banco Vermelho na cidade para combater a violência contra a mulher. A ideia é pintar ou instalar bancos públicos na cor vermelha com frases e números de ajuda. O objetivo é conscientizar a população e informar sobre canais de denúncia. A medida começa a valer 60 dias após a publicação.",
   "o_que_muda": [
-   "Instalação ou pintura de bancos na cor vermelha em locais de grande circulação.",
-   "Os bancos devem exibir os números \"Ligue 180\" e \"Disque 190\".",
-   "Os bancos devem conter frases de reflexão sobre o combate à violência contra a mulher.",
-   "A prefeitura dará preferência para pintar bancos que já existem em vez de comprar novos."
+   "Instalação ou pintura de bancos na cor vermelha em praças, parques, escolas e órgãos públicos.",
+   "Os bancos devem ter os dizeres \"Ligue 180\" e \"Disque 190\".",
+   "Os bancos devem trazer frases de reflexão sobre o enfrentamento ao feminicídio e à violência contra a mulher.",
+   "A prefeitura deve usar preferencialmente materiais e funcionários que já existem para fazer o projeto.",
+   "A lei entra em vigor 60 dias após a sua publicação oficial."
   ],
-  "quem_e_afetado": "A população em geral que frequenta espaços públicos será impactada pelas mensagens de conscientização. O Poder Executivo (Prefeitura) fica responsável por implementar e regulamentar a medida.",
-  "de_onde_sai_o_dinheiro": "O texto diz que a execução usará preferencialmente recursos humanos e materiais já existentes. A prefeitura poderá indicar verba própria se precisar de gastos extras.",
+  "quem_e_afetado": "A população de Cubatão ganha locais públicos com mensagens de conscientização e números de emergência. A Prefeitura Municipal (Poder Executivo) fica com a responsabilidade de pintar ou instalar os bancos e regulamentar a lei. Ninguém fica explicitamente de fora, mas o texto não cria obrigações diretas para empresas privadas.",
+  "de_onde_sai_o_dinheiro": "A execução usará preferencialmente recursos humanos e materiais já existentes na prefeitura, mas o texto permite indicar dinheiro do orçamento (dotação orçamentária própria) se houver gastos extras.",
   "o_que_falta_definir": [
-   "Quais serão exatamente as frases de reflexão que estarão nos bancos.",
-   "Quais locais específicos da cidade receberão os bancos.",
-   "O prazo para a implementação do projeto após a lei entrar em vigor.",
-   "Como será feita a fiscalização da manutenção dos bancos."
+   "Quais praças, parques, escolas ou órgãos públicos vão receber os bancos vermelhos.",
+   "Quais serão exatamente as frases de reflexão impressas nos bancos.",
+   "Como será feita a regulamentação detalhada pelo Poder Executivo."
   ],
   "palavras_dificeis": [
    {
     "termo": "Feminicídio",
-    "explicacao": "É o assassinato de uma mulher cometido por razões da condição de sexo feminino, geralmente por violência doméstica."
-   },
-   {
-    "termo": "Poder Executivo",
-    "explicacao": "É a prefeitura, o órgão responsável por administrar a cidade e colocar as leis em prática."
+    "explicacao": "Assassinato de uma mulher motivado pelo fato de ela ser mulher."
    },
    {
     "termo": "Dotação orçamentária",
-    "explicacao": "É a reserva de dinheiro dentro do orçamento da prefeitura destinada a um gasto específico."
+    "explicacao": "Dinheiro separado no orçamento da prefeitura para pagar por alguma despesa."
    }
   ],
-  "justificativa_do_autor": "Segundo o autor, o projeto usa um símbolo de forte impacto visual para sensibilizar a sociedade sobre a violência de gênero. A cor vermelha representa o sangue de mulheres vítimas de feminicídio. O banco serve como um instrumento educativo e informativo, facilitando o acesso aos canais de denúncia 180 e 190. O autor afirma que a iniciativa reforça o compromisso da cidade com a igualdade e a proteção da vida das mulheres.",
+  "justificativa_do_autor": "Segundo o autor, o projeto cria uma iniciativa de conscientização e prevenção contra a violência doméstica e o feminicídio. Segundo o autor, o banco vermelho pintado é um símbolo de forte impacto visual que usa um objeto cotidiano para sensibilizar a sociedade. Segundo o autor, os bancos informam os números \"Ligue 180\" e \"Disque 190\" para facilitar denúncias e o acesso à rede de apoio. Segundo o autor, a iniciativa reforça o compromisso de Cubatão com os direitos humanos e a Lei Maria da Penha.",
   "natureza": "politica_publica",
-  "limitacoes": "Não é possível saber o custo total da implementação, pois depende de decisões futuras da prefeitura sobre a compra ou pintura dos bancos.",
+  "limitacoes": "O texto não diz quantos bancos serão pintados, onde exatamente eles ficarão ou quanto dinheiro será gasto.",
   "pontos_de_atencao": [
    {
-    "ponto": "O projeto depende de regulamentação posterior pela prefeitura para ser aplicado.",
-    "trecho": "O Poder Executivo Municipal regulamentará esta Lei no que couber, visando sua efetiva aplicação."
-   },
-   {
-    "ponto": "O texto não estabelece multas ou penalidades em caso de descumprimento.",
-    "trecho": ""
+    "ponto": "O texto não define um valor exato de custo e diz que a prefeitura usará recursos que já possui.",
+    "trecho": "A execução das ações previstas nesta Lei ocorrerá, preferencialmente, com utilização de recursos humanos e materiais já existentes"
    }
   ],
-  "pontos_descartados": []
+  "pontos_descartados": [
+   {
+    "ponto": "A lei entra em vigor 60 dias após a data em que foi publicada.",
+    "trecho": "Esta Lei entra em vigor 60 dias após a data de sua publicação.",
+    "motivo": "trecho nao encontrado no documento"
+   }
+  ]
  },
- "modelo": "Gemini (gemini-3.1-flash-lite)",
+ "modelo": "Gemini (gemini-3.5-flash-lite)",
  "versao_prompt": "1e7596ac5d",
- "hash_documento": "8caad1804985a916",
- "gerado_em": "2026-11-18T17:24:49Z"
+ "hash_documento": "d4dda122f52f9e6e",
+ "gerado_em": "2026-12-16T23:05:55Z"
 }

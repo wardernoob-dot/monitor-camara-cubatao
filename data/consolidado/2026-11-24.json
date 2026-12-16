@@ -378,6 +378,17 @@
      "votos": [],
      "nomes_nao_reconhecidos": []
     }
+   ],
+   "diario_oficial": [
+    {
+     "titulo": "LEI Nº 4.495, DE 16 DE DEZEMBRO DE 2026",
+     "data": "2026-12-16",
+     "edicao": "2154",
+     "url": "https://diariooficial.cubatao.sp.gov.br/imprimir.php?acao=materia&id=26730",
+     "tipo": "lei",
+     "numero": "4495",
+     "similaridade_ementa": 1.0
+    }
    ]
   },
   {
