@@ -1,0 +1,239 @@
+{
+ "data": "2026-12-15",
+ "status": "provisorio_painel",
+ "sessoes": [],
+ "transmissoes": [
+  {
+   "titulo": "43ª SESSÃO ORDINÁRIA DIA 15 DE DEZEMBRO DE 2026",
+   "url": "https://www.youtube.com/watch?v=JloC8ypVCvU"
+  }
+ ],
+ "noticias": [],
+ "materias": [],
+ "votacoes_nao_identificadas": [
+  {
+   "etapa": null,
+   "painel": {
+    "video": "https://www.youtube.com/watch?v=JloC8ypVCvU",
+    "n": 1,
+    "resultado": "APROVADO",
+    "placar": {
+     "SIM": 12,
+     "NAO": 0,
+     "BRANCO": 1,
+     "AUSENTE": 1,
+     "?": 1
+    },
+    "votos": {},
+    "completo": true,
+    "link": "https://youtu.be/JloC8ypVCvU?t=8150",
+    "evidencia": "painel/img/JloC8ypVCvU_01.jpg",
+    "lido": "Emendas nºs 01 ao 226 - Projeto de Lei nº 86/2020",
+    "validacao": "nao_confirmado",
+    "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+   }
+  },
+  {
+   "etapa": null,
+   "painel": {
+    "video": "https://www.youtube.com/watch?v=JloC8ypVCvU",
+    "n": 2,
+    "resultado": "APROVADO",
+    "placar": {
+     "SIM": 10,
+     "NAO": 0,
+     "BRANCO": 2,
+     "AUSENTE": 1,
+     "?": 2
+    },
+    "votos": {},
+    "completo": true,
+    "link": "https://youtu.be/JloC8ypVCvU?t=9270",
+    "evidencia": "painel/img/JloC8ypVCvU_02.jpg",
+    "lido": "Projeto de Lei nº 86/2020 - 1ª Discussão - Autor: Prefeito Municipal",
+    "validacao": "nao_confirmado",
+    "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+   }
+  },
+  {
+   "etapa": null,
+   "painel": {
+    "video": "https://www.youtube.com/watch?v=JloC8ypVCvU",
+    "n": 3,
+    "resultado": "APROVADO",
+    "placar": {
+     "SIM": 11,
+     "NAO": 0,
+     "BRANCO": 2,
+     "AUSENTE": 1,
+     "?": 1
+    },
+    "votos": {},
+    "completo": true,
+    "link": "https://youtu.be/JloC8ypVCvU?t=10860",
+    "evidencia": "painel/img/JloC8ypVCvU_03.jpg",
+    "lido": "Projeto de Lei nº 86/2020 - 2ª Discussão - Autor: Prefeito Municipal",
+    "validacao": "nao_confirmado",
+    "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+   }
+  }
+ ],
+ "divergencias": [],
+ "nomes": {
+  "alessandro donizete de oliveira": {
+   "nome": "Alessandro Donizete de Oliveira",
+   "bancada_declarada": "REPUBLICANOS",
+   "presenca": {
+    "sim": 72,
+    "justificada": 2
+   }
+  },
+  "alexandre mendes da silva": {
+   "nome": "Alexandre Mendes da Silva",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 69,
+    "ausente": 3,
+    "justificada": 2
+   }
+  },
+  "allan matias barboza de souza": {
+   "nome": "Allan Matias Barboza de Souza",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 65,
+    "justificada": 6,
+    "ausente": 2
+   }
+  },
+  "anderson de lana andrade": {
+   "nome": "Anderson de Lana Andrade",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 46,
+    "justificada": 4
+   }
+  },
+  "daniel barbosa de assis silva": {
+   "nome": "Daniel Barbosa de Assis Silva",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 73,
+    "ausente": 1
+   }
+  },
+  "edson menezes mota": {
+   "nome": "Edson Menezes Mota",
+   "bancada_declarada": "UNIÃO BRASIL",
+   "presenca": {
+    "sim": 66,
+    "justificada": 8
+   }
+  },
+  "guilherme amaral belo nogueira": {
+   "nome": "Guilherme Amaral Belo Nogueira",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 1
+   }
+  },
+  "guilherme dos santos malaquias": {
+   "nome": "Guilherme dos Santos Malaquias",
+   "bancada_declarada": null,
+   "presenca": {
+    "justificada": 1,
+    "sim": 72,
+    "ausente": 1
+   }
+  },
+  "ivan da silva": {
+   "nome": "Ivan da Silva",
+   "bancada_declarada": "PSDB",
+   "presenca": {
+    "sim": 7
+   }
+  },
+  "jair ferreira lucas": {
+   "nome": "Jair Ferreira Lucas",
+   "bancada_declarada": "PSDB",
+   "presenca": {
+    "sim": 73,
+    "ausente": 1
+   }
+  },
+  "joemerson alves de souza": {
+   "nome": "Joemerson Alves de Souza",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 70,
+    "justificada": 4
+   }
+  },
+  "jose afonso": {
+   "nome": "José Afonso",
+   "bancada_declarada": "PSD",
+   "presenca": {
+    "sim": 71,
+    "justificada": 2
+   }
+  },
+  "jose elan dos santos gomes": {
+   "nome": "José Elan dos Santos Gomes",
+   "bancada_declarada": "AGIR",
+   "presenca": {
+    "sim": 71,
+    "justificada": 2,
+    "ausente": 1
+   }
+  },
+  "marcio silva nascimento": {
+   "nome": "Márcio Silva Nascimento",
+   "bancada_declarada": "PSB",
+   "presenca": {
+    "sim": 71,
+    "justificada": 2,
+    "ausente": 1
+   }
+  },
+  "marcos roberto silva": {
+   "nome": "Marcos Roberto Silva",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 71,
+    "justificada": 3
+   }
+  },
+  "maria jaqueline da silva": {
+   "nome": "Maria Jaqueline da Silva",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 1
+   }
+  },
+  "ronaldo araujo queiroz": {
+   "nome": "Ronaldo Araújo Queiroz",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 71,
+    "justificada": 2,
+    "ausente": 1
+   }
+  },
+  "roniele martins da silva": {
+   "nome": "Roniele Martins da Silva",
+   "bancada_declarada": "PSD",
+   "presenca": {
+    "justificada": 5,
+    "sim": 68,
+    "ausente": 1
+   }
+  },
+  "washington luiz lessa de souza": {
+   "nome": "Washington Luiz Lessa de Souza",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 15
+   }
+  }
+ }
+}
