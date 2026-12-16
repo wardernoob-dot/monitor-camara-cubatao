@@ -1,10 +1,10 @@
 ---
 id: guarda-civil-folga-diaria
 status: rascunho
-data: 2026-12-10
+data: 2026-12-16
 chapeu: Guarda Civil
-manchete: Guarda de Cubatão em escala 12 por 36 pode ganhar uma folga por mês, e a diária do plantão extra passa a ter valor fixo na lei: R$ 291,99
-linha_fina: A Câmara aprovou em 8 de dezembro dois projetos do prefeito sobre a Guarda, que agora dependem da sanção dele. A folga não aumenta o salário. A diária não muda de valor agora, mas deixa de seguir um índice do Estado e só pode mudar com uma nova lei.
+manchete: Guarda de Cubatão na escala 12 por 36 ganha uma folga por mês a partir de janeiro; a diária fixa de R$ 291,99 ainda depende do prefeito
+linha_fina: A folga virou a Lei Complementar 159, publicada em 16 de dezembro, e vale a partir de 1º de janeiro de 2027. Ela não aumenta o salário. O projeto que fixa o valor da diária do plantão extra foi aprovado pela Câmara e espera a sanção.
 projetos: plc-91-2026, pl-98-2026
 votacao: plc-91-2026 2026-12-08 2a_discussao
 foto_alt: Carro da Guarda Municipal do Rio de Janeiro, com a luz vermelha do teto acesa, passa em frente a portas de aço fechadas
@@ -19,20 +19,34 @@ aprovado_por:
 
 São dois projetos do prefeito sobre a Guarda Civil Municipal de Cubatão (GCM). A Câmara aprovou os dois em 8 de dezembro, segundo notícia da própria Câmara.
 
-O primeiro dá uma folga por mês ao guarda que trabalha na escala de 12 horas de serviço por 36 horas de descanso.
+O primeiro dá uma folga por mês ao guarda que trabalha na escala de 12 horas de serviço por 36 horas de descanso. O prefeito sancionou: virou a **Lei Complementar 159**, publicada no Diário Oficial em 16 de dezembro de 2026.
 
-O segundo escreve na lei o valor da diária paga ao guarda que faz um plantão extra de 8 horas: R$ 291,99.
+O segundo escreve na lei o valor da diária paga ao guarda que faz um plantão extra de 8 horas: R$ 291,99. Esse ainda espera a sanção do prefeito.
 
 ## O que muda na prática: a folga
 
+A folga vale a partir de **1º de janeiro de 2027**. A lei diz que ela produz efeitos a partir do primeiro dia do mês seguinte ao da publicação.
+
 - Cada guarda na escala 12 por 36 que está trabalhando ganha 1 folga por mês.
-- A folga tem que ser tirada no mesmo mês. Ela não pode ser passada para outro mês nem trocada por dinheiro.
+- A folga deve ser tirada, de preferência, no mesmo mês.
 - A chefia marca a folga na escala do mês e avisa o guarda com pelo menos 3 dias úteis de antecedência.
 - Se o serviço precisar, a Prefeitura pode mudar a data, avisando com 48 horas de antecedência. A nova data tem que ser em até 30 dias.
-- Quem faltar ao serviço mais de 1 vez no mês perde a folga daquele mês.
+- Quem faltar ao serviço sem justificativa mais de 1 vez no mês perde a folga daquele mês.
 - Se o guarda pedir e a chefia aceitar, a folga pode ser emendada com as férias.
+- Se a chefia não deixar o guarda tirar a folga por "imperiosa necessidade do serviço", e explicar o motivo por escrito, a folga pode ser guardada por até 12 meses. Passado esse prazo, o guarda tem que tirar a folga.
+- Enquanto estiver no cargo, o guarda não pode pedir para trocar a folga por dinheiro.
 - A folga não entra no salário nem na aposentadoria.
 - Todo mês, até o terceiro dia útil, a Secretaria de Segurança Pública e Cidadania manda ao setor de pessoal a lista de quem tem direito.
+
+## A lei saiu diferente do projeto
+
+O texto publicado no Diário Oficial não é igual ao que o prefeito mandou em outubro. Os pontos que mudaram:
+
+- **Juntar folgas:** o projeto proibia juntar folgas ou passar para outro mês, mas em outro artigo deixava juntar por até 12 meses. A lei tirou essa proibição. Agora a folga é tirada "preferencialmente" no mês, e pode ser guardada só no caso explicado acima.
+- **Faltas:** o projeto tirava a folga de quem faltasse mais de 1 vez no mês. A lei fala só de falta sem justificativa.
+- **Quando começa:** o projeto valia desde a publicação. A lei vale a partir do mês seguinte.
+
+O resumo oficial da sessão de 8 de dezembro ainda não saiu. Por isso, ainda não dá para mostrar se essas mudanças vieram de emendas dos vereadores.
 
 ## O que muda na prática: a diária do plantão extra
 
@@ -47,6 +61,8 @@ Segundo a Prefeitura, esse é o mesmo valor de hoje: 0,95 vezes a UFESP de 2026 
 A diferença é para frente: o valor deixa de seguir a UFESP e só pode mudar com uma nova lei aprovada pela Câmara.
 
 O projeto também diz que a diária só é paga quando o guarda cumpre de fato a jornada extra autorizada.
+
+Este texto descreve o projeto da diária como o prefeito enviou. Se houve emenda, ela não aparece nos documentos que o Voto a voto tem até agora.
 
 ## De onde sai o dinheiro
 
@@ -64,18 +80,14 @@ O prefeito pediu que os dois projetos fossem votados com urgência.
 
 ## O que ainda não foi definido
 
-- O texto da folga tem duas regras que parecem não combinar. Um trecho proíbe juntar folgas. Outro trecho (artigo 4º) deixa juntar por até 12 meses a folga que não foi tirada por necessidade do serviço. Como isso vai funcionar na escala, o projeto não detalha.
-- O projeto da folga não diz quantos guardas trabalham na escala 12 por 36 nem como os plantões ficarão cobertos nos dias de folga.
-- O limite de diárias por mês continua o que já está na Lei 4.403/2025. O projeto não muda esse limite.
-- O resumo oficial da sessão de 8 de dezembro ainda não saiu. Por isso, este texto descreve os projetos como o prefeito enviou. Se houve emenda, ela não aparece nos documentos que o Voto a voto tem até agora.
+- A lei da folga não diz quantos guardas trabalham na escala 12 por 36 nem como os plantões ficarão cobertos nos dias de folga.
+- O limite de diárias por mês continua o que já está na Lei 4.403/2025. O projeto da diária não muda esse limite.
 
 ## O que acontece agora
 
-Segundo a notícia da Câmara, os dois projetos foram aprovados em 1ª e 2ª discussão no dia 8 de dezembro e seguem para o prefeito.
+A folga já é lei e começa a valer em 1º de janeiro de 2027.
 
-A pauta oficial mostra que a 2ª discussão foi na 35ª Sessão Extraordinária, no mesmo dia 8.
-
-O prefeito pode sancionar (transformar em lei) ou vetar. As duas leis valem a partir do dia em que forem publicadas.
+O projeto da diária foi aprovado em 1ª e 2ª discussão no dia 8 de dezembro, segundo a notícia da Câmara. A pauta oficial mostra que a 2ª discussão foi na 35ª Sessão Extraordinária, no mesmo dia. Agora o prefeito pode sancionar (transformar em lei) ou vetar. Se virar lei, vale a partir do dia em que for publicada.
 
 ## Palavras difíceis explicadas
 
@@ -88,6 +100,7 @@ O prefeito pode sancionar (transformar em lei) ou vetar. As duas leis valem a pa
 
 ## Documentos
 
+- [Lei Complementar 159, de 16 de dezembro de 2026 (folga compensatória), no Diário Oficial de Cubatão (edição 2154)](https://diariooficial.cubatao.sp.gov.br/imprimir.php?acao=materia&id=26731)
 - [Projeto de Lei Complementar 91/2026 (folga compensatória), com a mensagem do prefeito](https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-91.2026)
 - [Projeto de Lei 98/2026 (diária DEJET), com a mensagem do prefeito](https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-98.2026)
 - [Notícia da Câmara sobre a sessão de 8/12/2026](https://www.cubatao.sp.leg.br/legislativo-aprova-projeto-que-institui-diretrizes-para-protecao-a-acolhedores-de-animais)
