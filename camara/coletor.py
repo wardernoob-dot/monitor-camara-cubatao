@@ -42,6 +42,7 @@ class Coletor:
         if hasattr(self.http, "hooks") and isinstance(self.http.hooks, dict):
             self.http.hooks.setdefault("response", []).append(_bloquear_redirect_externo)
         self._ultimo = 0.0
+        self.captcha = False
         self.secoes_vazias: list[str] = []  # secao que listou 0 documentos: o site mudou ou esta fora do ar
         self.indice_path = self.dados / "indice.json"
         self.indice: dict = json.loads(self.indice_path.read_text("utf-8")) if self.indice_path.exists() else {}
@@ -51,6 +52,8 @@ class Coletor:
 
     # ---------- rede ----------
     def _get(self, url: str):
+        if self.captcha:
+            return None
         if not LS.host_permitido(url):
             raise ValueError(f"URL fora do site da Camara: {LS.sem_token(url)!r}")
         espera = INTERVALO_S - (time.monotonic() - self._ultimo)
@@ -62,6 +65,10 @@ class Coletor:
                 self._ultimo = time.monotonic()
                 if getattr(r, "url", None) and not LS.host_permitido(r.url):
                     raise ValueError("Redirecionamento para fora do site da Camara")
+                if LS.eh_captcha(getattr(r, "url", None)):
+                    self.captcha = True
+                    print("  ! a Camara respondeu com captcha; a coleta no site dela para por aqui nesta rodada")
+                    return None
                 if r.status_code == 200:
                     return r
                 if r.status_code in (404, 410):
@@ -126,15 +133,19 @@ class Coletor:
             return None
         if "pdf" not in r.headers.get("content-type", "") and not r.content[:5] == b"%PDF-":
             return None
-        sha = hashlib.sha256(r.content).hexdigest()
-        texto, n_pag = self.extrair_texto(r.content)
+        return self.registrar(doc, r.content)
+
+    def registrar(self, doc: dict, conteudo: bytes) -> dict:
+        """Guarda o texto do PDF e devolve os metadados pro indice (usado tambem pelo importar.py)."""
+        sha = hashlib.sha256(conteudo).hexdigest()
+        texto, n_pag = self.extrair_texto(conteudo)
         (self.dados / "texto" / f"{sha}.txt").write_text(texto, "utf-8")
         if self.guardar_pdf:
-            (self.dados / "pdf" / f"{sha}.pdf").write_bytes(r.content)
+            (self.dados / "pdf" / f"{sha}.pdf").write_bytes(conteudo)
         meta = {
             **doc,
             "sha256": sha,
-            "bytes": len(r.content),
+            "bytes": len(conteudo),
             "paginas": n_pag,
             "precisa_ocr": len(texto.strip()) < 80 * max(n_pag, 1),
             "baixado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -146,6 +157,9 @@ class Coletor:
         for secao in secoes:
             print(f"> varrendo {secao}...")
             docs = self.varrer(secao)
+            if self.captcha:
+                self.secoes_vazias = ["captcha"]
+                break
             for d in docs:
                 if d["url"] in self.indice and not refazer:
                     continue

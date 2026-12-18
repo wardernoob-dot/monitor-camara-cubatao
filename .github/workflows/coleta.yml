@@ -38,6 +38,17 @@ jobs:
       - name: Testes
         run: python -m pytest -q
 
+      # PDFs que o dono do projeto baixou no PC (pc/documentos.ps1 manda pro branch 'entrada')
+      - name: Importar PDFs do PC
+        id: entrada
+        continue-on-error: true  # um PDF ruim nao pode parar a coleta
+        run: |
+          git fetch -q --depth=1 origin +refs/heads/entrada:refs/remotes/origin/entrada 2>/dev/null || { echo "sem PDF do PC"; exit 0; }
+          mkdir -p "$RUNNER_TEMP/entrada"
+          git archive origin/entrada entrada | tar -x -C "$RUNNER_TEMP"
+          python -m camara importar --pasta "$RUNNER_TEMP/entrada"
+          echo "sha=$(git rev-parse origin/entrada)" >> "$GITHUB_OUTPUT"
+
       - name: Coletar e processar
         id: coletar
         env:
@@ -66,6 +77,16 @@ jobs:
           else
             echo "Nada novo hoje."
           fi
+
+      # so apaga se nada novo chegou no branch enquanto a coleta rodava
+      - name: Limpar o branch de entrada
+        if: steps.entrada.outputs.sha != ''
+        continue-on-error: true
+        env:
+          SHA: ${{ steps.entrada.outputs.sha }}
+        run: |
+          git fetch -q origin main
+          git diff --quiet origin/main -- data/indice.json && git push --force-with-lease="entrada:$SHA" origin :entrada
 
       # O painel de votacao so e lido se o script do PC (pc/) atualizar data/storyboard_specs.json: o YouTube
       # bloqueia o Actions. Se o arquivo ficar parado mais de 10 dias fora do recesso, abre um aviso.

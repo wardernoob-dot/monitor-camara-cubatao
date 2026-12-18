@@ -57,6 +57,12 @@ def host_permitido(url: str | None) -> bool:
     return p.scheme == "https" and p.hostname in HOSTS
 
 
+def eh_captcha(url: str | None) -> bool:
+    """A Camara desvia o servidor do GitHub pra /captcha (visto desde 15/12/2026). Quem le isso para, nao insiste."""
+    p = urlparse(str(url or ""))
+    return p.hostname == HOST and p.path.rstrip("/") == "/captcha"
+
+
 def eh_documento(url: str | None) -> bool:
     p = urlparse(url or "")
     return p.hostname == HOST and bool(_RE_DOC.match(p.path))

@@ -165,11 +165,14 @@ class Vigia:
         fila = sorted((u for u in self.indice if LS.eh_documento(u)), key=lambda u: (self.vigia.get(u) or {}).get("conferido_em", ""))
         for url in fila[:limite]:
             meta = self.indice[url]
-            reg = self.vigia.setdefault(url, {"historico": []})
+            reg = self.vigia.get(url) or {"historico": []}
             try:
                 r = self.camara.get(url, timeout=60)
                 if r.status_code == 200 and (url_pdf := LS.link_pdf(r.text)):
                     r = self.camara.get(url_pdf, timeout=60, stream=True)
+                if LS.eh_captcha(getattr(r, "url", url)):
+                    self.avisos.append("a Camara respondeu com captcha; vigia pulada nesta rodada")
+                    break
                 if not LS.host_permitido(getattr(r, "url", url)):
                     raise ValueError("redirecionou para fora do site da Camara")
                 if r.status_code in (404, 410):
@@ -190,6 +193,7 @@ class Vigia:
             except Exception as e:  # noqa: BLE001
                 self.avisos.append(f"vigia falhou em {url}: {LS.sem_token(e)}")
                 estado, sha = "erro", None
+            self.vigia[url] = reg
             reg["conferido_em"] = _agora()
             anterior = reg.get("estado")
             reg["estado"] = estado

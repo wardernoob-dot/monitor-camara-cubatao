@@ -177,6 +177,8 @@ def coletar(dados: Path, http=None, apel: dict | None = None) -> dict:
     try:
         r = http.get(LISTA, headers=UA, timeout=60)
         r.raise_for_status()
+        if LS.eh_captcha(getattr(r, "url", None)):
+            raise ValueError("a Camara respondeu com captcha")
         if "/noticia/" not in r.text:
             raise ValueError("pagina sem nenhuma noticia")
         itens = LS.listar_noticias(r.text)
