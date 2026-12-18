@@ -7,6 +7,8 @@ sem passar por aqui:
     ou por 1 digito de diferenca                        -> "corrigido_pauta" (guarda o lido)
   - requerimento/mocao (nao constam da pauta)          -> "a_confirmar_resumo"
   - nada casa                                          -> "nao_confirmado"
+Sem a pauta do dia (o site da Camara barra o robo desde 15/12/2026), vale a regra mais dura de validar_sem_pauta():
+  - numero lido existe E o autor lido e o autor dele   -> "confirmado_autor"
 """
 from __future__ import annotations
 
@@ -168,6 +170,50 @@ def validar(materia: dict, cands: list[dict], apel: dict[str, str]) -> dict:
     return {"status": "nao_confirmado", "tipo": tipo, "numero_lido": num,
             "candidatos": [c["numero"] for c in (por_digito or por_autor)],
             "motivo": f"{tipo} {num} nao esta na pauta e nao ha candidato unico"}
+
+
+ESPECIE_API = {"Projeto de Lei Ordinária": "PL", "Projeto de Lei Complementar": "PLC", "Projeto de Resolução": "PR",
+               "Projeto de Decreto Legislativo": "PDL", "Projeto de Emenda à Lei Orgânica": "PELOM"}
+
+
+def autores_dos_projetos(dados: Path, autorias: dict[tuple[str, str, str], str | None], apel: dict[str, str]) -> dict:
+    """{(tipo, numero, ano): chave do autor}. autorias: projetos que o site ja conhece. A lista oficial dos Dados
+    Abertos da Camara, que o PC manda (data/projetos_camara.json), vale mais que a autoria deduzida do PDF."""
+    out = {}
+    for (tipo, num, ano), autor in autorias.items():
+        k = re.sub(r"^dr ", "", chave(autor or ""))
+        if num and k and "nao identificada" not in k:
+            out[(tipo, str(int(num)), str(ano))] = apel.get(k, k)
+    arq = Path(dados) / "projetos_camara.json"
+    if arq.exists():
+        for p in json.loads(arq.read_text("utf-8-sig")).get("projetos", []):
+            autor = chave(p.get("autor") or "")
+            if (tipo := ESPECIE_API.get(p.get("subtipo"))) and autor and autor != "importado":
+                out[(tipo, str(int(p["numero"])), str(p["ano"]))] = autor
+    return out
+
+
+def validar_sem_pauta(materias: list[dict | None], autores: dict, apel: dict[str, str]) -> list[dict | None]:
+    """Sem pauta, o numero sozinho nao basta: 28 e 38 existem os dois. So confirma quando o autor lido no painel e o
+    autor daquele projeto. Projeto do prefeito exige tambem o mesmo numero em 2 votacoes do dia (ele e autor de
+    muitos). Votacao sem autor na tela herda a confirmacao de outra do mesmo projeto no mesmo dia.
+    Nunca corrige numero: na duvida fica "nao_confirmado"."""
+    def k(m):
+        if not m or not m.get("texto") or m.get("tipo") not in ESPECIE_API.values() or not m.get("numero") or not m.get("ano"):
+            return None
+        return m["tipo"], m["numero"].lstrip("0"), str(m["ano"])
+
+    chaves = [k(m) for m in materias]
+    ok = set()
+    for m, c in zip(materias, chaves):
+        civil = autores.get(c) if c else None
+        if civil and _autor_casa(m.get("autor"), civil, apel):
+            if not ("prefeit" in civil or "cesar" in civil) or chaves.count(c) >= 2:
+                ok.add(c)
+    return [{"status": "confirmado_autor", "tipo": c[0], "numero": c[1], "ano": c[2],
+             "motivo": "sem a pauta do dia; numero e autor lidos no painel batem com o projeto"} if c in ok
+            else validar(m, [], apel) if m and m.get("texto") else None
+            for m, c in zip(materias, chaves)]
 
 
 def validar_sessao(materias: list[dict | None], cands: list[dict], apel: dict[str, str]) -> list[dict | None]:

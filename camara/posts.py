@@ -209,7 +209,7 @@ def veto_do_prefeito(dados: Path, m: dict) -> str | None:
 def identificada(m: dict) -> bool:
     if m.get("resultado_oficial") or m.get("na_pauta"):
         return True
-    return any((x.get("painel") or {}).get("validacao") in ("confirmado_pauta", "corrigido_pauta") for x in m["votacoes"])
+    return any((x.get("painel") or {}).get("validacao") in ("confirmado_pauta", "corrigido_pauta", "confirmado_autor") for x in m["votacoes"])
 
 
 # ------------------------------------------------------------------ slides

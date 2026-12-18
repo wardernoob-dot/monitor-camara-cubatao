@@ -1,10 +1,11 @@
 # monitor-camara-cubatao :: roda no PC, sem IA e sem token de modelo
 # 1) le os Dados Abertos da Camara (feitos pra consulta automatizada) e acha documento que o site ainda nao tem
-# 2) avisa na tela do Windows; clicar no aviso abre a pagina. QUEM BAIXA O PDF E A PESSOA
+# 2) manda pro GitHub o numero e o autor dos projetos novos (o voto do painel sai sem PDF nenhum)
+# 2b) so com -Avisar: mostra aviso na tela quando sai documento. QUEM BAIXA O PDF E A PESSOA
 # 3) manda o PDF baixado pro branch 'entrada' e dispara a coleta no GitHub
 # Se a Camara responder com captcha, para. Nao tenta passar por ele.
 # Roda de hora em hora: so baixa as planilhas de novo quando a Camara atualiza os Dados Abertos.
-param([switch]$Teste)
+param([switch]$Teste, [switch]$Avisar)
 
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
@@ -51,8 +52,31 @@ function Salvar($est) {
     $sai | ConvertTo-Json | Set-Content -Path $Estado -Encoding UTF8
 }
 
+function GitHub() {
+    $sec = Get-Content (Join-Path $Pasta 'token.sec') | ConvertTo-SecureString
+    $token = (New-Object Net.NetworkCredential('', $sec)).Password
+    return @{ Authorization = "Bearer $token"; Accept = 'application/vnd.github+json'; 'X-GitHub-Api-Version' = '2022-11-28'; 'User-Agent' = 'monitor-camara-pc' }
+}
+
+# numero e autor dos projetos novos: com isso o GitHub identifica sozinho a votacao no painel, sem a pauta
+function MandarProjetos($docs) {
+    $lista = @($docs | Where-Object { $_.subtipo -match '^Projeto' -and $_.protocolo -match '^\d+$' -and $_.numero -match '^\d+$' } |
+        Sort-Object link | ForEach-Object { [ordered]@{ subtipo = $_.subtipo; numero = $_.numero; ano = $_.ano; autor = $_.autores; data = $_.data; url = $_.link } })
+    $json = [ordered]@{ fonte = "$Camara/DadosAbertos"; projetos = $lista } | ConvertTo-Json -Depth 4
+    $api = "https://api.github.com/repos/$Repo/contents/data/projetos_camara.json"
+    $gh = GitHub
+    $corpo = @{ message = 'dados: projetos novos pelos Dados Abertos da Camara (PC)'; content = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($json)) }
+    try {
+        $atual = Invoke-RestMethod -Uri $api -Headers $gh
+        if (($atual.content -replace '\s', '') -eq $corpo.content) { return }
+        $corpo.sha = $atual.sha
+    } catch { if ([int]$_.Exception.Response.StatusCode -ne 404) { throw } }
+    Invoke-RestMethod -Method Put -Uri $api -Headers $gh -Body ($corpo | ConvertTo-Json) -ContentType 'application/json; charset=utf-8' | Out-Null
+    Log "  mandei a lista de projetos novos: $($lista.Count)"
+}
+
 # aviso do Windows que fica na tela ate a pessoa fechar; clicar abre a pagina do documento
-function Avisar($titulo, $linha, $url) {
+function Aviso($titulo, $linha, $url) {
     [void][Windows.UI.Notifications.ToastNotificationManager, Windows.UI.Notifications, ContentType = WindowsRuntime]
     [void][Windows.Data.Xml.Dom.XmlDocument, Windows.Data.Xml.Dom.XmlDocument, ContentType = WindowsRuntime]
     $e = { param($s) [Security.SecurityElement]::Escape([string]$s) }
@@ -83,7 +107,10 @@ try {
     $mudou = $Teste -or -not (Test-Path $Versao) -or (Get-Content $Versao -Raw).Trim() -ne "$ano $atual"
     $docs = Planilha "documentos-$ano.csv" @('titulo', 'tipo', 'subtipo', 'numero', 'ano', 'data', 'situacao', 'autores', 'ids', 'protocolo', 'link') $mudou
     $sess = Planilha "sessoes-$ano.csv" @('titulo', 'data', 'tipo', 'ano', 'link') $mudou
-    if ($mudou -and -not $Teste) { Set-Content -Path $Versao -Value "$ano $atual" }
+    if ($mudou -and -not $Teste) {
+        MandarProjetos $docs
+        Set-Content -Path $Versao -Value "$ano $atual"
+    }
     $indice = (Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/$Repo/main/data/indice.json").Content
 
     $pend = @()
@@ -106,7 +133,7 @@ try {
     if ($mudou) { Log "dados abertos de ${atual}: $($docs.Count) documentos; $($pend.Count) que o site ainda nao tem" }
     if ($mudou) { foreach ($p in $pend) { Log "  - $($p.titulo) [$($p.arquivo).pdf] $(if (Baixado $p) { 'ja baixado' })" } }
     if ($Teste) {
-        if ($pend.Count -gt 0) { Avisar "TESTE: $($pend[0].titulo)" 'E assim que o aviso aparece.' $pend[0].ficha.url }
+        if ($pend.Count -gt 0) { Aviso "TESTE: $($pend[0].titulo)" 'E assim que o aviso aparece.' $pend[0].ficha.url }
         Log 'teste: mostrou um aviso; nada foi enviado'
         exit 0
     }
@@ -116,9 +143,9 @@ try {
     $est = @{}
     if (Test-Path $Estado) { (Get-Content $Estado -Raw | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $est[$_.Name] = [datetime]$_.Value } }
     $pend = @($pend | Where-Object { -not $est.ContainsKey("enviado-$($_.id)") -or $est["enviado-$($_.id)"] -lt (Get-Date).AddDays(-2) })
-    $abrir = @($pend | Where-Object { -not (Baixado $_) -and (-not $est.ContainsKey("avisado-$($_.id)") -or $est["avisado-$($_.id)"] -lt (Get-Date).AddDays(-1)) } | Select-Object -First $MaxAvisos)
+    $abrir = @($pend | Where-Object { $Avisar -and -not (Baixado $_) -and (-not $est.ContainsKey("avisado-$($_.id)") -or $est["avisado-$($_.id)"] -lt (Get-Date).AddDays(-1)) } | Select-Object -First $MaxAvisos)
     foreach ($p in $abrir) {
-        Avisar "Camara: $($p.titulo)" "Clique, aperte 'Texto Principal' e salve em Downloads sem mudar o nome." $p.ficha.url
+        Aviso "Camara: $($p.titulo)" "Clique, aperte 'Texto Principal' e salve em Downloads sem mudar o nome." $p.ficha.url
         $est["avisado-$($p.id)"] = Get-Date
         Log "  avisado: $($p.titulo)"
     }
@@ -128,10 +155,7 @@ try {
 
     $prontos = @($pend | Where-Object { Baixado $_ })
     if ($prontos.Count -gt 0) {
-        $sec = Get-Content (Join-Path $Pasta 'token.sec') | ConvertTo-SecureString
-        $token = (New-Object Net.NetworkCredential('', $sec)).Password
-        $gh = @{ Authorization = "Bearer $token"; Accept = 'application/vnd.github+json'; 'X-GitHub-Api-Version' = '2022-11-28'; 'User-Agent' = 'monitor-camara-pc' }
-        $token = $null
+        $gh = GitHub
         $api = "https://api.github.com/repos/$Repo"
         try { Invoke-RestMethod -Uri "$api/git/ref/heads/entrada" -Headers $gh | Out-Null }
         catch {

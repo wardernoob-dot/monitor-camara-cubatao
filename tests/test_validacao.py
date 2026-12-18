@@ -1,3 +1,5 @@
+import json
+
 from pathlib import Path
 
 import numpy as np
@@ -71,3 +73,46 @@ def test_conferir_painel_x_resumo():
         {"acao": "aprovação", "alvo": "Propositura", "vereadores": ["a", "b"]},
         {"acao": "rejeição", "alvo": "Propositura", "vereadores": ["c"]}]}
     assert conferir(painel, resumo_ok) == []
+
+
+# ---------------------------------------------------------------- sem a pauta do dia
+AUTORES = {("PL", "28", "2026"): "mesa da camara", ("PL", "29", "2026"): "washington luiz lessa de souza",
+           ("PL", "39", "2026"): "ivan da silva", ("PL", "38", "2026"): "daniel barbosa de assis silva",
+           ("PL", "86", "2026"): "prefeito municipal", ("PL", "110", "2026"): "cesar da silva nascimento"}
+
+
+def _m(num, autor, tipo="PL"):
+    return {"texto": "x", "tipo": tipo, "numero": num, "ano": "2026", "autor": autor}
+
+
+def _st(mats):
+    return [r and r["status"] for r in V.validar_sem_pauta(mats, AUTORES, dict(V.APELIDOS_EXTRA, xuxa="daniel barbosa de assis silva"))]
+
+
+def test_sem_pauta_confirma_so_com_autor():
+    assert _st([_m("38", None), _m("38", "Vereador Xuxa")]) == ["confirmado_autor"] * 2  # parecer herda do projeto
+    assert _st([_m("38", None)]) == ["nao_confirmado"]
+    assert _st([None, _m("999", "Vereador Xuxa")]) == [None, "nao_confirmado"]
+    assert _st([{**_m("38", "Vereador Xuxa"), "ano": None}]) == ["nao_confirmado"]
+
+
+def test_sem_pauta_barra_os_erros_reais_de_leitura():
+    # 22/09: PL 39 do Ivan lido como 29; 27/10: PL 38 do Xuxa lido como 28
+    assert _st([_m("29", None), _m("29", "Vereador Ivan Hildebrando")]) == ["nao_confirmado"] * 2
+    assert _st([_m("28", None), _m("30", "Vereador Xuxa")]) == ["nao_confirmado"] * 2
+
+
+def test_sem_pauta_projeto_do_prefeito_precisa_repetir():
+    assert _st([_m("86", "Prefeito Municipal")]) == ["nao_confirmado"]
+    assert _st([_m("86", "Prefeito Municipal"), _m("86", "Prefeito Municipal")]) == ["confirmado_autor"] * 2
+    assert _st([_m("110", "Prefeito Municipal"), _m("110", None)]) == ["confirmado_autor"] * 2
+
+
+def test_autores_lista_oficial_vale_mais(tmp_path):
+    (tmp_path / "projetos_camara.json").write_text(json.dumps({"projetos": [
+        {"subtipo": "Projeto de Lei Ordinária", "numero": "110", "ano": "2026", "autor": "César da Silva Nascimento"},
+        {"subtipo": "Projeto de Lei Ordinária", "numero": "50", "ano": "2026", "autor": "Importado"},
+        {"subtipo": "Indicação", "numero": "1", "ano": "2026", "autor": "X"}]}), "utf-8-sig")
+    a = V.autores_dos_projetos(tmp_path, {("PL", "110", "2026"): "Mesa da Câmara", ("PL", "34", "2026"): "Cléber do Cavaco",
+                                          ("PL", "35", "2026"): "Autoria não identificada"}, {"cleber do cavaco": "joemerson alves de souza"})
+    assert a == {("PL", "110", "2026"): "cesar da silva nascimento", ("PL", "34", "2026"): "joemerson alves de souza"}

@@ -180,12 +180,22 @@ def identificar_pendentes(dados: Path) -> dict:
     return rel
 
 
+def _autores(dados: Path, apel: dict[str, str]) -> dict:
+    from .site import Base
+
+    b = Base(dados)
+    b.carregar_vereadores()
+    b.carregar_pautas_e_documentos()
+    return V.autores_dos_projetos(dados, {(m["tipo"], m["numero"], m["ano"]): m["autoria"] for m in b.materias.values()}, apel)
+
+
 def validar_todas(dados: Path) -> dict:
     """Confere toda materia lida contra a pauta do dia (refeito a cada execucao: barato e sem API).
     Grava materia['validacao'] e materia['final'] (o que pode ser publicado)."""
     dados = Path(dados)
     apel = V.apelidos(dados)
     cont: dict[str, int] = {}
+    autores = None  # so monta se alguma sessao estiver sem pauta
     for arq in sorted((dados / "painel").glob("*.json")):
         d = json.loads(arq.read_text("utf-8"))
         mats = []
@@ -195,13 +205,19 @@ def validar_todas(dados: Path) -> dict:
                 m.update({k: x for k, x in C.interpretar(m["texto"]).items() if k != "texto"})
             mats.append(m)
         cands = V.candidatos(V.pautas_do_dia(dados, d["sessao"]["data"])) if d["sessao"].get("data") else []
-        for v, r in zip(d["votacoes"], V.validar_sessao(mats, cands, apel)):
+        if cands:
+            conferidas = V.validar_sessao(mats, cands, apel)
+        else:
+            if autores is None:
+                autores = _autores(dados, apel)
+            conferidas = V.validar_sem_pauta(mats, autores, apel)
+        for v, r in zip(d["votacoes"], conferidas):
             if not v.get("materia"):
                 continue
             r = r or {"status": "nao_lido", "motivo": "cabecalho nao transcrito"}
             v["materia"]["validacao"] = r
             m = v["materia"]
-            if r["status"] in ("confirmado_pauta", "corrigido_pauta"):
+            if r["status"] in ("confirmado_pauta", "corrigido_pauta", "confirmado_autor"):
                 m["final"] = {"tipo": r["tipo"], "numero": r["numero"], "ano": r.get("ano") or m.get("ano"),
                               "emenda": m["tipo"] == "EMENDA", "parecer": m.get("parecer"), "turno": m.get("turno")}
             else:
