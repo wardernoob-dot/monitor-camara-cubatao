@@ -23,6 +23,25 @@ def test_ficha():
             ficha(ruim)
 
 
+def test_ficha_de_projeto_usa_ementa_e_autor_oficiais():
+    p = {"url": DOC + "projeto-de-lei-ordinaria-no-107-2026-1000118", "subtipo": "Projeto de Lei Ordinária", "numero": "107",
+         "ano": "2026", "autor": "César da Silva Nascimento", "ementa": " REVOGA A LEI\n Nº 3.477 "}
+    assert ficha(p) == {"url": p["url"], "titulo": "REVOGA A LEI Nº 3.477", "secao": "projetos", "autor": "César da Silva Nascimento"}
+    sem = ficha({**p, "autor": "Importado", "ementa": ""})
+    assert sem["titulo"] == "Projeto de Lei Ordinária Nº 107/2026" and "autor" not in sem
+
+
+def test_autoria_oficial_vale_mais_que_a_do_pdf(tmp_path):
+    from camara.site import Base
+    (tmp_path / "texto").mkdir()
+    url = DOC + "projeto-de-lei-ordinaria-no-107-2026-1000118"
+    (tmp_path / "indice.json").write_text(json.dumps({url: {"url": url, "titulo": "REVOGA A LEI", "secao": "projetos",
+                                                            "sha256": "ab" * 32, "autor": "César da Silva Nascimento"}}), "utf-8")
+    b = Base(tmp_path)
+    b.carregar_pautas_e_documentos()
+    assert b.materias["pl-107-2026"]["autoria"] == "Prefeito Municipal"
+
+
 def test_importa_e_recusa(tmp_path):
     ent, dados = tmp_path / "entrada", tmp_path / "data"
     ent.mkdir()

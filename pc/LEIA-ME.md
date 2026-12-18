@@ -23,8 +23,8 @@ Desde 15/12/2026 o site da Câmara pede captcha pro GitHub. Este script **não p
 [Dados Abertos da Câmara](https://www.cubatao.sp.leg.br/DadosAbertos), que são oferecidos para consulta automatizada, e
 deixa o download do PDF com você. Não usa IA nem gasta token.
 
-Dois jeitos de baixar: uma tarefa semanal do Claude (modelo barato) clica no Chrome da pessoa, com a opção
-"Baixar PDFs" ligada em `chrome://settings/content/pdfDocuments`; ou a própria pessoa baixa, instalando com `-Avisar`.
+Dois jeitos de baixar: uma tarefa semanal do Claude (modelo barato) mostra a lista, **a pessoa autoriza**, e ele roda
+`.\documentos.ps1 -Baixar <ids>`; ou a própria pessoa baixa, instalando com `-Avisar`. Com captcha, para.
 Pra ver o que falta, com link: `.\documentos.ps1 -Listar`.
 
 1. Com `-Avisar`, sai resumo, pauta, projeto ou veto novo e aparece um aviso na tela do Windows (até 5 por vez). Clicar nele abre a página do documento.

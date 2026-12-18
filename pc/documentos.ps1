@@ -1,11 +1,12 @@
 # monitor-camara-cubatao :: roda no PC, sem IA e sem token de modelo
 # 1) le os Dados Abertos da Camara (feitos pra consulta automatizada) e acha documento que o site ainda nao tem
-# 2) -Listar: so mostra os documentos que faltam, com o link (quem baixa e a pessoa ou o assistente no Chrome dela)
+# 2) -Listar: so mostra os documentos que faltam, com o id e o link
+#    -Baixar id1,id2: baixa SO esses, depois que a pessoa autorizou a lista. A tarefa agendada nunca usa isto.
 #    -Avisar: mostra tambem um aviso na tela do Windows
 # 3) manda o PDF baixado pro branch 'entrada' e dispara a coleta no GitHub
 # Se a Camara responder com captcha, para. Nao tenta passar por ele.
 # Roda de hora em hora: so baixa as planilhas de novo quando a Camara atualiza os Dados Abertos.
-param([switch]$Teste, [switch]$Avisar, [switch]$Listar)
+param([switch]$Teste, [switch]$Avisar, [switch]$Listar, [string]$Baixar)
 if ($Listar) { $Teste = $true }   # -Listar nunca grava nem envia
 
 $ErrorActionPreference = 'Stop'
@@ -65,6 +66,21 @@ function Aviso($titulo, $linha, $url) {
     [Windows.UI.Notifications.ToastNotificationManager]::CreateToastNotifier($app).Show([Windows.UI.Notifications.ToastNotification]::new($xml))
 }
 
+# baixa um documento autorizado pela pessoa. Captcha para tudo; o link do PDF tem token e nao vai pro log
+function BaixarDoc($doc) {
+    $p = Invoke-WebRequest -UseBasicParsing -UserAgent $UA -TimeoutSec 60 -Uri $doc.ficha.url
+    if ($p.BaseResponse.ResponseUri.AbsolutePath -like '/captcha*') { throw 'a Camara pediu captcha; parei por aqui' }
+    $u = [Net.WebUtility]::HtmlDecode([regex]::Match($p.Content, 'https://api\.ad\.sistemalegislativo\.com\.br/api/documento-para-impressao[^"]+').Value)
+    if (-not $u) { Log "  sem PDF na pagina: $($doc.titulo)"; return }
+    $doc.ficha.ementa = [Net.WebUtility]::HtmlDecode([regex]::Match($p.Content, '>Ementa</span>\s*<p>([^<]+)</p>').Groups[1].Value).Trim()
+    $destino = Join-Path $Downloads "$($doc.arquivo).pdf"
+    $tmp = "$destino.parcial"
+    try { Invoke-WebRequest -UseBasicParsing -UserAgent $UA -TimeoutSec 180 -Uri $u -OutFile $tmp }
+    catch { Remove-Item $tmp -ErrorAction SilentlyContinue; Log "  nao baixou: $($doc.titulo)"; return }
+    Move-Item -Force $tmp $destino
+    Log "  baixado: $($doc.titulo)"
+}
+
 # arquivo em Downloads com o nome que o site da Camara da ao PDF: "projeto-de-lei-ordinaria-107-2026.pdf" (ou " (1)")
 function Baixado($doc) {
     $re = '^' + [regex]::Escape($doc.arquivo) + '( ?\(\d+\))?\.pdf$'
@@ -103,12 +119,12 @@ try {
             $data = $s.data.Substring(0, 10)
         }
         $pend += [pscustomobject]@{ id = $id; titulo = $d.titulo; arquivo = "$slug-$num-$aa"
-            ficha = @{ url = $d.link; subtipo = $d.subtipo; numero = $num; ano = $aa; data_sessao = $data } }
+            ficha = @{ url = $d.link; subtipo = $d.subtipo; numero = $num; ano = $aa; data_sessao = $data; autor = $d.autores; ementa = '' } }
     }
     if ($mudou) { Log "dados abertos de ${atual}: $($docs.Count) documentos; $($pend.Count) que o site ainda nao tem" }
     if ($mudou) { foreach ($p in $pend) { Log "  - $($p.titulo) [$($p.arquivo).pdf] $(if (Baixado $p) { 'ja baixado' })" } }
     if ($Listar) {
-        foreach ($p in $pend) { if (-not (Baixado $p)) { "FALTA $($p.arquivo).pdf $($p.ficha.url)" } }
+        foreach ($p in $pend) { if (-not (Baixado $p)) { "FALTA $($p.id) | $($p.titulo) | $($p.ficha.url)" } }
         "FIM: $(@($pend | Where-Object { -not (Baixado $_) }).Count) para baixar"
         exit 0
     }
@@ -118,6 +134,10 @@ try {
         exit 0
     }
     if ($pend.Count -eq 0) { exit 0 }
+    if ($Baixar) {
+        $ids = @($Baixar -split '[,\s]+' | Where-Object { $_ -match '^\d{1,12}$' })
+        foreach ($p in @($pend | Where-Object { $ids -contains $_.id -and -not (Baixado $_) } | Select-Object -First 10)) { BaixarDoc $p; Start-Sleep -Seconds 3 }
+    }
 
     # o que ja foi avisado ou enviado (nao repete o aviso antes de 1 dia nem o envio antes de 2)
     $est = @{}

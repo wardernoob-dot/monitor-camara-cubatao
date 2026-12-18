@@ -2,7 +2,7 @@
 
 O site da Camara pede captcha pro GitHub Actions. O script do PC (pc/documentos.ps1) consulta os Dados Abertos da
 Camara, abre a pagina do documento novo e, quando a pessoa baixa o PDF, manda pro branch 'entrada':
-    entrada/<id>.pdf e entrada/<id>.json  {"url", "subtipo", "numero", "ano", "data_sessao"}
+    entrada/<id>.pdf e entrada/<id>.json  {"url", "subtipo", "numero", "ano", "data_sessao", "autor", "ementa"}
 O coleta.yml roda este passo antes da coleta e apaga o branch depois de gravar. Arquivo fora do padrao e recusado.
 """
 from __future__ import annotations
@@ -32,7 +32,12 @@ def ficha(meta: dict) -> dict:
     if s.startswith("pauta"):
         return {"url": url, "titulo": f"PAUTA DA {num}ª SESSÃO {tipo}", "secao": "pauta"}
     if s.startswith(("projeto", "veto")):
-        return {"url": url, "titulo": f"{sub} Nº {num}/{ano}", "secao": "projetos"}
+        ementa = re.sub(r"\s+", " ", str(meta.get("ementa") or "")).strip()[:1500]
+        autor = re.sub(r"\s+", " ", str(meta.get("autor") or "")).strip()[:200]
+        doc = {"url": url, "titulo": ementa if ementa and s.startswith("projeto") else f"{sub} Nº {num}/{ano}", "secao": "projetos"}
+        if autor and autor.lower() != "importado":
+            doc["autor"] = autor  # autoria oficial: vale mais que a deduzida da assinatura do PDF
+        return doc
     raise ValueError(f"tipo de documento nao usado: {sub!r}")
 
 
