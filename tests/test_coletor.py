@@ -1,4 +1,4 @@
-"""Teste ponta a ponta do coletor com um 'site falso' que imita a estrutura Plone da Camara."""
+"""Teste ponta a ponta do coletor com um 'site falso' que devolve paginas reais do site novo da Camara."""
 import io
 import json
 from pathlib import Path
@@ -6,6 +6,7 @@ from pathlib import Path
 import pytest
 
 from camara import coletor as C
+from camara import legisoft as LS
 from camara.processar import processar
 
 FX = Path(__file__).parent / "fixtures"
@@ -38,49 +39,43 @@ def _pdf(texto: str) -> bytes:
     return buf.getvalue()
 
 
-def _pagina(links):
-    itens = "".join(f'<dt><a href="{h}">{t}</a></dt><dd><a href="{h}">Leia mais…</a></dd>' for h, t in links)
-    return f'<html><body><div id="portal-nav"><a href="{B}/processo-legislativo/resumo-das-sessoes/2019">2019</a></div>' \
-           f'<div id="content"><dl>{itens}</dl><a href="{B}/x/RSS">RSS</a></div></body></html>'
+def _html(nome: str) -> str:
+    return (FX / "legisoft" / f"{nome}.html").read_text("utf-8")
 
 
 class Resp:
-    def __init__(self, status, ctype, body):
-        self.status_code = status
+    def __init__(self, url, status, ctype, body):
+        self.url, self.status_code = url, status
         self.headers = {"content-type": ctype}
         self.content = body if isinstance(body, bytes) else body.encode()
         self.text = body if isinstance(body, str) else ""
 
 
 class SiteFalso:
+    """Paginas reais do site novo (tests/fixtures/legisoft), com o PDF no outro dominio e token no link."""
     def __init__(self):
         self.headers = {}
         self.chamadas = []
-        R = "/processo-legislativo/resumo-das-sessoes"
-        P = "/processo-legislativo/projetos-de-lei"
-        pdf35 = _pdf((FX / "ord35_2026.txt").read_text("utf-8"))
-        self.rotas = {
-            B + R: _pagina([(f"{B}{R}/2026", "2026"), (f"{B}{R}/2025", "2025"), (f"{B}{R}/2017", "2017")]),
-            B + R + "/2026": _pagina([(f"{B}{R}/2026/sessoes-ordinarias", "Sessões Ordinárias")]),
-            B + R + "/2025": _pagina([]),
-            B + R + "/2026/sessoes-ordinarias": _pagina([
-                (f"{B}{R}/2026/sessoes-ordinarias/resumo-da-35a-sessao-ordinaria-20-10-2026/view",
-                 "RESUMO DA 35ª SESSÃO ORDINÁRIA - 20/10/2026")]),
-            B + R + "/2026/sessoes-ordinarias/resumo-da-35a-sessao-ordinaria-20-10-2026/at_download/file": pdf35,
-            B + P: _pagina([(f"{B}{P}/projetos-de-lei-e-vetos-2026", "Projetos de Lei e Vetos - 2026")]),
-            B + P + "/projetos-de-lei-e-vetos-2026": _pagina([
-                (f"{B}{P}/arquivos/copy3_of_2025/pl-92.2026", "ALTERA A LEI ORCAMENTARIA..."),
-                (f"{B}{P}/arquivos/copy3_of_2025/PL%2002.2026.pdf", "INSTITUI O PLANO MUNICIPAL...")]),
-            B + P + "/arquivos/copy3_of_2025/pl-92.2026": _pdf("PROJETO DE LEI 92/2026\nTexto do projeto"),
-            B + P + "/arquivos/copy3_of_2025/PL%2002.2026.pdf": _pdf("PROJETO DE LEI 02/2026\nOutro texto"),
+        api = f"https://{LS.HOST_PDF}/api/documento-para-impressao-sem-manifesto"
+        doc = B + "/documento"
+        self.rotas = {LS.url_listagem(s): "<html></html>" for ss in LS.SUBTIPOS.values() for s in ss}
+        self.rotas |= {
+            LS.url_listagem("ata-29"): _html("lista_resumo"),
+            LS.url_listagem("pauta-1"): _html("lista_pauta"),
+            LS.url_listagem("projeto-de-lei-ordinaria-19"): _html("lista_pl"),
+            f"{doc}/resumo-da-sessao-ordinaria-no-42-2026-1000170": _html("doc_resumo42"),
+            f"{doc}/projeto-de-lei-ordinaria-no-110-2026-1000286": _html("doc_pl110"),
+            f"{doc}/projeto-de-lei-ordinaria-no-107-2026-1000118": _html("doc_pl98"),  # pagina sem PDF
+            f"{api}/1000170?token=TOKEN": _pdf((FX / "ord42_2026.txt").read_text("utf-8")),
+            f"{api}/1000286?token=TOKEN": _pdf("PROJETO DE LEI 110/2026\nTexto do projeto"),
         }
 
     def get(self, url, timeout=None):
         self.chamadas.append(url)
         body = self.rotas.get(url)
         if body is None:
-            return Resp(404, "text/html", "nao achei")
-        return Resp(200, "application/pdf" if isinstance(body, bytes) else "text/html; charset=utf-8", body)
+            return Resp(url, 404, "text/html", "nao achei")
+        return Resp(url, 200, "application/pdf" if isinstance(body, bytes) else "text/html; charset=utf-8", body)
 
 
 @pytest.fixture
@@ -89,32 +84,36 @@ def site(monkeypatch):
     return SiteFalso()
 
 
-def test_extrair_links_ignora_menu_rss_e_leia_mais():
-    html = _pagina([(f"{B}/processo-legislativo/resumo-das-sessoes/2026", "2026")])
-    links = C.extrair_links(html, B + "/processo-legislativo/resumo-das-sessoes", "/processo-legislativo/resumo-das-sessoes")
-    assert [ln.titulo for ln in links] == ["2026"]
-
-
-def test_coleta_e_processamento_ponta_a_ponta(tmp_path, site):
-    c = C.Coletor(tmp_path, desde=2026, sessao=site)
-    novos = c.coletar(("resumo", "projetos"))
-    titulos = sorted(n["titulo"] for n in novos)
-    assert titulos == ["ALTERA A LEI ORCAMENTARIA...", "INSTITUI O PLANO MUNICIPAL...",
-                       "RESUMO DA 35ª SESSÃO ORDINÁRIA - 20/10/2026"]
-    # nao entra em ano anterior ao --desde nem no menu lateral
-    assert not any("/2017" in u or "/2019" in u or "/2025" in u for u in site.chamadas)
+def test_coleta_e_processamento_ponta_a_ponta(tmp_path, site, capsys):
+    novos = C.Coletor(tmp_path, desde=2026, sessao=site).coletar(("resumo", "projetos"))
+    assert sorted(n["titulo"][:45] for n in novos) == ["AUTORIZA A CESSÃO DE USO DOS IMÓVEIS PÚBLICO ",
+                                                       "RESUMO DA 42ª SESSÃO ORDINÁRIA - 08/12/2026"]
+    # documento importado do site antigo nao e aberto; o indice guarda o endereco fixo, nunca o token
+    assert not any("no-100-2026" in u or "ata-de-reuniao" in u for u in site.chamadas)
+    indice = (tmp_path / "indice.json").read_text("utf-8")
+    assert "token" not in indice and B + "/documento/projeto-de-lei-ordinaria-no-110-2026-1000286" in indice
+    assert "TOKEN" not in capsys.readouterr().out
 
     # segunda rodada: nada novo e nenhum PDF baixado de novo
     site.chamadas.clear()
     assert C.Coletor(tmp_path, desde=2026, sessao=site).coletar(("resumo", "projetos")) == []
-    assert not any(u.endswith("at_download/file") for u in site.chamadas)
+    assert not any(LS.HOST_PDF in u for u in site.chamadas)
 
     rel = processar(tmp_path)
     assert rel["sessoes"] == 1 and rel["avisos"] == []
-    sessao = json.loads((tmp_path / "sessoes" / "2026-10-20_ordin_35.json").read_text("utf-8"))
-    pl75 = next(i for i in sessao["itens"] if i.get("numero") == "75/2026")
-    assert pl75["votacoes"][0]["placar"] == {"favor": 6, "contra": 8}
-    assert sessao["titulo_site"].startswith("RESUMO DA 35ª")
+    sessao = json.loads((tmp_path / "sessoes" / "2026-12-08_ordin_42.json").read_text("utf-8"))
+    plc91 = next(i for i in sessao["itens"] if i.get("numero") == "91/2026")
+    assert plc91["votacoes"][0]["turno"] == "1a_discussao" and plc91["resultado"] == "aprovado"
+
+
+def test_redirecionamento_para_fora_e_bloqueado(tmp_path):
+    for destino in ("https://evil.com/x", "http://169.254.169.254/", "https://www.cubatao.sp.leg.br.evil.com/"):
+        r = Resp(B + "/documentos", 302, "text/html", "")
+        r.headers["location"] = destino
+        with pytest.raises(ValueError):
+            C._bloquear_redirect_externo(r)
+    with pytest.raises(ValueError):
+        C.Coletor(tmp_path, sessao=SiteFalso())._get("https://evil.com/x.pdf")
 
 
 _OCR_RESUMO = """RESUMO DA 1ª SESSÃO ORDINÁRIA, DO 2° ANO
@@ -165,13 +164,13 @@ def test_resumo_escaneado_com_ocr_conferido_entra_marcado(tmp_path):
 def test_secao_sem_documento_vira_aviso(tmp_path, monkeypatch, site):
     from camara.__main__ import avisar_site_da_camara
 
-    site.rotas[B + "/processo-legislativo/resumo-das-sessoes"] = "<html><body><p>site novo</p></body></html>"
+    site.rotas[LS.url_listagem("ata-29")] = "<html><body><p>site mudou de novo</p></body></html>"
     c = C.Coletor(tmp_path, sessao=site)
-    c.coletar(("resumo", "projetos"))
-    assert c.secoes_vazias == ["resumo"]
+    c.coletar(("resumo", "pauta"))
+    assert c.secoes_vazias == ["resumo (ata-29)"]
     saida = tmp_path / "saida.txt"
     monkeypatch.setenv("GITHUB_OUTPUT", str(saida))
     avisar_site_da_camara([])
     assert not saida.exists()
     avisar_site_da_camara(c.secoes_vazias + ["noticias"])
-    assert saida.read_text("utf-8") == "site_da_camara=resumo, noticias\n"
+    assert saida.read_text("utf-8") == "site_da_camara=resumo (ata-29), noticias\n"

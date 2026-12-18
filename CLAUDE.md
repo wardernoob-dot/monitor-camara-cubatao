@@ -30,7 +30,7 @@ Variáveis de ambiente opcionais: `GEMINI_API_KEY` (identificação do cabeçalh
 
 Pipeline único, orquestrado em `camara/__main__.py` (`tudo` chama as etapas nesta ordem):
 
-1. `coletor.py`: baixa PDFs/páginas do site da Câmara → `data/indice.json` (sha256) e `data/texto/<sha256>.txt`.
+1. `coletor.py` (leitura das páginas em `legisoft.py`, site novo da Câmara desde 15/12/2026): baixa os PDFs → `data/indice.json` (sha256) e `data/texto/<sha256>.txt`.
 2. `processar.py` + `parser_resumo.py`: transforma o texto do resumo em `data/sessoes/AAAA-MM-DD_tipo_NN.json` e `data/vereadores.json`.
 3. `videos.py` + `painel.py` + `youtube.py`: lê o painel eletrônico nas miniaturas (storyboard) do YouTube por cor de pixel em posição fixa (sem IA), grava `data/painel/<video_id>.json`. `cabecalho.py` usa Gemini para identificar qual matéria está em votação e `validacao.py` confere com a pauta.
 4. `noticias.py` e `diario.py`: notícias e Diário Oficial.

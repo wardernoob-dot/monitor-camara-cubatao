@@ -87,6 +87,9 @@ def data_curta(iso: str) -> str:
 
 # =============================================================== montagem dos dados
 
+PREFEITO = "cesar da silva nascimento"  # o site da Camara registra o projeto do prefeito com o nome civil
+
+
 class Base:
     def __init__(self, dados: Path):
         self.dados = Path(dados)
@@ -182,6 +185,8 @@ class Base:
                     m["documento"] = meta["url"]
                     if not m["assunto"] and meta.get("titulo") and "MENSAGEM" not in meta["titulo"].upper():
                         m["assunto"] = meta["titulo"]
+                    if meta.get("autor"):  # autoria oficial dos Dados Abertos da Camara (importar.py)
+                        m["autoria_txt"] = "PREFEITO MUNICIPAL" if chave(meta["autor"]) == PREFEITO else meta["autor"]
                     if not m["autoria_txt"] and (RE_ORCAMENTO.search(m["assunto"] or "") or
                                                  re.search(r"(?i)SEJUR", meta["url"])):
                         m["autoria_txt"] = "PREFEITO MUNICIPAL"

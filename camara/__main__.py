@@ -2,6 +2,7 @@
     python -m camara coletar   [--desde 2026] [--secoes resumo,pauta,projetos] [--guardar-pdf]
     python -m camara processar
     python -m camara ocr-resumos   (manual: transcreve resumos escaneados; conferir o .ocr.txt antes de commitar)
+    python -m camara importar --pasta entrada   (PDFs baixados no PC; ver pc/LEIA-ME.md)
     python -m camara vigiar    (copia os PDFs no Wayback e confere se algum sumiu ou mudou no site da Camara)
     python -m camara tudo      [--desde 2026]
 """
@@ -25,10 +26,11 @@ DADOS = Path(__file__).resolve().parent.parent / "data"
 
 def main():
     ap = argparse.ArgumentParser(prog="camara")
-    ap.add_argument("comando", choices=["coletar", "processar", "tudo", "ocr-resumos", "vigiar"])
+    ap.add_argument("comando", choices=["coletar", "processar", "tudo", "ocr-resumos", "vigiar", "importar"])
     ap.add_argument("--desde", type=int, default=2026)
     ap.add_argument("--secoes", default="resumo,pauta,projetos")
     ap.add_argument("--guardar-pdf", action="store_true")
+    ap.add_argument("--pasta", type=Path, default=Path("entrada"))
     ap.add_argument("--dados", type=Path, default=DADOS)
     a = ap.parse_args()
     problemas = []
@@ -41,6 +43,12 @@ def main():
         print("ja existiam:", *r["ja_existiam"], sep="\n  ")
         print("falhas:", *r["falhas"], sep="\n  ")
         print("Confira cada data/texto/<sha>.ocr.txt contra o PDF antes de commitar.")
+        return
+
+    if a.comando == "importar":
+        from .importar import importar
+
+        importar(a.pasta, a.dados)
         return
 
     if a.comando in ("coletar", "tudo"):
@@ -88,7 +96,7 @@ def main():
         from .consolidar import consolidar_tudo
         from .noticias import coletar as coletar_noticias
 
-        if any(e.startswith("RSS") for e in coletar_noticias(a.dados)["erros"]):
+        if any(e.startswith("lista") for e in coletar_noticias(a.dados)["erros"]):
             problemas.append("noticias")
 
         from .diario import coletar as coletar_diario

@@ -1,0 +1,55 @@
+{
+ "materia": {
+  "tipo": "PLC",
+  "numero": "108",
+  "ano": "2026",
+  "autoria": null,
+  "ementa": "Projeto de Lei Complementar Nº 108/2026"
+ },
+ "documento": {
+  "fonte": "texto integral do projeto publicado no site da Camara",
+  "url": "https://www.cubatao.sp.leg.br/documento/projeto-de-lei-complementar-no-108-2026-1000121",
+  "so_ementa": false
+ },
+ "analise": {
+  "resumo": "Este projeto muda a lei de 2004 para que os advogados da Prefeitura atendam também os órgãos públicos municipais que funcionam separados. A ideia é unificar o trabalho jurídico da prefeitura e de suas entidades. A lei vale a partir do dia em que for publicada.",
+  "o_que_muda": [
+   "A Procuradoria-Geral do Municipal passa a dar consultoria e assessoria jurídica para toda a administração direta e indireta.",
+   "O Chefe do Poder Executivo poderá organizar o funcionamento da procuradoria por meio de decreto para assuntos administrativos e operacionais."
+  ],
+  "quem_e_afetado": "A Procuradoria-Geral do Município ganha a obrigação de atender toda a administração indireta. Os órgãos da administração indireta passam a receber consultoria centralizada. Ficam de fora matérias que exigem lei específica, como criação de cargos ou alteração de salários.",
+  "de_onde_sai_o_dinheiro": "O texto não diz de onde sai o dinheiro.",
+  "o_que_falta_definir": [
+   "Como será a organização e o funcionamento detalhado da procuradoria que o decreto do prefeito vai criar.",
+   "Quais serão as regras exatas de transição para o atendimento dos órgãos da administração indireta."
+  ],
+  "palavras_dificeis": [
+   {
+    "termo": "Administração Indireta",
+    "explicacao": "Conjunto de órgãos como autarquias e fundações que ajudam o governo a prestar serviços públicos."
+   },
+   {
+    "termo": "Reserva legal",
+    "explicacao": "Assuntos que só podem virar lei aprovada na Câmara, e não decreto do prefeito."
+   }
+  ],
+  "justificativa_do_autor": "Segundo o autor, a lei atual só permite atender o Poder Executivo e a administração direta, o que deixa de fora as autarquias, fundações, empresas públicas e sociedades de economia mista. O autor alega que essa mudança garante a unificação das procuradorias, evita a fragmentação da defesa do município e traz mais eficiência e economia de recursos.",
+  "natureza": "organizacao_administrativa",
+  "limitacoes": "O documento não traz o impacto financeiro da medida nem o texto do decreto que regulamentará a nova estrutura.",
+  "pontos_de_atencao": [
+   {
+    "ponto": "A lei entra em vigor na data em que for publicada.",
+    "trecho": "Art. 3° Esta Lei Complementar entra em vigor na data de sua publicação."
+   },
+   {
+    "ponto": "O texto não informa o impacto financeiro ou custos para aplicar a mudança.",
+    "trecho": ""
+   }
+  ],
+  "pontos_descartados": []
+ },
+ "modelo": "Gemini (gemini-3.5-flash-lite)",
+ "versao_prompt": "1e7596ac5d",
+ "hash_documento": "0757e51c52ea3adf",
+ "gerado_em": "2026-12-18T04:22:15Z"
+}

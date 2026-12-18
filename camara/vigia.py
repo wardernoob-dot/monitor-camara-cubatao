@@ -10,6 +10,10 @@
    Endereco que passou a entregar uma pagina em vez de PDF vira "nao_e_pdf", sem dizer que o PDF mudou.
    O texto antigo continua em data/texto/<sha>.txt, e o historico do git guarda o resto.
 
+Desde 15/12/2026 a Camara usa o Legisoft (legisoft.py). O endereco antigo cai numa listagem, entao PDF do site antigo
+nao e mais arquivado nem conferido: vale a copia ja guardada e o texto em data/texto. No site novo o PDF tem endereco
+temporario (token), que o Wayback nao consegue guardar: esses so passam pela vigia.
+
 Nada aqui pode derrubar a coleta: erro de rede vira aviso e a rodada segue.
 Educacao com os dois servidores: User-Agent identificado, uma requisicao por vez, intervalo, e um
 teto de documentos por rodada (o robo roda a cada 4 horas, entao o ciclo inteiro fecha em poucos dias).
@@ -24,7 +28,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote, urlparse
 
-from .coletor import BASE, MAX_PDF_BYTES, USER_AGENT, _bloquear_redirect_externo
+from . import legisoft as LS
+from .coletor import MAX_PDF_BYTES, USER_AGENT, _bloquear_redirect_externo
 
 WAYBACK = "https://web.archive.org"
 HOSTS_WAYBACK = {"web.archive.org", "archive.org"}
@@ -132,7 +137,8 @@ class Vigia:
         """Arquiva os documentos que ainda nao tem copia conferida. Devolve as URLs arquivadas nesta rodada."""
         feitos = []
         pendentes = [u for u, m in sorted(self.indice.items(), key=lambda x: x[1].get("baixado_em", ""), reverse=True)
-                     if not (self.arquivo.get(u) or {}).get("confere") or self.arquivo[u].get("sha256") != m.get("sha256")]
+                     if not (LS.endereco_antigo(u) or LS.eh_documento(u))
+                     and (not (self.arquivo.get(u) or {}).get("confere") or self.arquivo[u].get("sha256") != m.get("sha256"))]
         for url in pendentes[:limite]:
             meta = self.indice[url]
             try:
@@ -156,16 +162,19 @@ class Vigia:
     def conferir(self, limite: int = POR_RODADA_VIGIA) -> list[dict]:
         """Rebaixa os documentos checados ha mais tempo e registra quem sumiu ou mudou. Devolve os eventos novos."""
         eventos = []
-        fila = sorted(self.indice, key=lambda u: (self.vigia.get(u) or {}).get("conferido_em", ""))
+        fila = sorted((u for u in self.indice if LS.eh_documento(u)), key=lambda u: (self.vigia.get(u) or {}).get("conferido_em", ""))
         for url in fila[:limite]:
-            if _host(url) != _host(BASE):
-                continue
             meta = self.indice[url]
-            reg = self.vigia.setdefault(url, {"historico": []})
+            reg = self.vigia.get(url) or {"historico": []}
             try:
-                r = self.camara.get(url, timeout=60, stream=True)
-                if _host(getattr(r, "url", url)) != _host(BASE):
-                    raise ValueError(f"redirecionou para fora: {getattr(r, 'url', '')!r}")
+                r = self.camara.get(url, timeout=60)
+                if r.status_code == 200 and (url_pdf := LS.link_pdf(r.text)):
+                    r = self.camara.get(url_pdf, timeout=60, stream=True)
+                if LS.eh_captcha(getattr(r, "url", url)):
+                    self.avisos.append("a Camara respondeu com captcha; vigia pulada nesta rodada")
+                    break
+                if not LS.host_permitido(getattr(r, "url", url)):
+                    raise ValueError("redirecionou para fora do site da Camara")
                 if r.status_code in (404, 410):
                     estado, sha = "sumiu", None
                 elif r.status_code == 200:
@@ -182,8 +191,9 @@ class Vigia:
                 else:
                     estado, sha = f"http_{r.status_code}", None
             except Exception as e:  # noqa: BLE001
-                self.avisos.append(f"vigia falhou em {url}: {e}")
+                self.avisos.append(f"vigia falhou em {url}: {LS.sem_token(e)}")
                 estado, sha = "erro", None
+            self.vigia[url] = reg
             reg["conferido_em"] = _agora()
             anterior = reg.get("estado")
             reg["estado"] = estado

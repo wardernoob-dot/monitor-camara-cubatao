@@ -1,0 +1,70 @@
+{
+ "materia": {
+  "tipo": "PL",
+  "numero": "110",
+  "ano": "2026",
+  "autoria": null,
+  "ementa": "Projeto de Lei Ordinária Nº 110/2026"
+ },
+ "documento": {
+  "fonte": "texto integral do projeto publicado no site da Camara",
+  "url": "https://www.cubatao.sp.leg.br/documento/projeto-de-lei-ordinaria-no-110-2026-1000286",
+  "so_ementa": false
+ },
+ "analise": {
+  "resumo": "O projeto autoriza a Prefeitura a emprestar imóveis públicos para o Estado de São Paulo de graça. O objetivo é instalar a Delegacia de Defesa da Mulher e o 2° Distrito Policial de Cubatão. O prazo do empréstimo é de 30 anos, podendo ser prorrogado. A medida busca melhorar a segurança e o atendimento à população.",
+  "o_que_muda": [
+   "A Prefeitura fica autorizada a ceder imóveis públicos para a Fazenda do Estado de São Paulo.",
+   "A cessão será gratuita, sem cobrar aluguel do Estado.",
+   "O prazo inicial da cessão é de 30 anos, podendo ser prorrogado por iguais períodos.",
+   "O Estado assume toda a responsabilidade por manutenção, reformas, seguros e impostos dos imóveis.",
+   "A Prefeitura mantém a propriedade dos imóveis e o direito de cobrar por danos causados.",
+   "Os imóveis abrigarão a Delegacia de Defesa da Mulher e o 2° Distrito Policial.",
+   "A unidade da Delegacia da Mulher contará com espaço para brinquedoteca."
+  ],
+  "quem_e_afetado": "A população de Cubatão ganha um local adequado para atendimento policial e especializado para mulheres vítimas de violência. O Estado de São Paulo ganha o direito de usar os prédios públicos sem pagar aluguel. A Prefeitura mantém a posse dos bens e fica livre dos custos de manutenção das delegacias.",
+  "de_onde_sai_o_dinheiro": "O texto diz que a cessão é gratuita para o Estado e que o Município não terá ônus financeiro, mas não detalha de onde sairá o dinheiro para eventuais despesas de propriedade.",
+  "o_que_falta_definir": [
+   "Os detalhes do instrumento próprio que formalizará a cessão.",
+   "O teor exato do decreto que o Executivo poderá usar para regulamentar a lei."
+  ],
+  "palavras_dificeis": [
+   {
+    "termo": "cessão",
+    "explicacao": "Ato de emprestar ou ceder o uso de um bem para outra pessoa ou órgão."
+   },
+   {
+    "termo": "ônus",
+    "explicacao": "Despesa, gasto ou obrigação financeira."
+   },
+   {
+    "termo": "erário",
+    "explicacao": "O cofre público, o dinheiro da Prefeitura."
+   }
+  ],
+  "justificativa_do_autor": "Segundo o autor, o projeto visa abrigar a Delegacia de Defesa da Mulher e o 2° Distrito Policial, órgãos essenciais para a segurança pública e atendimento às mulheres vítimas de violência. O autor afirma que a parceria melhora a qualidade dos serviços sem onerar o cofre municipal, garantindo estabilidade por 30 anos para o planejamento policial.",
+  "natureza": "organizacao_administrativa",
+  "limitacoes": "O documento não informa o autor da proposição e não inclui o texto completo do Anexo I com a localização exata de todos os metros quadrados.",
+  "pontos_de_atencao": [
+   {
+    "ponto": "O Estado de São Paulo assume todos os custos com manutenção e impostos.",
+    "trecho": "o Estado de São Paulo, por meio de sua Secretaria de Segurança Pública, assumirá integral responsabilidade pela conservação, manutenção, Prefeitura Municipal de Cubatac) Secretaria de Assuntos Jurídicos"
+   },
+   {
+    "ponto": "O texto não informa penalidades ou multas específicas para descumprimento.",
+    "trecho": ""
+   }
+  ],
+  "pontos_descartados": [
+   {
+    "ponto": "O empréstimo do imóvel é gratuito e tem prazo inicial de 30 anos.",
+    "trecho": "será a titulo gratuito, não implicando qualquer 6nus financeiro para o Município [...] terá um prazo inicial de 30 (trinta) anos",
+    "motivo": "trecho nao encontrado no documento"
+   }
+  ]
+ },
+ "modelo": "Gemini (gemini-3.5-flash-lite)",
+ "versao_prompt": "1e7596ac5d",
+ "hash_documento": "3506d83a797e9d6b",
+ "gerado_em": "2026-12-18T04:22:00Z"
+}

@@ -19,6 +19,7 @@ import time
 from pathlib import Path
 from urllib.parse import urlparse
 
+from . import legisoft as LS
 from .textclean import flat, normalize, strip_accents
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -95,8 +96,7 @@ def transcrever_pdf(dados: Path, url: str, sha: str, http=None, prompt: str = PR
 
     if not RE_SHA256.match(sha or ""):
         raise ValueError(f"sha256 invalido: {sha!r}")
-    p_url = urlparse(url or "")
-    if p_url.scheme not in ("https", "http") or p_url.hostname != "www.cubatao.sp.leg.br":
+    if urlparse(url or "").hostname != LS.HOST:
         raise ValueError(f"URL de PDF fora do dominio da Camara: {url!r}")
     texto_dir = (Path(dados) / "texto").resolve()
     if sufixo not in (".ocr.txt", ".assin.txt"):
@@ -107,13 +107,20 @@ def transcrever_pdf(dados: Path, url: str, sha: str, http=None, prompt: str = PR
     if destino.exists() or not os.environ.get("GEMINI_API_KEY"):
         return destino.exists()
     http = http or requests
-    pdf = http.get(url, timeout=120, headers={"User-Agent": "monitor-camara-cubatao"})
+    cab = {"User-Agent": "monitor-camara-cubatao"}
+    if LS.eh_documento(url):  # site novo: o PDF tem endereco temporario, lido da pagina do documento
+        pagina = http.get(url, timeout=120, headers=cab)
+        pagina.raise_for_status()
+        url = LS.link_pdf(pagina.text)
+        if not url:
+            return False
+    pdf = http.get(url, timeout=120, headers=cab)
     pdf.raise_for_status()
     url_final = getattr(pdf, "url", None)
-    if url_final:
-        p_fin = urlparse(str(url_final))
-        if p_fin.scheme not in ("https", "http") or p_fin.hostname != "www.cubatao.sp.leg.br":
-            raise ValueError(f"Redirecionamento externo bloqueado em transcrever_pdf: {url_final!r}")
+    if url_final and urlparse(str(url_final)).hostname not in LS.HOSTS:
+        raise ValueError(f"Redirecionamento externo bloqueado em transcrever_pdf: {LS.sem_token(url_final)!r}")
+    if pdf.content[:1024].find(b"%PDF") < 0:
+        return False  # endereco antigo hoje entrega uma pagina, nao o PDF
     if len(pdf.content) > MAX_PDF:
         return False
     chave = os.environ["GEMINI_API_KEY"]
@@ -268,7 +275,9 @@ def chave_materia(tipo: str, numero: str, ano: str | None) -> str:
 
 
 def url_projeto(url: str) -> tuple[str, str, str] | None:
-    """URL do PDF de um projeto -> (tipo, numero, ano)."""
+    """Endereco de um projeto (site novo ou antigo) -> (tipo, numero, ano)."""
+    if novo := LS.projeto_da_url(url):
+        return novo
     if mu := RE_URL_PROJ.search(url):
         return mu.group(1).upper(), mu.group(2), mu.group(3)
     if mp := RE_URL_PROJ_PASTA.search(url):

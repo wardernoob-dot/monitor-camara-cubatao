@@ -949,6 +949,11 @@
   "modelo": "gemini-3.5-flash-lite",
   "texto": "Pede à Prefeitura estudos para conseguir uma máquina anfíbia para limpar canais, rios e manguezais."
  },
+ "rq-63-2026": {
+  "hash": "bb68e3e700ab",
+  "modelo": "gemini-3.5-flash-lite",
+  "texto": "Pede à Prefeitura estudos para implantar chamadas de vídeo em socorros do Samu e dos Bombeiros, e para colocar banheiros públicos móveis, inclusive para cadeirantes, nas feiras livres."
+ },
  "rq-7-2026": {
   "hash": "b5dac190640e",
   "modelo": "gemini-3.1-flash-lite",
