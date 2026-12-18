@@ -1,7 +1,7 @@
 ---
 id: guarda-civil-folga-diaria
 status: rascunho
-data: 2026-12-17
+data: 2026-12-18
 chapeu: Guarda Civil
 manchete: Guarda de Cubatão na escala 12 por 36 ganha uma folga por mês a partir de janeiro; a diária fixa de R$ 291,99 ainda depende do prefeito
 linha_fina: A folga virou a Lei Complementar 159, publicada em 16 de dezembro, e vale a partir de 1º de janeiro de 2027. Ela não aumenta o salário. O projeto que fixa o valor da diária do plantão extra foi aprovado pela Câmara e espera a sanção.
@@ -46,7 +46,7 @@ O texto publicado no Diário Oficial não é igual ao que o prefeito mandou em o
 - **Faltas:** o projeto tirava a folga de quem faltasse mais de 1 vez no mês. A lei fala só de falta sem justificativa.
 - **Quando começa:** o projeto valia desde a publicação. A lei vale a partir do mês seguinte.
 
-O Voto a voto ainda não encontrou o resumo oficial da sessão de 8 de dezembro. Por isso, ainda não dá para mostrar se essas mudanças vieram de emendas dos vereadores.
+O resumo oficial da sessão de 8 de dezembro diz que o projeto foi aprovado em 1ª discussão "com emendas". Mas o resumo não mostra o texto das emendas. Por isso, o Voto a voto não consegue dizer se cada uma dessas mudanças veio delas.
 
 ## O que muda na prática: a diária do plantão extra
 
@@ -62,7 +62,7 @@ A diferença é para frente: o valor deixa de seguir a UFESP e só pode mudar co
 
 O projeto também diz que a diária só é paga quando o guarda cumpre de fato a jornada extra autorizada.
 
-Este texto descreve o projeto da diária como o prefeito enviou. Se houve emenda, ela não aparece nos documentos que o Voto a voto tem até agora.
+O projeto da diária também foi aprovado em 1ª discussão "com emendas", segundo o resumo oficial da sessão. O Voto a voto não tem o texto dessas emendas. Por isso, este texto descreve a **versão original** enviada pelo prefeito, e algum ponto pode ter mudado. O valor de R$ 291,99 aparece também na notícia da Câmara sobre a aprovação.
 
 ## De onde sai o dinheiro
 
@@ -87,7 +87,9 @@ O prefeito pediu que os dois projetos fossem votados com urgência.
 
 A folga já é lei e começa a valer em 1º de janeiro de 2027.
 
-O projeto da diária foi aprovado em 1ª e 2ª discussão no dia 8 de dezembro, segundo a notícia da Câmara. A pauta oficial mostra que a 2ª discussão foi na 35ª Sessão Extraordinária, no mesmo dia. Agora o prefeito pode sancionar (transformar em lei) ou vetar. Se virar lei, vale a partir do dia em que for publicada.
+O projeto da diária foi aprovado em 1ª e 2ª discussão no dia 8 de dezembro, segundo a notícia da Câmara. O resumo oficial da 42ª Sessão Ordinária confirma a 1ª discussão. A pauta oficial mostra que a 2ª foi na 35ª Sessão Extraordinária, no mesmo dia. O Voto a voto ainda não encontrou o resumo oficial dessa segunda sessão.
+
+Agora o prefeito pode sancionar (transformar em lei) ou vetar. Se virar lei, vale a partir do dia em que for publicada.
 
 ## Palavras difíceis explicadas
 
@@ -96,6 +98,7 @@ O projeto da diária foi aprovado em 1ª e 2ª discussão no dia 8 de dezembro, 
 - DEJET: Diária Especial por Jornada Extraordinária de Trabalho. É o valor pago por um plantão extra de 8 horas.
 - UFESP: Unidade Fiscal do Estado de São Paulo. Um valor em reais definido pelo governo do Estado e usado como base para calcular taxas e pagamentos.
 - Lei complementar: um tipo de lei que a Lei Orgânica da cidade exige para alguns assuntos.
+- Emenda: mudança no texto do projeto proposta pelos vereadores.
 - Sanção: quando o prefeito assina e o projeto vira lei.
 
 ## Documentos
@@ -103,6 +106,7 @@ O projeto da diária foi aprovado em 1ª e 2ª discussão no dia 8 de dezembro, 
 - [Lei Complementar 159, de 16 de dezembro de 2026 (folga compensatória), no Diário Oficial de Cubatão (edição 2154)](https://diariooficial.cubatao.sp.gov.br/imprimir.php?acao=materia&id=26731)
 - [Projeto de Lei Complementar 91/2026 (folga compensatória), com a mensagem do prefeito](https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-91.2026)
 - [Projeto de Lei 98/2026 (diária DEJET), com a mensagem do prefeito](https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-98.2026)
+- [Resumo oficial da 42ª Sessão Ordinária (08/12/2026), com a 1ª discussão dos dois projetos](https://www.cubatao.sp.leg.br/documento/resumo-da-sessao-ordinaria-no-42-2026-1000170)
 - [Notícia da Câmara sobre a sessão de 8/12/2026](https://www.cubatao.sp.leg.br/legislativo-aprova-projeto-que-institui-diretrizes-para-protecao-a-acolhedores-de-animais)
 - [Pauta da 35ª Sessão Extraordinária (8/12/2026), com a 2ª discussão dos dois projetos](https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/35a-extraordinaria)
 - [Transmissão da 42ª Sessão Ordinária (8/12/2026)](https://www.youtube.com/watch?v=zY-XnUJY-Ks)

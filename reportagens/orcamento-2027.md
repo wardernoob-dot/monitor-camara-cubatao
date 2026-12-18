@@ -1,7 +1,7 @@
 ---
 id: orcamento-2027
 status: rascunho
-data: 2026-12-17
+data: 2026-12-18
 chapeu: Dinheiro da cidade
 manchete: Orçamento de 2027 prevê R$ 2,06 bilhões para Cubatão: R$ 510 milhões para a educação e R$ 280 milhões para a saúde
 linha_fina: É o que diz a proposta que o prefeito mandou à Câmara em setembro. A Câmara aprovou o projeto em 15 de dezembro, com emendas. Falta o prefeito sancionar.
@@ -78,7 +78,7 @@ Os vereadores tinham até 5 de dezembro para apresentar emendas ao orçamento, s
 
 ## O que acontece agora
 
-A Câmara aprovou o projeto em 1ª e 2ª discussão no dia 15 de dezembro, segundo notícia da própria Câmara. O painel da transmissão mostra a 1ª votação na 43ª Sessão Ordinária e a 2ª na 36ª Sessão Extraordinária.
+A Câmara aprovou o projeto em 1ª e 2ª discussão no dia 15 de dezembro, segundo notícia da própria Câmara. As pautas oficiais mostram a 1ª discussão na 43ª Sessão Ordinária e a 2ª na 36ª Sessão Extraordinária, no mesmo dia.
 
 Agora o prefeito pode sancionar (transformar em lei) ou vetar. A lei começa a valer em 1º de janeiro de 2027.
 
@@ -96,4 +96,6 @@ Agora o prefeito pode sancionar (transformar em lei) ou vetar. A lei começa a v
 - [Projeto de Lei 86/2026 (orçamento de 2027), com a mensagem do prefeito e os anexos (PDF, 619 páginas)](https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-86-2026.1)
 - [Notícia da Câmara: secretário de Planejamento apresenta a LOA 2027 em audiência pública (26/11/2026)](https://www.cubatao.sp.leg.br/em-audiencia-publica-secretario-de-planejamento-apresenta-loa-2027)
 - [Notícia da Câmara: aprovada a Lei Orçamentária Anual para 2027 (16/12/2026)](https://www.cubatao.sp.leg.br/noticia/camara-aprova-projeto-da-lei-orcamentaria-anual-para-2027-1000003)
+- [Pauta da 43ª Sessão Ordinária (15/12/2026), com a 1ª discussão e o projeto](https://www.cubatao.sp.leg.br/documento/pauta-ordinaria-no-43-2026-1000173)
+- [Pauta da 36ª Sessão Extraordinária (15/12/2026), com a 2ª discussão](https://www.cubatao.sp.leg.br/documento/pauta-extraordinaria-no-36-2026-1000213)
 - [Transmissão da sessão de 15/12/2026 (43ª Ordinária e 36ª Extraordinária)](https://www.youtube.com/watch?v=JloC8ypVCvU)
