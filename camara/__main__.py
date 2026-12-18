@@ -88,7 +88,7 @@ def main():
         from .consolidar import consolidar_tudo
         from .noticias import coletar as coletar_noticias
 
-        if any(e.startswith("RSS") for e in coletar_noticias(a.dados)["erros"]):
+        if any(e.startswith("lista") for e in coletar_noticias(a.dados)["erros"]):
             problemas.append("noticias")
 
         from .diario import coletar as coletar_diario

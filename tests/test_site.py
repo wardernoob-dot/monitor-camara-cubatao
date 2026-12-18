@@ -5,7 +5,7 @@ import numpy as np
 import pytest
 
 from camara import analise as A
-from camara import coletor as C
+from camara import legisoft as LS
 from camara import noticias as N
 from camara import painel as P
 from camara import site as S
@@ -95,9 +95,8 @@ def test_hardening_url_slug_e_npz(tmp_path):
 
 
 def test_hardening_ssrf_e_citacao_curta():
-    # Substring de dominio falso bloqueada em coletor.extrair_links
-    html = '<div id="content"><a href="https://www.cubatao.sp.leg.br.evil.com/processo-legislativo/resumo-das-sessoes/2026">2026</a></div>'
-    assert C.extrair_links(html, C.BASE + "/processo-legislativo/resumo-das-sessoes", "/processo-legislativo/resumo-das-sessoes") == []
+    # Substring de dominio falso bloqueada no coletor
+    assert not LS.host_permitido("https://www.cubatao.sp.leg.br.evil.com/documentos/tipo:legislativo-2")
     # SSRF bloqueado no storyboard do YouTube
     with pytest.raises(ValueError):
         YT.urls_do_spec("http://169.254.169.254/latest/meta-data|160#90#10#5#5#2000#M$M.jpg#sig")
@@ -121,11 +120,9 @@ def test_hardening_xml_bomb_ssrf_rss_e_path_traversal(tmp_path):
             return R()
 
     with pytest.raises(ValueError, match="DTD/ENTITY"):
-        N.ler_rss(b'<?xml version="1.0"?><!DOCTYPE lolz [<!ENTITY lol "lol">]><rss/>')
-    with pytest.raises(ValueError, match="DTD/ENTITY"):
         YT.listar_videos(http=HttpXmlBomb())
 
-    # SSRF via link externo injetado no RSS de noticias
+    # SSRF via link externo na listagem de noticias
     assert N._url_noticia_segura("https://www.cubatao.sp.leg.br/sessao-ordinaria/") == "https://www.cubatao.sp.leg.br/sessao-ordinaria/"
     with pytest.raises(ValueError):
         N._url_noticia_segura("http://169.254.169.254/latest/meta-data")

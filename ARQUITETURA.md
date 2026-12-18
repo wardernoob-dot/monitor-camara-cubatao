@@ -20,7 +20,7 @@ Documento técnico do [Voto a Voto](README.md): quem faz o quê, workflows, uso 
 
 | Módulo / Etapa | Responsável Técnico | Estado Atual | O que entrega |
 |---|---|---|---|
-| **Coletor Documental** | `camara/coletor.py` (`requests` + `BeautifulSoup` + `pdfplumber`) | Em produção (a cada 4h) | Varre pautas, resumos e projetos no portal Plone da Câmara, calcula `SHA-256` em `data/indice.json` e extrai o texto integral em `data/texto/<sha256>.txt`. |
+| **Coletor Documental** | `camara/coletor.py` (`requests` + `BeautifulSoup` + `pdfplumber`) | Em produção (a cada 4h) | Varre pautas, resumos e projetos no site da Câmara, calcula `SHA-256` em `data/indice.json` e extrai o texto integral em `data/texto/<sha256>.txt`. |
 | **Prova e vigilância** | `camara/vigia.py` (`requests`) | Em produção (a cada 4h) | Guarda cópia de cada PDF no Wayback Machine conferindo o SHA-256 (`data/arquivo.json`) e detecta PDF que sumiu ou mudou no site da Câmara (`data/vigia.json`). |
 | **Agente Residencial de Storyboard** | `pc/pegar_specs.ps1` (PowerShell no Windows) | Em produção (a cada 4h) | Roda em IP residencial para contornar o bloqueio de IPs de nuvem do YouTube, extrai o `spec` de storyboard das sessões novas e grava em `data/storyboard_specs.json`. |
 | **Leitura do Painel Eletrônico** | `camara/youtube.py` + `camara/painel.py` + `camara/videos.py` (`Pillow` + `NumPy`) | Em produção (desde set/2026) | Baixa as folhas de miniaturas do YouTube (`i.ytimg.com`), reconhece o rosto de cada vereador por similaridade de cosseno (`data/rostos_2026.npz`) e lê o voto pela cor RGB da moldura (**100% determinístico, sem IA**). |
@@ -44,10 +44,12 @@ Todo o fluxo é orquestrado pelo comando `python -m camara tudo` (definido em [`
 ### Detalhamento passo a passo do Pipeline (`camara/__main__.py`)
 
 1. **`Coletor.coletar()` (`camara/coletor.py`):**
-   - Usa `requests.Session` (com intervalo mínimo de `1.5s` entre requisições) e `BeautifulSoup` para varrer recursivamente até 3 níveis nas seções `/processo-legislativo/resumo-das-sessoes`, `/pauta-das-sessoes-1` e `/projetos-de-lei`.
-   - Converte links Plone `/view` em `/at_download/file`, baixa o binário PDF (máximo `25 MB`), calcula o `SHA-256` e usa `pdfplumber` para extrair o texto de até `250` páginas por documento.
+   - Usa `requests.Session` (com intervalo mínimo de `1.5s` entre requisições e User-Agent identificado) para ler as listagens `/documentos/tipo:legislativo-2/subtipo:...` do site da Câmara (sistema Legisoft desde 15/12/2026). Toda a leitura das páginas fica em `camara/legisoft.py`. Para na primeira página sem documento novo; o que foi importado do site antigo não tem PDF e já está no índice.
+   - O índice guarda o endereço fixo (`/documento/<slug>-<id>`). O PDF ("Texto Principal") fica em `api.ad.sistemalegislativo.com.br` com um token que vence em horas: o link é relido a cada download e nunca é gravado nem impresso. Baixa até `25 MB`, calcula o `SHA-256` e usa `pdfplumber` para extrair o texto de até `250` páginas por documento.
+   - Ofício de veto não tem pasta própria no site novo: é procurado nas primeiras páginas da listagem geral (`legisoft.eh_veto()`). Ainda não apareceu nenhum para conferir o formato.
+   - O `robots.txt` do site novo pede para robôs não entrarem. O dono do projeto decidiu (18/12/2026) seguir coletando, porque são documentos públicos: só página pública, identificado, devagar e sem contornar bloqueio.
    - Se o documento tiver menos de `80` caracteres por página, marca `"precisa_ocr": true` em `data/indice.json`.
-   - **`vigia.rodar()` (`camara/vigia.py`, logo depois da coleta; também `python -m camara vigiar`):** pede ao Wayback Machine (archive.org, Save Page Now) uma cópia de até 5 PDFs por rodada, baixa a cópia crua (`id_`) e só marca `"confere": true` em `data/arquivo.json` se o SHA-256 dela bater com o de `data/indice.json`. Depois rebaixa até 8 documentos já coletados (os conferidos há mais tempo) e registra em `data/vigia.json` quando um PDF sumiu (404/410) ou mudou (outro PDF, com SHA-256 diferente). Endereço que passou a entregar uma página em vez de PDF vira `nao_e_pdf`, e o mesmo arquivo em vários endereços não conta como troca (`vigia.alertas()`): é o site da Câmara respondendo uma página genérica. Nada disso derruba a rodada: erro de rede vira aviso. Se uma seção da Câmara listar 0 documentos ou o RSS falhar, a rodada segue e o `coleta.yml` abre a issue "site da Camara sem leitura". O site mostra a cópia conferida e um aviso de "PDF trocado/saiu do site" na ficha do projeto.
+   - **`vigia.rodar()` (`camara/vigia.py`, logo depois da coleta; também `python -m camara vigiar`):** guardava no Wayback Machine uma cópia de cada PDF, marcada `"confere": true` em `data/arquivo.json` quando o SHA-256 batia com o de `data/indice.json`. Com o site novo isso parou: o endereço do PDF é temporário e o endereço antigo cai numa listagem. As cópias já feitas continuam valendo. A vigia segue nos documentos do site novo: rebaixa até 8 documentos já coletados (os conferidos há mais tempo) e registra em `data/vigia.json` quando um PDF sumiu (404/410) ou mudou (outro PDF, com SHA-256 diferente). Endereço que passou a entregar uma página em vez de PDF vira `nao_e_pdf`, e o mesmo arquivo em vários endereços não conta como troca (`vigia.alertas()`): é o site da Câmara respondendo uma página genérica. Nada disso derruba a rodada: erro de rede vira aviso. Se uma seção da Câmara listar 0 documentos ou a página de notícias falhar, a rodada segue e o `coleta.yml` abre a issue "site da Camara sem leitura". O site mostra a cópia conferida e um aviso de "PDF trocado/saiu do site" na ficha do projeto.
 2. **`processar()` (`camara/processar.py` + `camara/parser_resumo.py` + `camara/pauta.py`):**
    - Passa o texto bruto por `camara/textclean.py` (que desfaz letras/palavras/linhas duplicadas de "negrito falso" e troca caracteres cirílicos por latinos).
    - Extrai do Resumo Oficial a lista de presença, cada item votado, o tipo de votação (nominal ou simbólica), os votos individuais e o resultado, normalizando cada nome de parlamentar pelo catálogo canônico de `camara/nomes.py`.
@@ -68,7 +70,7 @@ Todo o fluxo é orquestrado pelo comando `python -m camara tudo` (definido em [`
    - Recorta a faixa superior (`miniatura[14:46, 10:310]`) de cada votação, envia uma única tira PNG ampliada para a **API do Gemini** transcrever o texto e extrai tipo, número, ano, turno e parecer por regex.
    - `validacao.py:validar_sessao()` cruza o que foi lido no cabeçalho do vídeo com a **Pauta Oficial** daquele mesmo dia (`data/pautas/`), corrigindo eventuais dígitos borrados na miniatura ou marcando se o item entrou como urgência/extra-pauta.
 5. **`coletar_noticias()` + `coletar_diario()` (`camara/noticias.py` + `camara/diario.py`):**
-   - `noticias.py` lê o feed RSS de notícias da Câmara (`cubatao.sp.leg.br/assuntos/ultimas-noticias/RSS`), baixa o HTML das notícias sobre sessões e extrai menções a projetos e placares (`data/noticias/<slug>.json`).
+   - `noticias.py` lê a primeira página de `/noticias` do site da Câmara, baixa o HTML das notícias sobre sessões e extrai menções a projetos e placares (`data/noticias/<slug>.json`).
    - `diario.py` consulta a API/páginas do Diário Oficial de Cubatão dos últimos 45 dias procurando sanções e promulgações (`LEI Nº X.XXX`) que correspondam aos projetos aprovados (`data/diario.json`).
 6. **`consolidar_tudo()` (`camara/consolidar.py`):**
    - Une em um único arquivo por dia (`data/consolidado/AAAA-MM-DD.json`) os dados das 5 fontes: **Painel do YouTube**, **Resumo Oficial**, **Pauta**, **Notícia** e **Diário Oficial**.
@@ -245,15 +247,15 @@ Os PDFs e páginas publicados pela Câmara possuem peculiaridades reais que os m
 O projeto conta com blindagem em profundidade cobrindo coleta externa, processamento de arquivos binários, execução em CI/CD, agente local Windows e frontend estático:
 
 ### 8.1. Prevenção de SSRF (Direto e via Redirecionamento HTTP `3xx`)
-- Todas as requisições externas em `coletor.py`, `noticias.py`, `analise.py`, `youtube.py` e `sonda_storyboard.py` validam estritamente o esquema (`https`/`http`) e o hostname contra allowlists explícitas (`www.cubatao.sp.leg.br`, `*.youtube.com`, `*.ytimg.com`). `vigia.py` aceita só `www.cubatao.sp.leg.br` e `web.archive.org`/`archive.org`, inclusive no destino final de redirecionamento.
+- Todas as requisições externas em `coletor.py`, `noticias.py`, `analise.py`, `youtube.py` e `sonda_storyboard.py` validam estritamente o esquema (`https`/`http`) e o hostname contra allowlists explícitas (`www.cubatao.sp.leg.br`, `api.ad.sistemalegislativo.com.br`, `*.youtube.com`, `*.ytimg.com`). `vigia.py` aceita só os dois da Câmara e `web.archive.org`/`archive.org`, inclusive no destino final de redirecionamento.
 - Hooks de resposta HTTP (`_bloquear_redirect_externo` e `_bloquear_redirect_yt`) inspecionam **cada salto de redirecionamento (`301`, `302`, `307`, `308`)** antes de segui-lo, impedindo redirecionamento aberto para IPs internos ou serviços de metadados de nuvem (`169.254.169.254`).
-- Links extraídos de feeds RSS (`_url_noticia_segura`) e URLs de folhas de storyboard (`_validar_base_storyboard`) passam por validação de domínio antes de qualquer download.
+- Links de notícias (`_url_noticia_segura`) e URLs de folhas de storyboard (`_validar_base_storyboard`) passam por validação de domínio antes de qualquer download.
 
 ### 8.2. Proteção contra XXE, XML Bomb (*Billion Laughs*) e DoS de Memória/Disco
 - Antes de qualquer parse XML (`ET.fromstring` em `noticias.py`/`youtube.py` ou cast `[xml]` em `pc/pegar_specs.ps1`), o payload bruto é inspecionado e rejeitado imediatamente caso contenha declarações `<!DOCTYPE` ou `<!ENTITY`.
 - Limites rígidos de consumo de recursos em todos os coletores e parsers:
   - `MAX_PDF_BYTES = 25 MB` (verificado via `Content-Length` e tamanho real do buffer) e `MAX_PAGINAS_PDF = 250` páginas por PDF.
-  - `MAX_XML_BYTES = 2 MB` para feeds RSS/Atom e `MAX_HTML_BYTES = 5 MB` para páginas de notícias.
+  - `MAX_XML_BYTES = 2 MB` para o feed Atom do YouTube e `MAX_HTML_BYTES = 5 MB` para páginas de notícias.
   - `MAX_FOLHAS = 400` folhas por storyboard, `MAX_FOLHA_BYTES = 5 MB` por folha JPEG e `MAX_FOLHA_DIM = 4096 px` antes de decodificação de matriz de imagem em `painel.py:miniaturas()` (anti-*Decompression Bomb*).
 
 ### 8.3. Integridade Criptográfica e Deserialização Segura (`rostos_2026.npz`)
@@ -291,7 +293,8 @@ O projeto conta com blindagem em profundidade cobrindo coleta externa, processam
 monitor-camara-cubatao/
 ├── camara/                  # Pacote principal Python (pipeline de coleta, leitura, IA e exportação)
 │   ├── __main__.py          # CLI: `python -m camara [coletar|processar|tudo]`
-│   ├── coletor.py           # Coleta educada de PDFs e páginas Plone da Câmara
+│   ├── coletor.py           # Coleta educada de PDFs da Câmara
+│   ├── legisoft.py          # Leitura das páginas do site da Câmara (listagem, link do PDF, notícia)
 │   ├── vigia.py             # Cópia no Wayback (confere SHA-256) e aviso de PDF que sumiu ou mudou
 │   ├── textclean.py         # Limpeza de "negrito falso", homógrafos cirílicos e normalização
 │   ├── nomes.py             # Catálogo e normalização canônica dos vereadores e suplentes

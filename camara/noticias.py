@@ -1,4 +1,4 @@
-"""Noticias do site da Camara (RSS + pagina da noticia).
+"""Noticias do site da Camara (listagem /noticias + pagina da noticia; leitura da pagina em legisoft.py).
 
 Sai no mesmo dia ou em D+1 e cobre todo item da ordem do dia. Nas votacoes divididas a
 noticia traz os nomes ("Votaram a favor do parecer ... os vereadores A, B e C. Ja D e E
@@ -10,18 +10,14 @@ from __future__ import annotations
 
 import json
 import re
-import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
-from bs4 import BeautifulSoup
-
+from . import legisoft as LS
 from .nomes import chave
 
-RSS = "https://www.cubatao.sp.leg.br/institucional/noticias/ultimas-noticias/RSS"
-NS = {"rss": "http://purl.org/rss/1.0/", "dc": "http://purl.org/dc/elements/1.1/",
-      "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#"}
+LISTA = "https://www.cubatao.sp.leg.br/noticias"
 UA = {"User-Agent": "monitor-camara-cubatao (transparencia; github.com/wardernoob-dot/monitor-camara-cubatao)"}
 
 RE_MAT = re.compile(
@@ -44,13 +40,12 @@ RESULTADOS = [
 # "Votaram a favor do parecer desfavoravel os vereadores A, B e C."  /  "Ja D, E e F votaram contra."
 RE_VOTO_1 = re.compile(r"Votaram\s+(a favor|contra)(\s+d[oa]\s+[^.]{0,60}?)?\s+(?:os|as)\s+vereador\w*\s+([^.]{1,600})\.", re.I)
 RE_VOTO_2 = re.compile(r"(?:J[áa]\s+)?([A-ZÁÉÍÓÚÂÊÔÃÕÇ][^.]{3,400}?)\s+votaram\s+(a favor|contra)(\s+d[oa]\s+[^.]{0,60}?)?\s*\.", re.I)
-MAX_XML_BYTES = 2 * 1024 * 1024
 MAX_HTML_BYTES = 5 * 1024 * 1024
 HOST_CAMARA = "www.cubatao.sp.leg.br"
 
 
 def _url_noticia_segura(url: str) -> str:
-    """Garante que a URL da noticia aponta estritamente para www.cubatao.sp.leg.br (bloqueia SSRF via RSS)."""
+    """Garante que a URL da noticia aponta estritamente para www.cubatao.sp.leg.br (bloqueia SSRF)."""
     u = (url or "").strip()
     p = urlparse(u)
     if p.scheme not in ("https", "http") or p.hostname != HOST_CAMARA:
@@ -60,7 +55,7 @@ def _url_noticia_segura(url: str) -> str:
 
 def _bloquear_redirect_externo(r, *args, **kwargs):
     if 300 <= getattr(r, "status_code", 200) < 400 and "location" in getattr(r, "headers", {}):
-        destino = urlparse(urljoin(getattr(r, "url", RSS), r.headers["location"]))
+        destino = urlparse(urljoin(getattr(r, "url", LISTA), r.headers["location"]))
         if destino.scheme not in ("https", "http") or destino.hostname != HOST_CAMARA:
             raise ValueError(f"Redirecionamento externo bloqueado em noticias: {r.headers['location']!r}")
 
@@ -165,33 +160,8 @@ def extrair(texto: str, publicado: str, apel: dict[str, str]) -> dict:
     return {"sessao": sessao, "data_sessao": data, "materias": list(materias.values())}
 
 
-def texto_da_pagina(html: str) -> tuple[str, str]:
-    s = BeautifulSoup(html, "html.parser")
-    h1 = s.find(id="parent-fieldname-title")
-    corpo = s.find(id="parent-fieldname-text")
-    titulo = h1.get_text(" ", strip=True) if h1 else ""
-    if not corpo:
-        return titulo, ""
-    pars = [p.get_text(" ", strip=True) for p in corpo.find_all(["p", "h2", "h3", "li"])]
-    return titulo, "\n".join(p for p in pars if p)
-
-
-def ler_rss(xml: bytes) -> list[dict]:
-    if len(xml) > MAX_XML_BYTES:
-        raise ValueError(f"XML do RSS excede limite de {MAX_XML_BYTES} bytes")
-    cab = xml[:4096].upper()
-    if b"<!DOCTYPE" in cab or b"<!ENTITY" in cab:
-        raise ValueError("XML com DTD/ENTITY bloqueado por seguranca (XXE/XML Bomb)")
-    raiz = ET.fromstring(xml)
-    out = []
-    for it in raiz.findall("rss:item", NS):
-        out.append({"url": it.findtext("rss:link", "", NS).strip(), "titulo": it.findtext("rss:title", "", NS).strip(),
-                    "publicado": it.findtext("dc:date", "", NS).strip()})
-    return out
-
-
 def coletar(dados: Path, http=None, apel: dict | None = None) -> dict:
-    """Baixa as noticias novas do RSS e (re)extrai todas. Barato: ~5 noticias por dia."""
+    """Baixa as noticias novas da primeira pagina da listagem e (re)extrai todas. Barato: ~5 noticias por dia."""
     import requests
 
     from . import validacao as V
@@ -205,15 +175,17 @@ def coletar(dados: Path, http=None, apel: dict | None = None) -> dict:
     apel = apel or V.apelidos(dados)
     rel = {"novas": 0, "erros": []}
     try:
-        r = http.get(RSS, headers=UA, timeout=60)
+        r = http.get(LISTA, headers=UA, timeout=60)
         r.raise_for_status()
-        itens = ler_rss(r.content)
+        if "/noticia/" not in r.text:
+            raise ValueError("pagina sem nenhuma noticia")
+        itens = LS.listar_noticias(r.text)
     except Exception as e:  # noqa: BLE001
-        rel["erros"].append(f"RSS: {e!r}"[:200])
+        rel["erros"].append(f"lista: {e!r}"[:200])
         itens = []
-    for it in itens:
+    for url in itens:
         try:
-            url_ok = _url_noticia_segura(it["url"])
+            url_ok = _url_noticia_segura(url)
             slug = _slug_seguro(url_ok)
             arq = _caminho_seguro(pasta, f"{slug}.json")
         except ValueError as e:
@@ -226,11 +198,11 @@ def coletar(dados: Path, http=None, apel: dict | None = None) -> dict:
             p.raise_for_status()
             if len(p.content) > MAX_HTML_BYTES:
                 raise ValueError("HTML da noticia excede tamanho maximo")
-            titulo, texto = texto_da_pagina(p.text)
+            noticia = LS.ler_noticia(p.text)
         except Exception as e:  # noqa: BLE001
             rel["erros"].append(f"{slug}: {e!r}"[:200])
             continue
-        arq.write_text(json.dumps({**it, "titulo": titulo or it["titulo"], "texto": texto,
+        arq.write_text(json.dumps({"url": url_ok, **noticia,
                                    "coletado_em": datetime.now().isoformat(timespec="seconds")},
                                   ensure_ascii=False, indent=1), "utf-8")
         rel["novas"] += 1
