@@ -1,8 +1,9 @@
 # monitor-camara-cubatao :: roda no PC, sem IA e sem token de modelo
 # 1) le os Dados Abertos da Camara (feitos pra consulta automatizada) e acha documento que o site ainda nao tem
-# 2) abre a pagina do documento no navegador; QUEM BAIXA O PDF E A PESSOA
+# 2) avisa na tela do Windows; clicar no aviso abre a pagina. QUEM BAIXA O PDF E A PESSOA
 # 3) manda o PDF baixado pro branch 'entrada' e dispara a coleta no GitHub
 # Se a Camara responder com captcha, para. Nao tenta passar por ele.
+# Roda de hora em hora: so baixa as planilhas de novo quando a Camara atualiza os Dados Abertos.
 param([switch]$Teste)
 
 $ErrorActionPreference = 'Stop'
@@ -16,7 +17,8 @@ $Log       = Join-Path $Pasta 'log-documentos.txt'
 $Estado    = Join-Path $Pasta 'documentos-avisados.json'
 $Downloads = Join-Path $env:USERPROFILE 'Downloads'
 $UA        = 'monitor-camara-cubatao/0.1 (projeto civico de transparencia; github.com/wardernoob-dot/monitor-camara-cubatao)'
-$MaxAbas   = 5
+$Versao    = Join-Path $Pasta 'documentos-versao.txt'
+$MaxAvisos = 5
 $EsperaMin = 20
 $MaxBytes  = 25MB
 
@@ -26,12 +28,39 @@ function Log($m) {
     if (-not $Teste) { Add-Content -Path $Log -Value $l -Encoding UTF8 }
 }
 
-function Planilha($nome, $colunas) {
+function DadosAbertos($nome, $tipo) {
     $r = Invoke-WebRequest -UseBasicParsing -UserAgent $UA -TimeoutSec 60 -Uri "$Camara/DadosAbertos/download/$nome"
     if ($r.BaseResponse.ResponseUri.AbsolutePath -like '/captcha*') { throw 'a Camara pediu captcha; parei por aqui' }
-    if ([string]$r.Headers['Content-Type'] -notlike 'text/csv*') { throw "$nome nao veio em CSV" }
-    $txt = [Text.Encoding]::UTF8.GetString($r.RawContentStream.ToArray()).TrimStart([char]0xFEFF)
+    if ([string]$r.Headers['Content-Type'] -notlike "$tipo*") { throw "$nome nao veio no formato esperado" }
+    return [Text.Encoding]::UTF8.GetString($r.RawContentStream.ToArray()).TrimStart([char]0xFEFF)
+}
+
+function Planilha($nome, $colunas, $mudou) {
+    $arq = Join-Path $Pasta "cache-$nome"
+    if (-not $mudou -and (Test-Path $arq)) { $txt = [IO.File]::ReadAllText($arq, [Text.Encoding]::UTF8) }
+    else {
+        $txt = DadosAbertos $nome 'text/csv'
+        if (-not $Teste) { [IO.File]::WriteAllText($arq, $txt, [Text.Encoding]::UTF8) }
+    }
     return @($txt | ConvertFrom-Csv -Delimiter ';' -Header $colunas | Select-Object -Skip 1)
+}
+
+function Salvar($est) {
+    $sai = @{}
+    foreach ($k in $est.Keys) { $sai[$k] = $est[$k].ToString('s') }
+    $sai | ConvertTo-Json | Set-Content -Path $Estado -Encoding UTF8
+}
+
+# aviso do Windows que fica na tela ate a pessoa fechar; clicar abre a pagina do documento
+function Avisar($titulo, $linha, $url) {
+    [void][Windows.UI.Notifications.ToastNotificationManager, Windows.UI.Notifications, ContentType = WindowsRuntime]
+    [void][Windows.Data.Xml.Dom.XmlDocument, Windows.Data.Xml.Dom.XmlDocument, ContentType = WindowsRuntime]
+    $e = { param($s) [Security.SecurityElement]::Escape([string]$s) }
+    $u = & $e $url
+    $xml = New-Object Windows.Data.Xml.Dom.XmlDocument
+    $xml.LoadXml("<toast scenario=`"reminder`" activationType=`"protocol`" launch=`"$u`"><visual><binding template=`"ToastGeneric`"><text>$(& $e $titulo)</text><text>$(& $e $linha)</text></binding></visual><actions><action content=`"Abrir`" activationType=`"protocol`" arguments=`"$u`"/><action content=`"Depois`" activationType=`"system`" arguments=`"dismiss`"/></actions></toast>")
+    $app = '{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\WindowsPowerShell\v1.0\powershell.exe'
+    [Windows.UI.Notifications.ToastNotificationManager]::CreateToastNotifier($app).Show([Windows.UI.Notifications.ToastNotification]::new($xml))
 }
 
 # arquivo em Downloads com o nome que o site da Camara da ao PDF: "projeto-de-lei-ordinaria-107-2026.pdf" (ou " (1)")
@@ -49,8 +78,12 @@ function Baixado($doc) {
 
 try {
     $ano = (Get-Date).Year
-    $docs = Planilha "documentos-$ano.csv" @('titulo', 'tipo', 'subtipo', 'numero', 'ano', 'data', 'situacao', 'autores', 'ids', 'protocolo', 'link')
-    $sess = Planilha "sessoes-$ano.csv" @('titulo', 'data', 'tipo', 'ano', 'link')
+    $atual = [regex]::Match((DadosAbertos 'dados-abertos.json' 'application/json'), '"ultima_atualizacao"\s*:\s*"([^"]+)"').Groups[1].Value
+    if (-not $atual) { throw 'o indice dos Dados Abertos veio sem data' }
+    $mudou = $Teste -or -not (Test-Path $Versao) -or (Get-Content $Versao -Raw).Trim() -ne "$ano $atual"
+    $docs = Planilha "documentos-$ano.csv" @('titulo', 'tipo', 'subtipo', 'numero', 'ano', 'data', 'situacao', 'autores', 'ids', 'protocolo', 'link') $mudou
+    $sess = Planilha "sessoes-$ano.csv" @('titulo', 'data', 'tipo', 'ano', 'link') $mudou
+    if ($mudou -and -not $Teste) { Set-Content -Path $Versao -Value "$ano $atual" }
     $indice = (Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/$Repo/main/data/indice.json").Content
 
     $pend = @()
@@ -70,22 +103,26 @@ try {
         $pend += [pscustomobject]@{ id = $id; titulo = $d.titulo; arquivo = "$slug-$num-$aa"
             ficha = @{ url = $d.link; subtipo = $d.subtipo; numero = $num; ano = $aa; data_sessao = $data } }
     }
-    Log "dados abertos: $($docs.Count) documentos; $($pend.Count) que o site ainda nao tem"
-    foreach ($p in $pend) { Log "  - $($p.titulo) [$($p.arquivo).pdf] $(if (Baixado $p) { 'ja baixado' })" }
-    if ($Teste) { Log 'teste: nada foi aberto nem enviado'; exit 0 }
+    if ($mudou) { Log "dados abertos de ${atual}: $($docs.Count) documentos; $($pend.Count) que o site ainda nao tem" }
+    if ($mudou) { foreach ($p in $pend) { Log "  - $($p.titulo) [$($p.arquivo).pdf] $(if (Baixado $p) { 'ja baixado' })" } }
+    if ($Teste) {
+        if ($pend.Count -gt 0) { Avisar "TESTE: $($pend[0].titulo)" 'E assim que o aviso aparece.' $pend[0].ficha.url }
+        Log 'teste: mostrou um aviso; nada foi enviado'
+        exit 0
+    }
     if ($pend.Count -eq 0) { exit 0 }
 
-    # o que ja foi aberto ou enviado (nao repete a aba antes de 3 dias nem o envio antes de 2)
+    # o que ja foi avisado ou enviado (nao repete o aviso antes de 1 dia nem o envio antes de 2)
     $est = @{}
     if (Test-Path $Estado) { (Get-Content $Estado -Raw | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $est[$_.Name] = [datetime]$_.Value } }
     $pend = @($pend | Where-Object { -not $est.ContainsKey("enviado-$($_.id)") -or $est["enviado-$($_.id)"] -lt (Get-Date).AddDays(-2) })
-    $abrir = @($pend | Where-Object { -not (Baixado $_) -and (-not $est.ContainsKey("aberto-$($_.id)") -or $est["aberto-$($_.id)"] -lt (Get-Date).AddDays(-3)) } | Select-Object -First $MaxAbas)
+    $abrir = @($pend | Where-Object { -not (Baixado $_) -and (-not $est.ContainsKey("avisado-$($_.id)") -or $est["avisado-$($_.id)"] -lt (Get-Date).AddDays(-1)) } | Select-Object -First $MaxAvisos)
     foreach ($p in $abrir) {
-        Start-Process $p.ficha.url
-        $est["aberto-$($p.id)"] = Get-Date
-        Log "  aberto no navegador: $($p.titulo). Clique em 'Texto Principal' e salve em Downloads."
-        Start-Sleep -Seconds 2
+        Avisar "Camara: $($p.titulo)" "Clique, aperte 'Texto Principal' e salve em Downloads sem mudar o nome." $p.ficha.url
+        $est["avisado-$($p.id)"] = Get-Date
+        Log "  avisado: $($p.titulo)"
     }
+    if ($abrir.Count -gt 0) { Salvar $est }
     $fim = (Get-Date).AddMinutes($EsperaMin)
     while ($abrir.Count -gt 0 -and (Get-Date) -lt $fim -and @($abrir | Where-Object { -not (Baixado $_) }).Count -gt 0) { Start-Sleep -Seconds 15 }
 
@@ -118,9 +155,7 @@ try {
         Invoke-RestMethod -Method Post -Uri "$api/actions/workflows/coleta.yml/dispatches" -Headers $gh -Body '{"ref":"main"}' -ContentType 'application/json' | Out-Null
         Log "enviados: $enviados; coleta disparada no GitHub"
     }
-    $sai = @{}
-    foreach ($k in $est.Keys) { $sai[$k] = $est[$k].ToString('s') }
-    $sai | ConvertTo-Json | Set-Content -Path $Estado -Encoding UTF8
+    Salvar $est
 }
 catch {
     Log "ERRO: $($_.Exception.Message)"

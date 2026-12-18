@@ -23,16 +23,16 @@ Desde 15/12/2026 o site da Câmara pede captcha pro GitHub. Este script **não p
 [Dados Abertos da Câmara](https://www.cubatao.sp.leg.br/DadosAbertos), que são oferecidos para consulta automatizada, e
 deixa o download do PDF com você. Não usa IA nem gasta token.
 
-1. Sai resumo, pauta, projeto ou veto novo: o script abre a página do documento no navegador (até 5 por vez).
+1. Sai resumo, pauta, projeto ou veto novo: aparece um aviso na tela do Windows (até 5 por vez). Clicar nele abre a página do documento.
 2. Você clica em **Texto Principal** e salva o PDF em Downloads, com o nome que já vem.
 3. O script espera até 20 minutos, reconhece o arquivo pelo nome, manda pro branch `entrada` e dispara a coleta.
-   Se você baixar depois, ele pega na próxima vez que rodar.
+   Se você baixar depois, ele pega na hora seguinte. Sem baixar, o aviso volta no outro dia.
 
-Só olha em Downloads os arquivos com o nome exato do documento esperado. A lista da Câmara é atualizada uma vez por
-semana, então pode atrasar. Notícia não vem por aqui.
+Só olha em Downloads os arquivos com o nome exato do documento esperado. Ele confere de hora em hora se a Câmara
+atualizou a lista, mas ela diz que atualiza só uma vez por semana: o aviso sai até 1 hora depois da lista, não do documento. Notícia não vem por aqui.
 
 Instalar (precisa do `token.sec` do passo acima): `powershell -ExecutionPolicy Bypass -File .\instalar_documentos.ps1`
-Testar sem abrir nem enviar nada: `powershell -ExecutionPolicy Bypass -File .\documentos.ps1 -Teste`
+Testar (mostra um aviso e não envia nada): `powershell -ExecutionPolicy Bypass -File .\documentos.ps1 -Teste`
 
 Pra remover: `Unregister-ScheduledTask -TaskName VotoAVotoDocumentos`
 

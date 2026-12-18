@@ -17,3 +17,5 @@ pc/log.txt
 .hypothesis/
 pc/log-documentos.txt
 pc/documentos-avisados.json
+pc/documentos-versao.txt
+pc/cache-*.csv
