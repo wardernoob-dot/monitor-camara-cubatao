@@ -1,4 +1,24 @@
 {
+ "https://www.cubatao.sp.leg.br/documento/pauta-ordinaria-no-43-2026-1000173": {
+  "baixado_em": "2026-12-18T03:18:57+00:00",
+  "bytes": 16169948,
+  "paginas": 105,
+  "precisa_ocr": false,
+  "secao": "pauta",
+  "sha256": "64962bc5e27e365edc70021e0c6cb7a904bea8dcca837486517f39713f3e6070",
+  "titulo": "PAUTA DA 43ª SESSÃO ORDINÁRIA",
+  "url": "https://www.cubatao.sp.leg.br/documento/pauta-ordinaria-no-43-2026-1000173"
+ },
+ "https://www.cubatao.sp.leg.br/documento/resumo-da-sessao-ordinaria-no-42-2026-1000170": {
+  "baixado_em": "2026-12-18T03:18:57+00:00",
+  "bytes": 534060,
+  "paginas": 6,
+  "precisa_ocr": false,
+  "secao": "resumo",
+  "sha256": "11ddd56f5abed7340407607eb4e0d5d704b4a521f1d8219e3523a10e97776463",
+  "titulo": "RESUMO DA 42ª SESSÃO ORDINÁRIA - 08/12/2026",
+  "url": "https://www.cubatao.sp.leg.br/documento/resumo-da-sessao-ordinaria-no-42-2026-1000170"
+ },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/10a-07-04.2026": {
   "baixado_em": "2026-11-05T15:32:32+00:00",
   "bytes": 20103180,
