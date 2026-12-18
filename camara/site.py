@@ -36,6 +36,7 @@ from . import pendencias as PD
 from . import reportagens as RP
 from . import explicacao as EX
 from . import validacao as V
+from . import vigia as VG
 from .textclean import sem_homoglifos
 from .nomes import Registro, chave, display
 from .painel import LAYOUT_2026
@@ -1056,17 +1057,15 @@ def exportar(dados: Path, saida: Path | None = None) -> dict:
     # camara/vigia.py: copia no Wayback (so a que confere com o sha256 coletado) e documento que sumiu ou mudou
     arquivo = json.loads((dados / "arquivo.json").read_text("utf-8")) if (dados / "arquivo.json").exists() else {}
     vigia = json.loads((dados / "vigia.json").read_text("utf-8")) if (dados / "vigia.json").exists() else {}
+    alertas = VG.alertas(vigia)
 
     def doc_arquivo(u: str | None) -> str | None:
         a = arquivo.get(u or "") or {}
         return url_segura(a.get("wayback")) if a.get("confere") and _host_ok(a.get("wayback"), "web.archive.org") else None
 
     def doc_alerta(u: str | None) -> dict | None:
-        reg = vigia.get(u or "") or {}
-        if reg.get("estado") not in ("sumiu", "mudou") or not reg.get("historico"):
-            return None
-        ev = reg["historico"][-1]
-        return {"tipo": ev["tipo"], "quando": ev["quando"][:10]}
+        ev = alertas.get(u or "")
+        return {"tipo": ev["tipo"], "quando": ev["quando"][:10]} if ev else None
 
     if saida.exists():
         shutil.rmtree(saida)

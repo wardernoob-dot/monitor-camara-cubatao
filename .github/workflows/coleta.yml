@@ -39,6 +39,7 @@ jobs:
         run: python -m pytest -q
 
       - name: Coletar e processar
+        id: coletar
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DESDE: ${{ github.event.inputs.desde || '2026' }}
@@ -84,6 +85,19 @@ jobs:
             [ -n "$aberta" ] && exit 0
             gh issue create --title "painel parado: script do PC sem atualizar ha $dias dias" --body "O arquivo data/storyboard_specs.json nao muda ha $dias dias. Sem ele o site nao le o painel das sessoes novas e mostra so o resumo oficial. Conferir se o PC esta ligado e se a tarefa agendada (pc/LEIA-ME.md) esta rodando."
           fi
+
+      # O robo nao cai quando o site da Camara para de listar documentos (site reorganizado ou fora do ar):
+      # a rodada fica verde com 0 documentos. Abre uma issue pra alguem olhar.
+      - name: Avisar se o site da Camara ficou sem leitura
+        if: steps.coletar.outputs.site_da_camara != ''
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SECOES: ${{ steps.coletar.outputs.site_da_camara }}
+        run: |
+          aberta=$(gh issue list --state open --search "site da Camara sem leitura in:title" --json number --jq '.[0].number // empty')
+          [ -n "$aberta" ] && exit 0
+          gh issue create --title "site da Camara sem leitura" --body "A coleta listou 0 documentos (ou deu erro) em: $SECOES. O site da Camara pode ter mudado de estrutura ou estar fora do ar. Conferir camara/coletor.py e camara/noticias.py. Rodada: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
 
       # Espelho do site em votoavoto.surge.sh. Publica o docs/ recem-gerado nesta rodada.
       # Sem os secrets SURGE_LOGIN e SURGE_TOKEN o passo e pulado; falha aqui nao derruba a coleta.
