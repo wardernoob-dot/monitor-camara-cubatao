@@ -12,7 +12,7 @@ jobs:
       - run: |
           for u in /DadosAbertos/download/dados-abertos.json /DadosAbertos/download/sessoes-2026.csv /documentos/tipo:legislativo-2/subtipo:pauta-1; do
             echo "== $u"
-            curl -sS -m 40 -A "monitor-camara-cubatao/0.1 (projeto civico de transparencia; contato no README)" -o r.bin -w '%{http_code} %{content_type} %{size_download}\n' "https://www.cubatao.sp.leg.br$u"
+            curl -sS -L --max-redirs 3 -m 40 -A "monitor-camara-cubatao/0.1 (projeto civico de transparencia; contato no README)" -o r.bin -w '%{http_code} %{content_type} %{size_download} redirects=%{num_redirects} final=%{url_effective}\n' "https://www.cubatao.sp.leg.br$u"
             sha256sum r.bin | cut -c1-16
             python3 -c "import re;t=open('r.bin',encoding='utf-8',errors='replace').read();print(' '.join(re.sub(r'<(script|style).*?</\1>|<[^>]+>',' ',t,flags=re.S).split())[:300])"
             sleep 3
