@@ -1,10 +1,12 @@
 # monitor-camara-cubatao :: roda no PC, sem IA e sem token de modelo
 # 1) le os Dados Abertos da Camara (feitos pra consulta automatizada) e acha documento que o site ainda nao tem
-# 2) avisa na tela do Windows; clicar no aviso abre a pagina. QUEM BAIXA O PDF E A PESSOA
+# 2) -Listar: so mostra os documentos que faltam, com o link (quem baixa e a pessoa ou o assistente no Chrome dela)
+#    -Avisar: mostra tambem um aviso na tela do Windows
 # 3) manda o PDF baixado pro branch 'entrada' e dispara a coleta no GitHub
 # Se a Camara responder com captcha, para. Nao tenta passar por ele.
 # Roda de hora em hora: so baixa as planilhas de novo quando a Camara atualiza os Dados Abertos.
-param([switch]$Teste)
+param([switch]$Teste, [switch]$Avisar, [switch]$Listar)
+if ($Listar) { $Teste = $true }   # -Listar nunca grava nem envia
 
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
@@ -52,7 +54,7 @@ function Salvar($est) {
 }
 
 # aviso do Windows que fica na tela ate a pessoa fechar; clicar abre a pagina do documento
-function Avisar($titulo, $linha, $url) {
+function Aviso($titulo, $linha, $url) {
     [void][Windows.UI.Notifications.ToastNotificationManager, Windows.UI.Notifications, ContentType = WindowsRuntime]
     [void][Windows.Data.Xml.Dom.XmlDocument, Windows.Data.Xml.Dom.XmlDocument, ContentType = WindowsRuntime]
     $e = { param($s) [Security.SecurityElement]::Escape([string]$s) }
@@ -105,8 +107,13 @@ try {
     }
     if ($mudou) { Log "dados abertos de ${atual}: $($docs.Count) documentos; $($pend.Count) que o site ainda nao tem" }
     if ($mudou) { foreach ($p in $pend) { Log "  - $($p.titulo) [$($p.arquivo).pdf] $(if (Baixado $p) { 'ja baixado' })" } }
+    if ($Listar) {
+        foreach ($p in $pend) { if (-not (Baixado $p)) { "FALTA $($p.arquivo).pdf $($p.ficha.url)" } }
+        "FIM: $(@($pend | Where-Object { -not (Baixado $_) }).Count) para baixar"
+        exit 0
+    }
     if ($Teste) {
-        if ($pend.Count -gt 0) { Avisar "TESTE: $($pend[0].titulo)" 'E assim que o aviso aparece.' $pend[0].ficha.url }
+        if ($pend.Count -gt 0) { Aviso "TESTE: $($pend[0].titulo)" 'E assim que o aviso aparece.' $pend[0].ficha.url }
         Log 'teste: mostrou um aviso; nada foi enviado'
         exit 0
     }
@@ -116,9 +123,9 @@ try {
     $est = @{}
     if (Test-Path $Estado) { (Get-Content $Estado -Raw | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $est[$_.Name] = [datetime]$_.Value } }
     $pend = @($pend | Where-Object { -not $est.ContainsKey("enviado-$($_.id)") -or $est["enviado-$($_.id)"] -lt (Get-Date).AddDays(-2) })
-    $abrir = @($pend | Where-Object { -not (Baixado $_) -and (-not $est.ContainsKey("avisado-$($_.id)") -or $est["avisado-$($_.id)"] -lt (Get-Date).AddDays(-1)) } | Select-Object -First $MaxAvisos)
+    $abrir = @($pend | Where-Object { $Avisar -and -not (Baixado $_) -and (-not $est.ContainsKey("avisado-$($_.id)") -or $est["avisado-$($_.id)"] -lt (Get-Date).AddDays(-1)) } | Select-Object -First $MaxAvisos)
     foreach ($p in $abrir) {
-        Avisar "Camara: $($p.titulo)" "Clique, aperte 'Texto Principal' e salve em Downloads sem mudar o nome." $p.ficha.url
+        Aviso "Camara: $($p.titulo)" "Clique, aperte 'Texto Principal' e salve em Downloads sem mudar o nome." $p.ficha.url
         $est["avisado-$($p.id)"] = Get-Date
         Log "  avisado: $($p.titulo)"
     }
