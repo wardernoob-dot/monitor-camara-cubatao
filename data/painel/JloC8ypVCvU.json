@@ -46,7 +46,7 @@
     "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
     "validacao": {
      "status": "nao_confirmado",
-     "motivo": "pauta do dia nao encontrada"
+     "motivo": "cabecalho sem tipo/numero legivel"
     }
    }
   },
@@ -86,7 +86,7 @@
     "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
     "validacao": {
      "status": "nao_confirmado",
-     "motivo": "pauta do dia nao encontrada"
+     "motivo": "cabecalho sem tipo/numero legivel"
     }
    }
   },
@@ -126,7 +126,7 @@
     "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
     "validacao": {
      "status": "nao_confirmado",
-     "motivo": "pauta do dia nao encontrada"
+     "motivo": "cabecalho sem tipo/numero legivel"
     }
    }
   }

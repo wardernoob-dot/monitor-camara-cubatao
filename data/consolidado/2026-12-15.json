@@ -8,8 +8,35 @@
    "url": "https://www.youtube.com/watch?v=JloC8ypVCvU"
   }
  ],
- "noticias": [],
- "materias": [],
+ "noticias": [
+  {
+   "titulo": "Câmara aprova projeto da Lei Orçamentária Anual para 2027",
+   "url": "https://www.cubatao.sp.leg.br/noticia/camara-aprova-projeto-da-lei-orcamentaria-anual-para-2027-1000003",
+   "publicado": "2026-12-16"
+  }
+ ],
+ "materias": [
+  {
+   "tipo": "PL",
+   "numero": "86",
+   "ano": "2026",
+   "autoria": "PREFEITO MUNICIPAL",
+   "assunto": "ESTIMA A RECEITA E FIXA A DESPESA DO MUNICÍPIO DE CUBATÃO PARA O EXERCÍCIO DE 2027",
+   "na_pauta": true,
+   "resultado_oficial": null,
+   "votacoes": [],
+   "sem_painel": true,
+   "noticias": [
+    {
+     "url": "https://www.cubatao.sp.leg.br/noticia/camara-aprova-projeto-da-lei-orcamentaria-anual-para-2027-1000003",
+     "titulo": "Câmara aprova projeto da Lei Orçamentária Anual para 2027",
+     "resultado": "aprovado",
+     "votos": [],
+     "nomes_nao_reconhecidos": []
+    }
+   ]
+  }
+ ],
  "votacoes_nao_identificadas": [
   {
    "etapa": null,
@@ -84,7 +111,7 @@
    "nome": "Alessandro Donizete de Oliveira",
    "bancada_declarada": "REPUBLICANOS",
    "presenca": {
-    "sim": 72,
+    "sim": 73,
     "justificada": 2
    }
   },
@@ -92,7 +119,7 @@
    "nome": "Alexandre Mendes da Silva",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 69,
+    "sim": 70,
     "ausente": 3,
     "justificada": 2
    }
@@ -101,7 +128,7 @@
    "nome": "Allan Matias Barboza de Souza",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 65,
+    "sim": 66,
     "justificada": 6,
     "ausente": 2
    }
@@ -110,7 +137,7 @@
    "nome": "Anderson de Lana Andrade",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 46,
+    "sim": 47,
     "justificada": 4
    }
   },
@@ -118,7 +145,7 @@
    "nome": "Daniel Barbosa de Assis Silva",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 73,
+    "sim": 74,
     "ausente": 1
    }
   },
@@ -127,7 +154,7 @@
    "bancada_declarada": "UNIÃO BRASIL",
    "presenca": {
     "sim": 66,
-    "justificada": 8
+    "justificada": 9
    }
   },
   "guilherme amaral belo nogueira": {
@@ -142,7 +169,7 @@
    "bancada_declarada": null,
    "presenca": {
     "justificada": 1,
-    "sim": 72,
+    "sim": 73,
     "ausente": 1
    }
   },
@@ -157,7 +184,7 @@
    "nome": "Jair Ferreira Lucas",
    "bancada_declarada": "PSDB",
    "presenca": {
-    "sim": 73,
+    "sim": 74,
     "ausente": 1
    }
   },
@@ -165,7 +192,7 @@
    "nome": "Joemerson Alves de Souza",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 70,
+    "sim": 71,
     "justificada": 4
    }
   },
@@ -173,7 +200,7 @@
    "nome": "José Afonso",
    "bancada_declarada": "PSD",
    "presenca": {
-    "sim": 71,
+    "sim": 72,
     "justificada": 2
    }
   },
@@ -181,7 +208,7 @@
    "nome": "José Elan dos Santos Gomes",
    "bancada_declarada": "AGIR",
    "presenca": {
-    "sim": 71,
+    "sim": 72,
     "justificada": 2,
     "ausente": 1
    }
@@ -190,7 +217,7 @@
    "nome": "Márcio Silva Nascimento",
    "bancada_declarada": "PSB",
    "presenca": {
-    "sim": 71,
+    "sim": 72,
     "justificada": 2,
     "ausente": 1
    }
@@ -199,7 +226,7 @@
    "nome": "Marcos Roberto Silva",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 71,
+    "sim": 72,
     "justificada": 3
    }
   },
@@ -214,7 +241,7 @@
    "nome": "Ronaldo Araújo Queiroz",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 71,
+    "sim": 72,
     "justificada": 2,
     "ausente": 1
    }
@@ -224,7 +251,7 @@
    "bancada_declarada": "PSD",
    "presenca": {
     "justificada": 5,
-    "sim": 68,
+    "sim": 69,
     "ausente": 1
    }
   },

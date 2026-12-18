@@ -1,7 +1,16 @@
 {
  "data": "2026-12-08",
- "status": "provisorio_painel",
- "sessoes": [],
+ "status": "oficial_conferido",
+ "sessoes": [
+  {
+   "numero": 42,
+   "tipo": "ordinaria",
+   "data": "2026-12-08",
+   "inicio": "14:26",
+   "fim": "16:37",
+   "resumo": "https://www.cubatao.sp.leg.br/documento/resumo-da-sessao-ordinaria-no-42-2026-1000170"
+  }
+ ],
  "transmissoes": [
   {
    "titulo": "42ª SESSÃO ORDINÁRIA DIA 08 DE DEZEMBRO DE 2026",
@@ -21,9 +30,9 @@
    "numero": "91",
    "ano": "2026",
    "autoria": "PREFEITO MUNICIPAL",
-   "assunto": "DISPÕE SOBRE A CONCESSÃO DE FOLGA COMPENSATÓRIA MENSAL AOS GUARDAS CIVIS MUNICIPAIS SUBMETIDOS AO REGIME ESPECIAL DE TRABALHO DE 12 (DOZE) HORAS DE JORNADA POR 36 (TRINTA E SEIS) HORAS DE DESCANSO",
+   "assunto": "DISPÕE SOBRE A CONCESSÃO DE FOLGAS COMPENSATÓRIAS AOS GUARDAS CIVIS MUNICIPAIS SUBMETIDOS AO REGIME ESPECIAL DE TRABALHO DE 12 (DOZE) HORAS DE JORNADA POR 36 (TRINTA E SEIS) HORAS DE DESCANSO E DÁ OUTRAS PROVIDÊNCIAS",
    "na_pauta": true,
-   "resultado_oficial": null,
+   "resultado_oficial": "aprovado",
    "votacoes": [
     {
      "etapa": "parecer",
@@ -64,7 +73,7 @@
      },
      "resumo": null,
      "conferencia": {
-      "status": "aguardando_resumo",
+      "status": "resumo_nao_registra",
       "divergencias": []
      }
     },
@@ -105,10 +114,53 @@
       "validacao": "confirmado_pauta",
       "aviso": null
      },
-     "resumo": null,
+     "resumo": {
+      "sessao": {
+       "numero": 42,
+       "tipo": "ordinaria",
+       "data": "2026-12-08",
+       "inicio": "14:26",
+       "fim": "16:37"
+      },
+      "resultado": "aprovado",
+      "detalhe": "APROVADO EM 1ª DISCUSSÃO, COM EMENDAS",
+      "placar": {
+       "favor": 12,
+       "contra": 0
+      },
+      "fonte": "https://www.cubatao.sp.leg.br/documento/resumo-da-sessao-ordinaria-no-42-2026-1000170",
+      "por_acao": {
+       "aprovação": [
+        "alessandro donizete de oliveira",
+        "allan matias barboza de souza",
+        "anderson de lana andrade",
+        "daniel barbosa de assis silva",
+        "guilherme dos santos malaquias",
+        "joemerson alves de souza",
+        "jose afonso",
+        "jose elan dos santos gomes",
+        "marcio silva nascimento",
+        "marcos roberto silva",
+        "ronaldo araujo queiroz",
+        "roniele martins da silva"
+       ]
+      }
+     },
      "conferencia": {
-      "status": "aguardando_resumo",
-      "divergencias": []
+      "status": "diverge",
+      "divergencias": [
+       {
+        "tipo": "resumo_inclui_nao_votante",
+        "vereador": "guilherme dos santos malaquias",
+        "painel": "nao votou",
+        "resumo": "SIM"
+       },
+       {
+        "tipo": "placar_divergente",
+        "painel": "11x0",
+        "resumo": "12x0"
+       }
+      ]
      }
     },
     {
@@ -150,7 +202,7 @@
      },
      "resumo": null,
      "conferencia": {
-      "status": "aguardando_resumo",
+      "status": "so_painel",
       "divergencias": []
      }
     }
@@ -173,7 +225,7 @@
      "url": "https://diariooficial.cubatao.sp.gov.br/imprimir.php?acao=materia&id=26731",
      "tipo": "lei",
      "numero": "159",
-     "similaridade_ementa": 1.0
+     "similaridade_ementa": 0.95
     }
    ]
   },
@@ -182,9 +234,9 @@
    "numero": "72",
    "ano": "2026",
    "autoria": "ANDERSON DE LANA ANDRADE",
-   "assunto": "INSTITUI DIRETRIZES PARA A POLÍTICA MUNICIPAL DE PROTEÇÃO AOS ACOLHEDORES DE ANIMAIS, PROMOÇÃO DA GUARDA RESPONSÁVEL E PREVENÇÃO ÀS SITUAÇÕES DE ACÚMULO DE ANIMAIS NO MUNICÍPIO DE CUBATÃO",
+   "assunto": "INSTITUI DIRETRIZES PARA A POLÍTICA MUNICIPAL DE PROTEÇÃO AOS ACOLHEDORES DE ANIMAIS E DÁ OUTRAS PROVIDÊNCIAS",
    "na_pauta": true,
-   "resultado_oficial": null,
+   "resultado_oficial": "aprovado",
    "votacoes": [
     {
      "etapa": "parecer",
@@ -225,7 +277,7 @@
      },
      "resumo": null,
      "conferencia": {
-      "status": "aguardando_resumo",
+      "status": "resumo_nao_registra",
       "divergencias": []
      }
     },
@@ -266,9 +318,40 @@
       "validacao": "confirmado_pauta",
       "aviso": null
      },
-     "resumo": null,
+     "resumo": {
+      "sessao": {
+       "numero": 42,
+       "tipo": "ordinaria",
+       "data": "2026-12-08",
+       "inicio": "14:26",
+       "fim": "16:37"
+      },
+      "resultado": "aprovado",
+      "detalhe": "APROVADO EM 1ª DISCUSSÃO, COM EMENDAS",
+      "placar": {
+       "favor": 12,
+       "contra": 0
+      },
+      "fonte": "https://www.cubatao.sp.leg.br/documento/resumo-da-sessao-ordinaria-no-42-2026-1000170",
+      "por_acao": {
+       "aprovação": [
+        "alessandro donizete de oliveira",
+        "allan matias barboza de souza",
+        "anderson de lana andrade",
+        "daniel barbosa de assis silva",
+        "guilherme dos santos malaquias",
+        "jair ferreira lucas",
+        "joemerson alves de souza",
+        "jose afonso",
+        "marcio silva nascimento",
+        "marcos roberto silva",
+        "ronaldo araujo queiroz",
+        "roniele martins da silva"
+       ]
+      }
+     },
      "conferencia": {
-      "status": "aguardando_resumo",
+      "status": "confere",
       "divergencias": []
      }
     },
@@ -311,7 +394,7 @@
      },
      "resumo": null,
      "conferencia": {
-      "status": "aguardando_resumo",
+      "status": "so_painel",
       "divergencias": []
      }
     }
@@ -332,9 +415,9 @@
    "numero": "98",
    "ano": "2026",
    "autoria": "PREFEITO MUNICIPAL",
-   "assunto": "ALTERA A LEI Nº 4.403, DE 19 DE SETEMBRO DE 2025, PARA FIXAR EM MOEDA CORRENTE NACIONAL O VALOR DA DIÁRIA ESPECIAL POR JORNADA EXTRAORDINÁRIA DE TRABALHO - DEJET",
+   "assunto": "ALTERA A LEI MUNICIPAL Nº 4.403, DE 19 DE SETEMBRO DE 2025, QUE INSTITUI A DIÁRIA ESPECIAL POR JORNADA EXTRAORDINÁRIA DE TRABALHO - DEJET AOS INTEGRANTES DA GUARDA CIVIL MUNICIPAL DE CUBATÃO-GCMC, E DÁ OUTRAS PROVIDÊNCIAS",
    "na_pauta": true,
-   "resultado_oficial": null,
+   "resultado_oficial": "aprovado",
    "votacoes": [
     {
      "etapa": "parecer",
@@ -375,7 +458,7 @@
      },
      "resumo": null,
      "conferencia": {
-      "status": "aguardando_resumo",
+      "status": "resumo_nao_registra",
       "divergencias": []
      }
     },
@@ -416,9 +499,40 @@
       "validacao": "confirmado_pauta",
       "aviso": null
      },
-     "resumo": null,
+     "resumo": {
+      "sessao": {
+       "numero": 42,
+       "tipo": "ordinaria",
+       "data": "2026-12-08",
+       "inicio": "14:26",
+       "fim": "16:37"
+      },
+      "resultado": "aprovado",
+      "detalhe": "APROVADO EM 1ª DISCUSSÃO, COM EMENDAS",
+      "placar": {
+       "favor": 12,
+       "contra": 0
+      },
+      "fonte": "https://www.cubatao.sp.leg.br/documento/resumo-da-sessao-ordinaria-no-42-2026-1000170",
+      "por_acao": {
+       "aprovação": [
+        "alessandro donizete de oliveira",
+        "allan matias barboza de souza",
+        "anderson de lana andrade",
+        "daniel barbosa de assis silva",
+        "guilherme dos santos malaquias",
+        "jair ferreira lucas",
+        "joemerson alves de souza",
+        "jose afonso",
+        "jose elan dos santos gomes",
+        "marcio silva nascimento",
+        "marcos roberto silva",
+        "ronaldo araujo queiroz"
+       ]
+      }
+     },
      "conferencia": {
-      "status": "aguardando_resumo",
+      "status": "confere",
       "divergencias": []
      }
     },
@@ -461,7 +575,7 @@
      },
      "resumo": null,
      "conferencia": {
-      "status": "aguardando_resumo",
+      "status": "so_painel",
       "divergencias": []
      }
     }
@@ -472,10 +586,10 @@
    "tipo": "RQ",
    "numero": "63",
    "ano": null,
-   "autoria": null,
-   "assunto": null,
+   "autoria": "Joemerson Alves de Souza",
+   "assunto": "Aprovado o Requerimento nº 63, de autoria do Vereador Joemerson Alves de Souza, solicitando gestões ao Poder Executivo para a realização de estudo prévio para IMPLANTAÇÃO DO SERVIÇO DE CHAMADA DE VÍDEO VISANDO DAR ASSISTÊNCIA AOS PRIMEIROS SOCORROS NAS OCORRÊNCIAS DO SAMU E CORPO DE BOMBEIROS E QUE SEJA DISPONIBILIZADO NAS FEIRAS LIVRES SANITÁRIOS PÚBLICOS MÓVEIS (TRAILER) DOTADO TAMBÉM DE INSTALAÇÕES PARA CADEIRANTES.",
    "na_pauta": false,
-   "resultado_oficial": null,
+   "resultado_oficial": "aprovado",
    "votacoes": [
     {
      "etapa": "unica",
@@ -514,24 +628,124 @@
       "validacao": "a_confirmar_resumo",
       "aviso": null
      },
-     "resumo": null,
+     "resumo": {
+      "sessao": {
+       "numero": 42,
+       "tipo": "ordinaria",
+       "data": "2026-12-08",
+       "inicio": "14:26",
+       "fim": "16:37"
+      },
+      "resultado": "aprovado",
+      "detalhe": null,
+      "placar": {
+       "favor": 13,
+       "contra": 0
+      },
+      "fonte": "https://www.cubatao.sp.leg.br/documento/resumo-da-sessao-ordinaria-no-42-2026-1000170",
+      "por_acao": {
+       "aprovação": [
+        "alessandro donizete de oliveira",
+        "allan matias barboza de souza",
+        "anderson de lana andrade",
+        "daniel barbosa de assis silva",
+        "guilherme dos santos malaquias",
+        "jair ferreira lucas",
+        "joemerson alves de souza",
+        "jose afonso",
+        "jose elan dos santos gomes",
+        "marcio silva nascimento",
+        "marcos roberto silva",
+        "ronaldo araujo queiroz",
+        "roniele martins da silva"
+       ]
+      }
+     },
      "conferencia": {
-      "status": "aguardando_resumo",
-      "divergencias": []
+      "status": "diverge",
+      "divergencias": [
+       {
+        "tipo": "resumo_inclui_nao_votante",
+        "vereador": "jair ferreira lucas",
+        "painel": "nao votou",
+        "resumo": "SIM"
+       },
+       {
+        "tipo": "resumo_inclui_ausente",
+        "vereador": "roniele martins da silva",
+        "painel": "ausente",
+        "resumo": "SIM"
+       },
+       {
+        "tipo": "placar_divergente",
+        "painel": "11x0",
+        "resumo": "13x0"
+       }
+      ]
      }
     }
    ],
    "sem_painel": false
+  },
+  {
+   "tipo": "RELATORIO",
+   "numero": null,
+   "ano": null,
+   "autoria": null,
+   "assunto": "Lido o Relatório Final da Comissão Especial de Vereadores, nomeada através da Resolução nº 3.133, de 09 de novembro de 2026, para “ORGANIZAR O ATO SOLENE EM HOMENAGEM AO DIA DA CONSCIÊNCIA NEGRA”.",
+   "na_pauta": false,
+   "resultado_oficial": "lido",
+   "votacoes": [],
+   "sem_painel": true
   }
  ],
  "votacoes_nao_identificadas": [],
- "divergencias": [],
+ "divergencias": [
+  {
+   "materia": "PLC 91",
+   "etapa": "1a_discussao",
+   "tipo": "resumo_inclui_nao_votante",
+   "vereador": "guilherme dos santos malaquias",
+   "painel": "nao votou",
+   "resumo": "SIM"
+  },
+  {
+   "materia": "PLC 91",
+   "etapa": "1a_discussao",
+   "tipo": "placar_divergente",
+   "painel": "11x0",
+   "resumo": "12x0"
+  },
+  {
+   "materia": "RQ 63",
+   "etapa": "unica",
+   "tipo": "resumo_inclui_nao_votante",
+   "vereador": "jair ferreira lucas",
+   "painel": "nao votou",
+   "resumo": "SIM"
+  },
+  {
+   "materia": "RQ 63",
+   "etapa": "unica",
+   "tipo": "resumo_inclui_ausente",
+   "vereador": "roniele martins da silva",
+   "painel": "ausente",
+   "resumo": "SIM"
+  },
+  {
+   "materia": "RQ 63",
+   "etapa": "unica",
+   "tipo": "placar_divergente",
+   "painel": "11x0",
+   "resumo": "13x0"
+  }
+ ],
  "nomes": {
   "alessandro donizete de oliveira": {
    "nome": "Alessandro Donizete de Oliveira",
    "bancada_declarada": "REPUBLICANOS",
    "presenca": {
-    "sim": 72,
+    "sim": 73,
     "justificada": 2
    }
   },
@@ -539,7 +753,7 @@
    "nome": "Alexandre Mendes da Silva",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 69,
+    "sim": 70,
     "ausente": 3,
     "justificada": 2
    }
@@ -548,7 +762,7 @@
    "nome": "Allan Matias Barboza de Souza",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 65,
+    "sim": 66,
     "justificada": 6,
     "ausente": 2
    }
@@ -557,7 +771,7 @@
    "nome": "Anderson de Lana Andrade",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 46,
+    "sim": 47,
     "justificada": 4
    }
   },
@@ -565,7 +779,7 @@
    "nome": "Daniel Barbosa de Assis Silva",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 73,
+    "sim": 74,
     "ausente": 1
    }
   },
@@ -574,7 +788,7 @@
    "bancada_declarada": "UNIÃO BRASIL",
    "presenca": {
     "sim": 66,
-    "justificada": 8
+    "justificada": 9
    }
   },
   "guilherme amaral belo nogueira": {
@@ -589,7 +803,7 @@
    "bancada_declarada": null,
    "presenca": {
     "justificada": 1,
-    "sim": 72,
+    "sim": 73,
     "ausente": 1
    }
   },
@@ -604,7 +818,7 @@
    "nome": "Jair Ferreira Lucas",
    "bancada_declarada": "PSDB",
    "presenca": {
-    "sim": 73,
+    "sim": 74,
     "ausente": 1
    }
   },
@@ -612,7 +826,7 @@
    "nome": "Joemerson Alves de Souza",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 70,
+    "sim": 71,
     "justificada": 4
    }
   },
@@ -620,7 +834,7 @@
    "nome": "José Afonso",
    "bancada_declarada": "PSD",
    "presenca": {
-    "sim": 71,
+    "sim": 72,
     "justificada": 2
    }
   },
@@ -628,7 +842,7 @@
    "nome": "José Elan dos Santos Gomes",
    "bancada_declarada": "AGIR",
    "presenca": {
-    "sim": 71,
+    "sim": 72,
     "justificada": 2,
     "ausente": 1
    }
@@ -637,7 +851,7 @@
    "nome": "Márcio Silva Nascimento",
    "bancada_declarada": "PSB",
    "presenca": {
-    "sim": 71,
+    "sim": 72,
     "justificada": 2,
     "ausente": 1
    }
@@ -646,7 +860,7 @@
    "nome": "Marcos Roberto Silva",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 71,
+    "sim": 72,
     "justificada": 3
    }
   },
@@ -661,7 +875,7 @@
    "nome": "Ronaldo Araújo Queiroz",
    "bancada_declarada": null,
    "presenca": {
-    "sim": 71,
+    "sim": 72,
     "justificada": 2,
     "ausente": 1
    }
@@ -671,7 +885,7 @@
    "bancada_declarada": "PSD",
    "presenca": {
     "justificada": 5,
-    "sim": 68,
+    "sim": 69,
     "ausente": 1
    }
   },
