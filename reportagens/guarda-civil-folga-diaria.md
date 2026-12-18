@@ -1,7 +1,7 @@
 ---
 id: guarda-civil-folga-diaria
 status: rascunho
-data: 2026-12-16
+data: 2026-12-17
 chapeu: Guarda Civil
 manchete: Guarda de Cubatão na escala 12 por 36 ganha uma folga por mês a partir de janeiro; a diária fixa de R$ 291,99 ainda depende do prefeito
 linha_fina: A folga virou a Lei Complementar 159, publicada em 16 de dezembro, e vale a partir de 1º de janeiro de 2027. Ela não aumenta o salário. O projeto que fixa o valor da diária do plantão extra foi aprovado pela Câmara e espera a sanção.
@@ -46,7 +46,7 @@ O texto publicado no Diário Oficial não é igual ao que o prefeito mandou em o
 - **Faltas:** o projeto tirava a folga de quem faltasse mais de 1 vez no mês. A lei fala só de falta sem justificativa.
 - **Quando começa:** o projeto valia desde a publicação. A lei vale a partir do mês seguinte.
 
-O resumo oficial da sessão de 8 de dezembro ainda não saiu. Por isso, ainda não dá para mostrar se essas mudanças vieram de emendas dos vereadores.
+O Voto a voto ainda não encontrou o resumo oficial da sessão de 8 de dezembro. Por isso, ainda não dá para mostrar se essas mudanças vieram de emendas dos vereadores.
 
 ## O que muda na prática: a diária do plantão extra
 

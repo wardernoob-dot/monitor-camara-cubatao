@@ -1,10 +1,10 @@
 ---
 id: orcamento-2027
 status: rascunho
-data: 2026-12-16
+data: 2026-12-17
 chapeu: Dinheiro da cidade
 manchete: Orçamento de 2027 prevê R$ 2,06 bilhões para Cubatão: R$ 510 milhões para a educação e R$ 280 milhões para a saúde
-linha_fina: É o que diz a proposta que o prefeito mandou à Câmara em setembro. Os vereadores votaram o orçamento em 15 de dezembro, junto com 226 emendas que ainda não foram publicadas.
+linha_fina: É o que diz a proposta que o prefeito mandou à Câmara em setembro. Os vereadores votaram o orçamento em 15 de dezembro, junto com 226 emendas. O Voto a voto ainda não encontrou o texto delas.
 projetos: pl-86-2026
 foto_alt: Notas de 100 reais lado a lado, com a inscrição Banco Central do Brasil
 foto_legenda: Notas de 100 reais. Foto ilustrativa, não é de Cubatão.
@@ -71,13 +71,13 @@ Os vereadores tinham até 5 de dezembro para apresentar emendas ao orçamento, s
 
 ## O que ainda não foi definido
 
-- Na transmissão da sessão de 15 de dezembro, o painel de votação mostra aprovadas as **emendas de número 1 a 226**. O texto dessas emendas ainda não foi publicado. Por isso, **este texto descreve a versão original do prefeito**. Os valores por área podem ter mudado.
-- O resumo oficial da sessão ainda não saiu.
+- Na transmissão da sessão de 15 de dezembro, o painel de votação mostra aprovadas as **emendas de número 1 a 226**. O Voto a voto ainda não encontrou o texto dessas emendas. Por isso, **este texto descreve a versão original do prefeito**. Os valores por área podem ter mudado.
+- O Voto a voto ainda não encontrou o resumo oficial da sessão.
 - Os números são uma **previsão**. O que vai ser gasto de verdade depende do que a cidade conseguir arrecadar em 2027.
 
 ## O que acontece agora
 
-A transmissão da sessão de 15 de dezembro mostra, no painel, o projeto aprovado em 1ª discussão na 43ª Sessão Ordinária e em 2ª discussão na 36ª Sessão Extraordinária, no mesmo dia. Essa informação vem só do painel. O resumo oficial da Câmara ainda não saiu.
+A transmissão da sessão de 15 de dezembro mostra, no painel, o projeto aprovado em 1ª discussão na 43ª Sessão Ordinária e em 2ª discussão na 36ª Sessão Extraordinária, no mesmo dia. Essa informação vem só do painel. O Voto a voto ainda não encontrou o resumo oficial da Câmara.
 
 Agora o prefeito pode sancionar (transformar em lei) ou vetar. A lei começa a valer em 1º de janeiro de 2027.
 
