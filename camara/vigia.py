@@ -6,7 +6,8 @@
    arquivo. Resultado em data/arquivo.json: {url: {"wayback", "quando", "sha256", "confere"}}.
 
 2. Vigia: a cada rodada confere alguns documentos ja coletados (os checados ha mais tempo primeiro).
-   Se o arquivo sumiu (404/410) ou mudou (sha256 diferente do coletado), registra em data/vigia.json.
+   Se o arquivo sumiu (404/410) ou mudou (outro PDF, sha256 diferente do coletado), registra em data/vigia.json.
+   Endereco que passou a entregar uma pagina em vez de PDF vira "nao_e_pdf", sem dizer que o PDF mudou.
    O texto antigo continua em data/texto/<sha>.txt, e o historico do git guarda o resto.
 
 Nada aqui pode derrubar a coleta: erro de rede vira aviso e a rodada segue.
@@ -18,6 +19,7 @@ from __future__ import annotations
 import hashlib
 import json
 import time
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote, urlparse
@@ -50,13 +52,32 @@ def _gravar(p: Path, d: dict) -> None:
 
 def _sha_limitado(r) -> str | None:
     """sha256 do corpo, lendo no maximo MAX_PDF_BYTES (o mesmo teto do coletor)."""
-    h, total = hashlib.sha256(), 0
+    return _sha_e_inicio(r)[0]
+
+
+def _sha_e_inicio(r) -> tuple[str | None, bytes]:
+    """(sha256 ou None se passar do teto, primeiro 1 KB do corpo)."""
+    h, total, inicio = hashlib.sha256(), 0, b""
     for bloco in r.iter_content(64 * 1024):
         total += len(bloco)
+        if len(inicio) < 1024:
+            inicio += bloco[:1024 - len(inicio)]
         if total > MAX_PDF_BYTES:
-            return None
+            return None, inicio
         h.update(bloco)
-    return h.hexdigest()
+    return h.hexdigest(), inicio
+
+
+def alertas(vigia: dict) -> dict[str, dict]:
+    """{url: ultimo evento} dos documentos que o site pode dizer que sumiram ou foram trocados.
+
+    Varios enderecos devolvendo o mesmo arquivo novo nao sao varios PDFs trocados: e a Camara respondendo
+    uma pagina generica (aconteceu em 15/12/2026, quando o site mudou de estrutura). Esses ficam de fora.
+    """
+    ult = {u: r["historico"][-1] for u, r in vigia.items()
+           if r.get("estado") in ("sumiu", "mudou") and r.get("historico")}
+    vezes = Counter(ev.get("sha256_agora") for ev in ult.values() if ev["tipo"] == "mudou")
+    return {u: ev for u, ev in ult.items() if ev["tipo"] != "mudou" or vezes[ev.get("sha256_agora")] == 1}
 
 
 class Vigia:
@@ -148,8 +169,16 @@ class Vigia:
                 if r.status_code in (404, 410):
                     estado, sha = "sumiu", None
                 elif r.status_code == 200:
-                    sha = _sha_limitado(r)
-                    estado = "igual" if sha == meta["sha256"] else ("grande_demais" if sha is None else "mudou")
+                    sha, inicio = _sha_e_inicio(r)
+                    if sha == meta["sha256"]:
+                        estado = "igual"
+                    elif b"%PDF" not in inicio:
+                        # o endereco agora entrega uma pagina (site fora do ar ou reorganizado): nao da pra
+                        # dizer que o PDF foi trocado
+                        estado = "nao_e_pdf"
+                        self.avisos.append(f"o endereco nao entrega mais um PDF: {url}")
+                    else:
+                        estado = "grande_demais" if sha is None else "mudou"
                 else:
                     estado, sha = f"http_{r.status_code}", None
             except Exception as e:  # noqa: BLE001

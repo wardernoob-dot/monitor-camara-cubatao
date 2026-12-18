@@ -160,3 +160,18 @@ def test_resumo_escaneado_com_ocr_conferido_entra_marcado(tmp_path):
     assert sessao["transcrito_por_ocr"] is True and sessao["itens"] == []
     assert sorted(sessao["presenca"].values()) == ["justificada", "sim", "sim"]
     assert sessao["sessao"]["fim"] == "15:32"
+
+
+def test_secao_sem_documento_vira_aviso(tmp_path, monkeypatch, site):
+    from camara.__main__ import avisar_site_da_camara
+
+    site.rotas[B + "/processo-legislativo/resumo-das-sessoes"] = "<html><body><p>site novo</p></body></html>"
+    c = C.Coletor(tmp_path, sessao=site)
+    c.coletar(("resumo", "projetos"))
+    assert c.secoes_vazias == ["resumo"]
+    saida = tmp_path / "saida.txt"
+    monkeypatch.setenv("GITHUB_OUTPUT", str(saida))
+    avisar_site_da_camara([])
+    assert not saida.exists()
+    avisar_site_da_camara(c.secoes_vazias + ["noticias"])
+    assert saida.read_text("utf-8") == "site_da_camara=resumo, noticias\n"

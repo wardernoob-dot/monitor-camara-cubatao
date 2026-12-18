@@ -92,6 +92,7 @@ class Coletor:
         if hasattr(self.http, "hooks") and isinstance(self.http.hooks, dict):
             self.http.hooks.setdefault("response", []).append(_bloquear_redirect_externo)
         self._ultimo = 0.0
+        self.secoes_vazias: list[str] = []  # secao que listou 0 documentos: o site mudou ou esta fora do ar
         self.indice_path = self.dados / "indice.json"
         self.indice: dict = json.loads(self.indice_path.read_text("utf-8")) if self.indice_path.exists() else {}
         (self.dados / "texto").mkdir(parents=True, exist_ok=True)
@@ -242,6 +243,8 @@ class Coletor:
             print(f"> varrendo {secao}...")
             docs = self.varrer(secao)
             print(f"  {len(docs)} documentos listados")
+            if not docs:
+                self.secoes_vazias.append(secao)
             for d in docs:
                 if d["url"] in self.indice and not refazer:
                     continue

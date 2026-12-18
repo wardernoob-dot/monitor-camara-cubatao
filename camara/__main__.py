@@ -6,7 +6,19 @@
     python -m camara tudo      [--desde 2026]
 """
 import argparse
+import os
 from pathlib import Path
+
+def avisar_site_da_camara(problemas: list[str]) -> None:
+    """Secao da Camara sem nada listado nao derruba a rodada (Diario e painel seguem), mas tem que virar aviso:
+    de 15 a 17/12/2026 o robo listou 0 documentos e as rodadas ficaram verdes. O coleta.yml le 'site_da_camara'."""
+    if not problemas:
+        return
+    print(f"::warning::site da Camara sem leitura: {', '.join(problemas)}")
+    if saida := os.environ.get("GITHUB_OUTPUT"):
+        with open(saida, "a", encoding="utf-8") as f:
+            f.write(f"site_da_camara={', '.join(problemas)}\n")
+
 
 DADOS = Path(__file__).resolve().parent.parent / "data"
 
@@ -19,6 +31,7 @@ def main():
     ap.add_argument("--guardar-pdf", action="store_true")
     ap.add_argument("--dados", type=Path, default=DADOS)
     a = ap.parse_args()
+    problemas = []
 
     if a.comando == "ocr-resumos":
         from .analise import transcrever_resumos
@@ -36,6 +49,7 @@ def main():
         c = Coletor(a.dados, desde=a.desde, guardar_pdf=a.guardar_pdf)
         novos = c.coletar(tuple(a.secoes.split(",")))
         print(f"{len(novos)} documento(s) novo(s)")
+        problemas += c.secoes_vazias
 
     if a.comando in ("vigiar", "tudo"):
         # copia publica no Wayback + confere se algum PDF ja coletado sumiu ou mudou (nunca derruba a rodada)
@@ -74,7 +88,8 @@ def main():
         from .consolidar import consolidar_tudo
         from .noticias import coletar as coletar_noticias
 
-        coletar_noticias(a.dados)
+        if any(e.startswith("RSS") for e in coletar_noticias(a.dados)["erros"]):
+            problemas.append("noticias")
 
         from .diario import coletar as coletar_diario
 
@@ -101,6 +116,8 @@ def main():
         from .site import gerar as gerar_site
 
         gerar_site(a.dados)
+
+    avisar_site_da_camara(problemas)
 
 
 if __name__ == "__main__":

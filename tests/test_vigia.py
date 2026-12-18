@@ -91,3 +91,20 @@ def test_rodar_nunca_levanta(tmp_path, monkeypatch):
     monkeypatch.setattr(VG.Vigia, "__init__", quebra)
     r = VG.rodar(tmp_path)
     assert r["arquivados"] == [] and "sem rede" in r["avisos"][0]
+
+
+def test_pagina_no_lugar_do_pdf_nao_vira_mudou(tmp_path):
+    camara = Sessao({URL: Resp(URL, corpo=b"<!doctype html><title>Documentos</title>")})
+    v = VG.Vigia(_dados(tmp_path), sessao_camara=camara, sessao_wayback=Sessao({}), dormir=lambda s: None)
+    assert v.conferir() == []
+    reg = json.loads((tmp_path / "vigia.json").read_text("utf-8"))[URL]
+    assert reg["estado"] == "nao_e_pdf" and reg["historico"] == []
+    assert any("nao entrega mais um PDF" in a for a in v.avisos)
+
+
+def test_alertas_ignora_o_mesmo_arquivo_em_varios_enderecos():
+    def reg(tipo, sha):
+        return {"estado": tipo, "historico": [{"tipo": tipo, "quando": "2026-12-17", "sha256_agora": sha}]}
+    vigia = {"a": reg("mudou", "x"), "b": reg("mudou", "x"), "c": reg("mudou", "y"), "d": reg("sumiu", None),
+             "e": reg("sumiu", None), "f": {"estado": "igual", "historico": []}}
+    assert set(VG.alertas(vigia)) == {"c", "d", "e"}
