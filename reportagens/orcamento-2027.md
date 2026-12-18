@@ -4,7 +4,7 @@ status: rascunho
 data: 2026-12-17
 chapeu: Dinheiro da cidade
 manchete: Orçamento de 2027 prevê R$ 2,06 bilhões para Cubatão: R$ 510 milhões para a educação e R$ 280 milhões para a saúde
-linha_fina: É o que diz a proposta que o prefeito mandou à Câmara em setembro. Os vereadores votaram o orçamento em 15 de dezembro, junto com 226 emendas. O Voto a voto ainda não encontrou o texto delas.
+linha_fina: É o que diz a proposta que o prefeito mandou à Câmara em setembro. A Câmara aprovou o projeto em 15 de dezembro, com emendas. Falta o prefeito sancionar.
 projetos: pl-86-2026
 foto_alt: Notas de 100 reais lado a lado, com a inscrição Banco Central do Brasil
 foto_legenda: Notas de 100 reais. Foto ilustrativa, não é de Cubatão.
@@ -72,12 +72,13 @@ Os vereadores tinham até 5 de dezembro para apresentar emendas ao orçamento, s
 ## O que ainda não foi definido
 
 - Na transmissão da sessão de 15 de dezembro, o painel de votação mostra aprovadas as **emendas de número 1 a 226**. O Voto a voto ainda não encontrou o texto dessas emendas. Por isso, **este texto descreve a versão original do prefeito**. Os valores por área podem ter mudado.
+- Segundo notícia da Câmara, uma das emendas aprovadas é da Mesa Diretora. Ela coloca dinheiro para contratar consultoria em saúde e psicologia do trabalho, tirando de outros serviços de terceiros. O total do orçamento não muda. A notícia não diz o valor.
 - O Voto a voto ainda não encontrou o resumo oficial da sessão.
 - Os números são uma **previsão**. O que vai ser gasto de verdade depende do que a cidade conseguir arrecadar em 2027.
 
 ## O que acontece agora
 
-A transmissão da sessão de 15 de dezembro mostra, no painel, o projeto aprovado em 1ª discussão na 43ª Sessão Ordinária e em 2ª discussão na 36ª Sessão Extraordinária, no mesmo dia. Essa informação vem só do painel. O Voto a voto ainda não encontrou o resumo oficial da Câmara.
+A Câmara aprovou o projeto em 1ª e 2ª discussão no dia 15 de dezembro, segundo notícia da própria Câmara. O painel da transmissão mostra a 1ª votação na 43ª Sessão Ordinária e a 2ª na 36ª Sessão Extraordinária.
 
 Agora o prefeito pode sancionar (transformar em lei) ou vetar. A lei começa a valer em 1º de janeiro de 2027.
 
@@ -94,4 +95,5 @@ Agora o prefeito pode sancionar (transformar em lei) ou vetar. A lei começa a v
 
 - [Projeto de Lei 86/2026 (orçamento de 2027), com a mensagem do prefeito e os anexos (PDF, 619 páginas)](https://www.cubatao.sp.leg.br/processo-legislativo/projetos-de-lei/arquivos/copy3_of_2025/pl-86-2026.1)
 - [Notícia da Câmara: secretário de Planejamento apresenta a LOA 2027 em audiência pública (26/11/2026)](https://www.cubatao.sp.leg.br/em-audiencia-publica-secretario-de-planejamento-apresenta-loa-2027)
+- [Notícia da Câmara: aprovada a Lei Orçamentária Anual para 2027 (16/12/2026)](https://www.cubatao.sp.leg.br/noticia/camara-aprova-projeto-da-lei-orcamentaria-anual-para-2027-1000003)
 - [Transmissão da sessão de 15/12/2026 (43ª Ordinária e 36ª Extraordinária)](https://www.youtube.com/watch?v=JloC8ypVCvU)
