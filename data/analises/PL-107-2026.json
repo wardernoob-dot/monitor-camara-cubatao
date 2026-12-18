@@ -1,0 +1,64 @@
+{
+ "materia": {
+  "tipo": "PL",
+  "numero": "107",
+  "ano": "2026",
+  "autoria": null,
+  "ementa": "Projeto de Lei Ordinária Nº 107/2026"
+ },
+ "documento": {
+  "fonte": "texto integral do projeto publicado no site da Camara",
+  "url": "https://www.cubatao.sp.leg.br/documento/projeto-de-lei-ordinaria-no-107-2026-1000118",
+  "so_ementa": false
+ },
+ "analise": {
+  "resumo": "O projeto troca o nome e as regras da semana de literatura infantil na cidade. Ele cancela a antiga lei de 2011 e cria a \"Semana de Incentivo à Leitura\". O evento acontece todo ano, entre 15 e 21 de abril, com foco na diversidade cultural. As Secretarias Municipais de Educação e de Cultura planejam juntas as atividades pedagógicas e culturais.",
+  "o_que_muda": [
+   "Revoga a Lei nº 3.477, de 17 de outubro de 2011.",
+   "Institui a \"Semana de Incentivo à Leitura\" no calendário oficial do município.",
+   "Define a data fixa do evento todos os anos, de 15 a 21 de abril.",
+   "Determina que as Secretarias de Educação e de Cultura planejem o conteúdo de forma colaborativa.",
+   "Foca em atividades para valorizar a diversidade cultural, direitos humanos e igualdade racial.",
+   "Inclui a história dos povos africanos, afro-brasileiros e originários nas atividades literárias."
+  ],
+  "quem_e_afetado": "Alunos, professores e a comunidade escolar ganham debates, feiras de livros e contação de histórias. As Secretarias Municipais de Educação e de Cultura ganham a obrigação de planejar o evento juntas. O texto não fala sobre quem fica de fora.",
+  "de_onde_sai_o_dinheiro": "O texto não diz de onde sai o dinheiro.",
+  "o_que_falta_definir": [
+   "Quais serão os locais exatos dos eventos durante a semana.",
+   "Como será o formato detalhado de cada atividade pedagógica.",
+   "Quais verbas específicas serão usadas para custear as feiras e apresentações."
+  ],
+  "palavras_dificeis": [
+   {
+    "termo": "revoga",
+    "explicacao": "Cancela ou anula uma lei que já existia."
+   },
+   {
+    "termo": "povos originários",
+    "explicacao": "Os primeiros povos que habitavam a terra, como os índios."
+   }
+  ],
+  "justificativa_do_autor": "Segundo o autor, a literatura infantil forma a identidade das crianças, mas as práticas precisam estar alinhadas ao respeito à diversidade. O autor aponta que obras de Monteiro Lobato contêm estereótipos racistas e que a cidade possui 49,39% da população parda e 11,02% negra segundo o IBGE. Por isso, a mudança corrige uma homenagem controversa e amplia a celebração para incluir autores diversos.",
+  "natureza": "politica_publica",
+  "limitacoes": "O documento não informa quanto custará para realizar os eventos nem de qual orçamento municipal sairá o dinheiro.",
+  "pontos_de_atencao": [
+   {
+    "ponto": "O projeto define uma data anual fixa para o evento de leitura.",
+    "trecho": "Fica instituída a \"Semana de Incentivo à Leitura\", a ser realizada anualmente, no período de 15 a 21 de abril"
+   },
+   {
+    "ponto": "O texto não informa o custo ou a fonte de recursos para realizar as atividades.",
+    "trecho": ""
+   },
+   {
+    "ponto": "O projeto entra em vigor imediatamente na data em que for publicado.",
+    "trecho": "Esta Lei entra em vigor na data de sua publicação."
+   }
+  ],
+  "pontos_descartados": []
+ },
+ "modelo": "Gemini (gemini-3.5-flash-lite)",
+ "versao_prompt": "1e7596ac5d",
+ "hash_documento": "5c87c7d38bfda2fa",
+ "gerado_em": "2026-12-18T04:22:22Z"
+}
