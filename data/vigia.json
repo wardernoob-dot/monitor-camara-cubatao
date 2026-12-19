@@ -1,13 +1,87 @@
 {
+ "https://www.cubatao.sp.leg.br/documento/pauta-extraordinaria-no-36-2026-1000213": {
+  "conferido_em": "2026-12-19T23:03:01+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-19T14:12:40+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "12d3cfb3fe5231b02cb213718b4027fe5352edea5a436244bb8f7ea32ac090dc",
+    "tipo": "sumiu"
+   }
+  ]
+ },
  "https://www.cubatao.sp.leg.br/documento/pauta-ordinaria-no-43-2026-1000173": {
-  "conferido_em": "2026-12-18T03:20:21+00:00",
-  "estado": "nao_e_pdf",
-  "historico": []
+  "conferido_em": "2026-12-19T23:03:09+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-19T14:12:48+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "64962bc5e27e365edc70021e0c6cb7a904bea8dcca837486517f39713f3e6070",
+    "tipo": "sumiu"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/documento/projeto-de-lei-complementar-no-108-2026-1000121": {
+  "conferido_em": "2026-12-19T23:03:03+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-19T14:12:41+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "7d45e453819a9277edd8c88bb75792c692161660c03bd52dc37404945f38b6a3",
+    "tipo": "sumiu"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/documento/projeto-de-lei-complementar-no-109-2026-1000242": {
+  "conferido_em": "2026-12-19T23:03:04+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-19T14:12:43+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "8fb3f7ff2f6b87089d19410e2d0caa109d371aefa803c89ccc98fd0d0f392e5d",
+    "tipo": "sumiu"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/documento/projeto-de-lei-ordinaria-no-107-2026-1000118": {
+  "conferido_em": "2026-12-19T23:03:06+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-19T14:12:45+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "9db8d1215f4624912b5e2b855d1693ffd86d7a3d1fd7a52ebcdf8d2d8f636833",
+    "tipo": "sumiu"
+   }
+  ]
+ },
+ "https://www.cubatao.sp.leg.br/documento/projeto-de-lei-ordinaria-no-110-2026-1000286": {
+  "conferido_em": "2026-12-19T23:03:08+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-19T14:12:46+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "974967cdb417064fa48b96624eb931847198b2f5837ed53f86971e2e708fba0a",
+    "tipo": "sumiu"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/documento/resumo-da-sessao-ordinaria-no-42-2026-1000170": {
-  "conferido_em": "2026-12-18T03:20:23+00:00",
-  "estado": "nao_e_pdf",
-  "historico": []
+  "conferido_em": "2026-12-19T23:03:11+00:00",
+  "estado": "sumiu",
+  "historico": [
+   {
+    "quando": "2026-12-19T14:12:50+00:00",
+    "sha256_agora": null,
+    "sha256_coletado": "11ddd56f5abed7340407607eb4e0d5d704b4a521f1d8219e3523a10e97776463",
+    "tipo": "sumiu"
+   }
+  ]
  },
  "https://www.cubatao.sp.leg.br/processo-legislativo/pauta-das-sessoes-1/arquivos/copy_of_2025/10a-07-04.2026": {
   "conferido_em": "2026-12-16T03:49:39+00:00",
