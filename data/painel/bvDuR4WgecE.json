@@ -1,0 +1,414 @@
+{
+ "video_id": "bvDuR4WgecE",
+ "titulo": "44ª SESSÃO ORDINÁRIA DIA 22 DE DEZEMBRO DE 2026",
+ "sessao": {
+  "numero": 44,
+  "tipo": "ordinaria",
+  "data": "2026-12-22"
+ },
+ "url": "https://www.youtube.com/watch?v=bvDuR4WgecE",
+ "fonte": "painel eletronico exibido na transmissao oficial da TV Camara (miniaturas do YouTube)",
+ "processado_em": "2026-12-23T00:41:37+00:00",
+ "votacoes": [
+  {
+   "n": 1,
+   "confianca_rostos": 0.13,
+   "inicio_s": 2500,
+   "fim_s": 2600,
+   "quadros": 11,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 7,
+    "NAO": 0,
+    "BRANCO": 2,
+    "AUSENTE": 4,
+    "?": 2
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "0:41:40",
+   "link": "https://youtu.be/bvDuR4WgecE?t=2570",
+   "evidencia": "painel/img/bvDuR4WgecE_01.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "44ª Sessão",
+    "texto": "Moção nº 24/2026 - Autor: Topete",
+    "tipo": "MOCAO",
+    "numero": "24",
+    "ano": "2026",
+    "turno": null,
+    "parecer": null,
+    "autor": "Topete",
+    "ref": null,
+    "identificado": true,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "a_confirmar_resumo",
+     "motivo": "requerimento/mocao/relatorio nao constam da pauta"
+    }
+   }
+  },
+  {
+   "n": 2,
+   "confianca_rostos": 0.14,
+   "inicio_s": 3250,
+   "fim_s": 3280,
+   "quadros": 4,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 10,
+    "NAO": 0,
+    "BRANCO": 1,
+    "AUSENTE": 2,
+    "?": 2
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "0:54:10",
+   "link": "https://youtu.be/bvDuR4WgecE?t=3250",
+   "evidencia": "painel/img/bvDuR4WgecE_02.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "44ª Sessão",
+    "texto": "RQ nº 64/2026 - Autor: Rony Martins - Prorrogação de CPI",
+    "tipo": "RQ",
+    "numero": "64",
+    "ano": "2026",
+    "turno": null,
+    "parecer": null,
+    "autor": "Rony Martins - Prorrogação de CPI",
+    "ref": null,
+    "identificado": true,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "a_confirmar_resumo",
+     "motivo": "requerimento/mocao/relatorio nao constam da pauta"
+    }
+   }
+  },
+  {
+   "n": 3,
+   "confianca_rostos": 0.12,
+   "inicio_s": 3370,
+   "fim_s": 3390,
+   "quadros": 3,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 9,
+    "NAO": 0,
+    "BRANCO": 2,
+    "AUSENTE": 2,
+    "?": 2
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "0:56:10",
+   "link": "https://youtu.be/bvDuR4WgecE?t=3360",
+   "evidencia": "painel/img/bvDuR4WgecE_03.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "44ª Sessão",
+    "texto": "RQ nº 65/2026 - Autor: Rony Martins - Prorrogação de CPI",
+    "tipo": "RQ",
+    "numero": "65",
+    "ano": "2026",
+    "turno": null,
+    "parecer": null,
+    "autor": "Rony Martins - Prorrogação de CPI",
+    "ref": null,
+    "identificado": true,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "a_confirmar_resumo",
+     "motivo": "requerimento/mocao/relatorio nao constam da pauta"
+    }
+   }
+  },
+  {
+   "n": 4,
+   "confianca_rostos": 0.12,
+   "inicio_s": 3500,
+   "fim_s": 3520,
+   "quadros": 3,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 10,
+    "NAO": 0,
+    "BRANCO": 1,
+    "AUSENTE": 2,
+    "?": 2
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "0:58:20",
+   "link": "https://youtu.be/bvDuR4WgecE?t=3490",
+   "evidencia": "painel/img/bvDuR4WgecE_04.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "44ª Sessão",
+    "texto": "RQ nº 66/2026 - Autor: Topete",
+    "tipo": "RQ",
+    "numero": "66",
+    "ano": "2026",
+    "turno": null,
+    "parecer": null,
+    "autor": "Topete",
+    "ref": null,
+    "identificado": true,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "a_confirmar_resumo",
+     "motivo": "requerimento/mocao/relatorio nao constam da pauta"
+    }
+   }
+  },
+  {
+   "n": 5,
+   "confianca_rostos": 0.13,
+   "inicio_s": 8340,
+   "fim_s": 8370,
+   "quadros": 4,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 11,
+    "NAO": 0,
+    "BRANCO": 1,
+    "AUSENTE": 2,
+    "?": 1
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "2:19:00",
+   "link": "https://youtu.be/bvDuR4WgecE?t=8340",
+   "evidencia": "painel/img/bvDuR4WgecE_05.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "44ª Sessão",
+    "texto": "Parecer em Conjunto Favorável ao PLC nº 109/2026",
+    "tipo": "PLC",
+    "numero": "109",
+    "ano": "2026",
+    "turno": null,
+    "parecer": "Parecer em Conjunto Favorável",
+    "autor": null,
+    "ref": null,
+    "identificado": true,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "nao_confirmado",
+     "motivo": "pauta do dia nao encontrada"
+    }
+   }
+  },
+  {
+   "n": 6,
+   "confianca_rostos": 0.15,
+   "inicio_s": 8500,
+   "fim_s": 8530,
+   "quadros": 4,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 10,
+    "NAO": 0,
+    "BRANCO": 1,
+    "AUSENTE": 2,
+    "?": 2
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "2:21:40",
+   "link": "https://youtu.be/bvDuR4WgecE?t=8500",
+   "evidencia": "painel/img/bvDuR4WgecE_06.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "44ª Sessão",
+    "texto": "PLC nº 109/2026 - 1ª Discussão - Autor: Prefeito",
+    "tipo": "PLC",
+    "numero": "109",
+    "ano": "2026",
+    "turno": "1ª Discussão",
+    "parecer": null,
+    "autor": "Prefeito",
+    "ref": null,
+    "identificado": true,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "nao_confirmado",
+     "motivo": "pauta do dia nao encontrada"
+    }
+   }
+  },
+  {
+   "n": 7,
+   "confianca_rostos": 0.13,
+   "inicio_s": 15510,
+   "fim_s": 15560,
+   "quadros": 6,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 10,
+    "NAO": 0,
+    "BRANCO": 1,
+    "AUSENTE": 2,
+    "?": 2
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "4:18:30",
+   "link": "https://youtu.be/bvDuR4WgecE?t=15530",
+   "evidencia": "painel/img/bvDuR4WgecE_07.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "44ª Sessão",
+    "texto": "Parecer em Conjunto Favorável ao PL nº 72/2026",
+    "tipo": "PL",
+    "numero": "72",
+    "ano": "2026",
+    "turno": null,
+    "parecer": "Parecer em Conjunto Favorável",
+    "autor": null,
+    "ref": null,
+    "identificado": true,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "nao_confirmado",
+     "motivo": "pauta do dia nao encontrada"
+    }
+   }
+  },
+  {
+   "n": 8,
+   "confianca_rostos": 0.15,
+   "inicio_s": 15630,
+   "fim_s": 15660,
+   "quadros": 4,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 8,
+    "NAO": 0,
+    "BRANCO": 2,
+    "AUSENTE": 2,
+    "?": 3
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "4:20:30",
+   "link": "https://youtu.be/bvDuR4WgecE?t=15630",
+   "evidencia": "painel/img/bvDuR4WgecE_08.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "44ª Sessão",
+    "texto": "PL nº 72/2026 - 1ª Discussão - Autor: Topete",
+    "tipo": "PL",
+    "numero": "72",
+    "ano": "2026",
+    "turno": "1ª Discussão",
+    "parecer": null,
+    "autor": "Topete",
+    "ref": null,
+    "identificado": true,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "nao_confirmado",
+     "motivo": "pauta do dia nao encontrada"
+    }
+   }
+  },
+  {
+   "n": 9,
+   "confianca_rostos": 0.11,
+   "inicio_s": 16630,
+   "fim_s": 16650,
+   "quadros": 3,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 9,
+    "NAO": 0,
+    "BRANCO": 1,
+    "AUSENTE": 2,
+    "?": 3
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "4:37:10",
+   "link": "https://youtu.be/bvDuR4WgecE?t=16620",
+   "evidencia": "painel/img/bvDuR4WgecE_09.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "37ª Sessão",
+    "texto": "PLC nº 109/2026 - 2ª Discussão - Autor: Prefeito",
+    "tipo": "PLC",
+    "numero": "109",
+    "ano": "2026",
+    "turno": "2ª Discussão",
+    "parecer": null,
+    "autor": "Prefeito",
+    "ref": null,
+    "identificado": true,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "nao_confirmado",
+     "motivo": "pauta do dia nao encontrada"
+    }
+   }
+  },
+  {
+   "n": 10,
+   "confianca_rostos": 0.12,
+   "inicio_s": 17010,
+   "fim_s": 17040,
+   "quadros": 4,
+   "completo": true,
+   "resultado": "APROVADO",
+   "placar": {
+    "SIM": 10,
+    "NAO": 0,
+    "BRANCO": 1,
+    "AUSENTE": 2,
+    "?": 2
+   },
+   "votos": {},
+   "aviso": "layout do painel nao reconhecido; votos nao atribuidos",
+   "horario_video": "4:43:30",
+   "link": "https://youtu.be/bvDuR4WgecE?t=17010",
+   "evidencia": "painel/img/bvDuR4WgecE_10.jpg",
+   "materia": {
+    "situacao_lida": "APROVADO",
+    "sessao_lida": "37ª Sessão",
+    "texto": "PL nº 72/2026 - 2ª Discussão - Autor: Topete",
+    "tipo": "PL",
+    "numero": "72",
+    "ano": "2026",
+    "turno": "2ª Discussão",
+    "parecer": null,
+    "autor": "Topete",
+    "ref": null,
+    "identificado": true,
+    "tentativas": 1,
+    "fonte": "transcricao do cabecalho do painel por modelo de visao (gemini-3.5-flash-lite, API Gemini)",
+    "validacao": {
+     "status": "nao_confirmado",
+     "motivo": "pauta do dia nao encontrada"
+    }
+   }
+  }
+ ]
+}
