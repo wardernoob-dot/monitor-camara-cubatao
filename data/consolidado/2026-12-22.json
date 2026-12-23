@@ -1,0 +1,462 @@
+{
+ "data": "2026-12-22",
+ "status": "provisorio_painel",
+ "sessoes": [],
+ "transmissoes": [
+  {
+   "titulo": "44ª SESSÃO ORDINÁRIA DIA 22 DE DEZEMBRO DE 2026",
+   "url": "https://www.youtube.com/watch?v=bvDuR4WgecE"
+  }
+ ],
+ "noticias": [],
+ "materias": [
+  {
+   "tipo": "RQ",
+   "numero": "64",
+   "ano": null,
+   "autoria": null,
+   "assunto": null,
+   "na_pauta": false,
+   "resultado_oficial": null,
+   "votacoes": [
+    {
+     "etapa": "unica",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=bvDuR4WgecE",
+      "n": 2,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 10,
+       "NAO": 0,
+       "BRANCO": 1,
+       "AUSENTE": 2,
+       "?": 2
+      },
+      "votos": {},
+      "completo": true,
+      "link": "https://youtu.be/bvDuR4WgecE?t=3250",
+      "evidencia": "painel/img/bvDuR4WgecE_02.jpg",
+      "lido": "RQ nº 64/2026 - Autor: Rony Martins - Prorrogação de CPI",
+      "validacao": "a_confirmar_resumo",
+      "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    }
+   ],
+   "sem_painel": false
+  },
+  {
+   "tipo": "RQ",
+   "numero": "65",
+   "ano": null,
+   "autoria": null,
+   "assunto": null,
+   "na_pauta": false,
+   "resultado_oficial": null,
+   "votacoes": [
+    {
+     "etapa": "unica",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=bvDuR4WgecE",
+      "n": 3,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 9,
+       "NAO": 0,
+       "BRANCO": 2,
+       "AUSENTE": 2,
+       "?": 2
+      },
+      "votos": {},
+      "completo": true,
+      "link": "https://youtu.be/bvDuR4WgecE?t=3360",
+      "evidencia": "painel/img/bvDuR4WgecE_03.jpg",
+      "lido": "RQ nº 65/2026 - Autor: Rony Martins - Prorrogação de CPI",
+      "validacao": "a_confirmar_resumo",
+      "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    }
+   ],
+   "sem_painel": false
+  },
+  {
+   "tipo": "RQ",
+   "numero": "66",
+   "ano": null,
+   "autoria": null,
+   "assunto": null,
+   "na_pauta": false,
+   "resultado_oficial": null,
+   "votacoes": [
+    {
+     "etapa": "unica",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=bvDuR4WgecE",
+      "n": 4,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 10,
+       "NAO": 0,
+       "BRANCO": 1,
+       "AUSENTE": 2,
+       "?": 2
+      },
+      "votos": {},
+      "completo": true,
+      "link": "https://youtu.be/bvDuR4WgecE?t=3490",
+      "evidencia": "painel/img/bvDuR4WgecE_04.jpg",
+      "lido": "RQ nº 66/2026 - Autor: Topete",
+      "validacao": "a_confirmar_resumo",
+      "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    }
+   ],
+   "sem_painel": false
+  },
+  {
+   "tipo": "MOCAO",
+   "numero": "24",
+   "ano": null,
+   "autoria": null,
+   "assunto": null,
+   "na_pauta": false,
+   "resultado_oficial": null,
+   "votacoes": [
+    {
+     "etapa": "unica",
+     "painel": {
+      "video": "https://www.youtube.com/watch?v=bvDuR4WgecE",
+      "n": 1,
+      "resultado": "APROVADO",
+      "placar": {
+       "SIM": 7,
+       "NAO": 0,
+       "BRANCO": 2,
+       "AUSENTE": 4,
+       "?": 2
+      },
+      "votos": {},
+      "completo": true,
+      "link": "https://youtu.be/bvDuR4WgecE?t=2570",
+      "evidencia": "painel/img/bvDuR4WgecE_01.jpg",
+      "lido": "Moção nº 24/2026 - Autor: Topete",
+      "validacao": "a_confirmar_resumo",
+      "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+     },
+     "resumo": null,
+     "conferencia": {
+      "status": "aguardando_resumo",
+      "divergencias": []
+     }
+    }
+   ],
+   "sem_painel": false
+  }
+ ],
+ "votacoes_nao_identificadas": [
+  {
+   "etapa": null,
+   "painel": {
+    "video": "https://www.youtube.com/watch?v=bvDuR4WgecE",
+    "n": 5,
+    "resultado": "APROVADO",
+    "placar": {
+     "SIM": 11,
+     "NAO": 0,
+     "BRANCO": 1,
+     "AUSENTE": 2,
+     "?": 1
+    },
+    "votos": {},
+    "completo": true,
+    "link": "https://youtu.be/bvDuR4WgecE?t=8340",
+    "evidencia": "painel/img/bvDuR4WgecE_05.jpg",
+    "lido": "Parecer em Conjunto Favorável ao PLC nº 109/2026",
+    "validacao": "nao_confirmado",
+    "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+   }
+  },
+  {
+   "etapa": null,
+   "painel": {
+    "video": "https://www.youtube.com/watch?v=bvDuR4WgecE",
+    "n": 6,
+    "resultado": "APROVADO",
+    "placar": {
+     "SIM": 10,
+     "NAO": 0,
+     "BRANCO": 1,
+     "AUSENTE": 2,
+     "?": 2
+    },
+    "votos": {},
+    "completo": true,
+    "link": "https://youtu.be/bvDuR4WgecE?t=8500",
+    "evidencia": "painel/img/bvDuR4WgecE_06.jpg",
+    "lido": "PLC nº 109/2026 - 1ª Discussão - Autor: Prefeito",
+    "validacao": "nao_confirmado",
+    "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+   }
+  },
+  {
+   "etapa": null,
+   "painel": {
+    "video": "https://www.youtube.com/watch?v=bvDuR4WgecE",
+    "n": 7,
+    "resultado": "APROVADO",
+    "placar": {
+     "SIM": 10,
+     "NAO": 0,
+     "BRANCO": 1,
+     "AUSENTE": 2,
+     "?": 2
+    },
+    "votos": {},
+    "completo": true,
+    "link": "https://youtu.be/bvDuR4WgecE?t=15530",
+    "evidencia": "painel/img/bvDuR4WgecE_07.jpg",
+    "lido": "Parecer em Conjunto Favorável ao PL nº 72/2026",
+    "validacao": "nao_confirmado",
+    "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+   }
+  },
+  {
+   "etapa": null,
+   "painel": {
+    "video": "https://www.youtube.com/watch?v=bvDuR4WgecE",
+    "n": 8,
+    "resultado": "APROVADO",
+    "placar": {
+     "SIM": 8,
+     "NAO": 0,
+     "BRANCO": 2,
+     "AUSENTE": 2,
+     "?": 3
+    },
+    "votos": {},
+    "completo": true,
+    "link": "https://youtu.be/bvDuR4WgecE?t=15630",
+    "evidencia": "painel/img/bvDuR4WgecE_08.jpg",
+    "lido": "PL nº 72/2026 - 1ª Discussão - Autor: Topete",
+    "validacao": "nao_confirmado",
+    "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+   }
+  },
+  {
+   "etapa": null,
+   "painel": {
+    "video": "https://www.youtube.com/watch?v=bvDuR4WgecE",
+    "n": 9,
+    "resultado": "APROVADO",
+    "placar": {
+     "SIM": 9,
+     "NAO": 0,
+     "BRANCO": 1,
+     "AUSENTE": 2,
+     "?": 3
+    },
+    "votos": {},
+    "completo": true,
+    "link": "https://youtu.be/bvDuR4WgecE?t=16620",
+    "evidencia": "painel/img/bvDuR4WgecE_09.jpg",
+    "lido": "PLC nº 109/2026 - 2ª Discussão - Autor: Prefeito",
+    "validacao": "nao_confirmado",
+    "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+   }
+  },
+  {
+   "etapa": null,
+   "painel": {
+    "video": "https://www.youtube.com/watch?v=bvDuR4WgecE",
+    "n": 10,
+    "resultado": "APROVADO",
+    "placar": {
+     "SIM": 10,
+     "NAO": 0,
+     "BRANCO": 1,
+     "AUSENTE": 2,
+     "?": 2
+    },
+    "votos": {},
+    "completo": true,
+    "link": "https://youtu.be/bvDuR4WgecE?t=17010",
+    "evidencia": "painel/img/bvDuR4WgecE_10.jpg",
+    "lido": "PL nº 72/2026 - 2ª Discussão - Autor: Topete",
+    "validacao": "nao_confirmado",
+    "aviso": "layout do painel nao reconhecido; votos nao atribuidos"
+   }
+  }
+ ],
+ "divergencias": [],
+ "nomes": {
+  "alessandro donizete de oliveira": {
+   "nome": "Alessandro Donizete de Oliveira",
+   "bancada_declarada": "REPUBLICANOS",
+   "presenca": {
+    "sim": 73,
+    "justificada": 2
+   }
+  },
+  "alexandre mendes da silva": {
+   "nome": "Alexandre Mendes da Silva",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 70,
+    "ausente": 3,
+    "justificada": 2
+   }
+  },
+  "allan matias barboza de souza": {
+   "nome": "Allan Matias Barboza de Souza",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 66,
+    "justificada": 6,
+    "ausente": 2
+   }
+  },
+  "anderson de lana andrade": {
+   "nome": "Anderson de Lana Andrade",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 47,
+    "justificada": 4
+   }
+  },
+  "daniel barbosa de assis silva": {
+   "nome": "Daniel Barbosa de Assis Silva",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 74,
+    "ausente": 1
+   }
+  },
+  "edson menezes mota": {
+   "nome": "Edson Menezes Mota",
+   "bancada_declarada": "UNIÃO BRASIL",
+   "presenca": {
+    "sim": 66,
+    "justificada": 9
+   }
+  },
+  "guilherme amaral belo nogueira": {
+   "nome": "Guilherme Amaral Belo Nogueira",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 1
+   }
+  },
+  "guilherme dos santos malaquias": {
+   "nome": "Guilherme dos Santos Malaquias",
+   "bancada_declarada": null,
+   "presenca": {
+    "justificada": 1,
+    "sim": 73,
+    "ausente": 1
+   }
+  },
+  "ivan da silva": {
+   "nome": "Ivan da Silva",
+   "bancada_declarada": "PSDB",
+   "presenca": {
+    "sim": 7
+   }
+  },
+  "jair ferreira lucas": {
+   "nome": "Jair Ferreira Lucas",
+   "bancada_declarada": "PSDB",
+   "presenca": {
+    "sim": 74,
+    "ausente": 1
+   }
+  },
+  "joemerson alves de souza": {
+   "nome": "Joemerson Alves de Souza",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 71,
+    "justificada": 4
+   }
+  },
+  "jose afonso": {
+   "nome": "José Afonso",
+   "bancada_declarada": "PSD",
+   "presenca": {
+    "sim": 72,
+    "justificada": 2
+   }
+  },
+  "jose elan dos santos gomes": {
+   "nome": "José Elan dos Santos Gomes",
+   "bancada_declarada": "AGIR",
+   "presenca": {
+    "sim": 72,
+    "justificada": 2,
+    "ausente": 1
+   }
+  },
+  "marcio silva nascimento": {
+   "nome": "Márcio Silva Nascimento",
+   "bancada_declarada": "PSB",
+   "presenca": {
+    "sim": 72,
+    "justificada": 2,
+    "ausente": 1
+   }
+  },
+  "marcos roberto silva": {
+   "nome": "Marcos Roberto Silva",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 72,
+    "justificada": 3
+   }
+  },
+  "maria jaqueline da silva": {
+   "nome": "Maria Jaqueline da Silva",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 1
+   }
+  },
+  "ronaldo araujo queiroz": {
+   "nome": "Ronaldo Araújo Queiroz",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 72,
+    "justificada": 2,
+    "ausente": 1
+   }
+  },
+  "roniele martins da silva": {
+   "nome": "Roniele Martins da Silva",
+   "bancada_declarada": "PSD",
+   "presenca": {
+    "justificada": 5,
+    "sim": 69,
+    "ausente": 1
+   }
+  },
+  "washington luiz lessa de souza": {
+   "nome": "Washington Luiz Lessa de Souza",
+   "bancada_declarada": null,
+   "presenca": {
+    "sim": 15
+   }
+  }
+ }
+}
